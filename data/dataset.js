@@ -2573,13 +2573,25 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-11-29T14:55:19.919Z",
+      "fetchedAt": "2026-11-29T23:37:53.010Z",
       "items": [
+        {
+          "title": "3 U.S. Cyclical Stocks Investors Are Watching As Rate Pressure Builds",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeVZPYy1mNVNhTi1HQlVPTnVaTmVBOTlnVDY3ak94bTJtNEFsWmxKZkhFcjUwcmJzX09IczBQMWZFWFI4Z1RMQU9reUwtMXdZTGctTjZ4cmJkWTdyTVZ3bUlwWmhCblctdjY4a3IxWGNpeU1OOTV0bklLNjVadTVtLUZYdmRueEgycUZrb2ctMnJJRU5CWXQxTS1Kamd5X19MOWllLTdjWXVJWnNDdV9JLWxqWGlTWFRrR3JMQTVHa0lCN0xYYkFFWlZ2bHl3RFdRcWNPa9IB2gFBVV95cUxQM3kzSEtnMkVsNDNkUjVoM2J2LUdtanFxWmJraFA2SERxd3NFRUpTR3E0Z01wVXl0MVNNTFRIR0xDTzhrenR3Sm9GRlFLaE93TlVWemYwZVlPWlhqdmtab2JOMmtFWUNSM05ULURaUG5jTWxrOGxxT3RaQ093YThCaC1Vb2FVUkRsVjRtRTJXWW5zYUlPV3NCaUo0cm9JTHlOQWF3MTZlS2lOeFowcFAzMWFVMFk2ZnNHbmMzM2RGazZCeEdveGZDUnoxZFNtejREdEF6eDlFUmFLZw?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-11-29T15:12:04.000Z"
+        },
         {
           "title": "USMCA Softwood Lumber Duty Panel Reviews Filed",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3JyMnpDQkh5MlNhcTVXV2lSTGwyenlGQnRzZFZjSWRqWk9GMFkwcXRVdjZMeGNGWEVUcmkzMW8xREpDbU8xRDVFcU1ZcUZwcXBSZlJWdXVrRTd0SUsxa1VVOFdVOXJEN3BSMWUwOTlIUHJrek5iWllqX29BeTE5VVVrOFdJZnM2SDFGeHp4U1lPdEJMSm96MFRESEJpZjk5V0RETEtFM3hodTZlRzJudGxiVjd0UQ?oc=5",
           "source": "CASRAI",
           "date": "2026-11-29T08:18:13.000Z"
+        },
+        {
+          "title": "Business Matters: Ottawa commits $6.5B to struggling softwood lumber industry",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZkpkcmEtOWd3ODBtRG13MTZFT25EdUcyZE83WlBEOFpaTU94ZHlyNFBWQ0k0ay1oVFZnTVU1QjJiT0RaVHZua0pWVnJSbThuZlFiOTlRZEliemJMRlo3aFQ3MUExU0dmc3lfZHo4TmdmTlBrMTNKMHlFSjBUV25PMkhSaHMxeTFmQ0d3YWozc29pQjJoTE52VFFvQng4bzlwb2RKZnZScUkwc01vNDRnTTln?oc=5",
+          "source": "Global News",
+          "date": "2026-11-27T21:41:10.000Z"
         },
         {
           "title": "Canada to Put Billions More Toward Tariff-Hit Softwood Lumber Sector",
@@ -2592,6 +2604,12 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNHcHNTSkttQUNoR2Iydl96RE1wM3FUUHdqOWdCa2F5SWJ5NG8td1RzNHpXTXd3MGFRUnYzYVgyUVdEc0JmWWF1OXJHWHdReTlzd3M2V0dyd1NWdThSTkJCWjhOekt3UjZaVlo1VHZlbTlTMnN3a09NVmd3VFlVQkxTY1dONnlGMndkWEM4d0VTcWZjcW5nS29vUDY0T1U4ZzVhaGVPdC1kclk?oc=5",
           "source": "WFMZ.com",
           "date": "2026-11-25T21:13:47.000Z"
+        },
+        {
+          "title": "Why GreenFirst Forest Products Inc. Is Drawing Fresh Attention Today as Investors Track lumber-market conditions and mill performance (TSXV:GFP)",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTXlYZXlkTUN3RjY3SEExOUs3Zmtsd2p6YlRZMDdPZVlyQTQzdFp3MVpOQUhKdUJBajNfX2h6UjEyaVFNUklHZTNUWnNsek44Z0cxNzRGb3BMcmhBSmlQdkhkemdLWWM1TlR4d2pfZTlMMEgwVHZqWEIzVm8tZ2lySzF0bVVQY3RRUXB2cnUxX25PU3o1NlIxT2E0dEZyWldlbmd5T0tFcno5ZDFhcW9QX0lDSDE0b2ZnZWxPM3ZGSmpieVdsVVh0MmI4b01IdEJVRW1vc2kxN2xKdWY4WlAxeEdXZTAtRmxlRVdDWmZpenpKejJSVHpOWWltRTJ1UkxjNVFkVUNwbw?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-11-25T16:24:00.000Z"
         },
         {
           "title": "Sexton Lumber Ramps Up Production at NL Sawmill Following October Fire",
@@ -2636,6 +2654,12 @@ window.LUMBER_DATA = {
           "focus": true
         },
         {
+          "title": "Canada challenges U.S. softwood lumber tariffs through trade agreement committees",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDQ0dWF6MTN3NG01SVZfQkJNenExT2RzVXBsNTdyODlNMnVkTWhhS0ROUHBtN2RtaGFCVXVCcWVtamZzNkIycHp1ck5QUUJOMFh6UThaV05mTloyRGFZNlBsMC1Cb0NFMDJ0RXg4ZWlncWVydUZpZjlDVWQtVkFJV1paQVQtaEJPLWNGRnkyeTNZaXZ3Z1FlRFpQWWtmY09LQlpnVU1VZl84REJWNWhtVmFqaEl2WWs?oc=5",
+          "source": "arabcanadanews.ca",
+          "date": "2026-11-24T11:12:12.000Z"
+        },
+        {
           "title": "US New-Home Purchase Mortgage Applications Decline in October",
           "url": "https://getfea.com/end-use/us-new-home-purchase-mortgage-applications-decline-in-october",
           "source": "Forest Economic Advisors",
@@ -2664,16 +2688,46 @@ window.LUMBER_DATA = {
           "focus": true
         },
         {
-          "title": "Arclin Expands Firepoint\u00ae Distribution in Southern California Through Partnership with Weyerhaeuser",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUnNfMkRRcjBqaTNyZThoajEwVEt0dUR0Wkl0cjJrbEpwUGp3Z3EybW1laklVMXRna1h6RDhNbG4xeVQ3bzBzSDk5bWZNRlRxeXE4TTh2ekJsN21ocnpIRVJzSHVzVEMzemhfUUZuQ0plS3dmaEkya1JmRFRaY2J5MnFSR011VjlqMDBqSDZ3UmFJSXAtbEdZZm5rVXVRTzRUNG1sczFjMnhXS2Zacjh4cTY4aUhNeDR6Tlc0Z3BjS2tPd1Z4X0FnUk5wYTJsNVN1MWFWSDUxY2RFYUhj?oc=5",
-          "source": "Red Book Lumber Data",
-          "date": "2026-11-23T21:50:22.000Z"
+          "title": "Canada Can\u2019t Shake Trump\u2019s Lumber Tariff, Even If It Lands a US Deal",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OVVU0U2RmMV84TUZJTmZxN3ctNnVvV1FXXzd0b1dUWE85Z083QWJnWUFtNjk1WkNOSDkyeVNFeDRSalo2cFYtS2JkeTVvWHRWcUdmY09Ua01OX1pJcFdkdWp5QQ?oc=5",
+          "source": "Wood Central",
+          "date": "2026-11-22T19:02:43.000Z"
         },
         {
-          "title": "Framing Lumber Prices",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2N2bmZFYXRfSlZkV3dtcTZEYlp0dUFJZ0xCaEd3NlJld0Z6M0dTRTBWOEpwTUxnQ2htWjllbVZUdXRIUDVibmpJMkhtU3c4akprN0NzeXU4X3hsU3FrZk5VUEZYdjV5VVpTU3lvLUFhTElKVmRuZEZNNDNYTDNDYXhNUjIwYmhtLXFsWDR6TnFYUjQxcjJ2bG9EMzBJYXJK?oc=5",
-          "source": "National Association of Home Builders | NAHB",
-          "date": "2026-11-23T08:00:00.000Z"
+          "title": "Madison\u2019s Lumber Prices Index Nov 20, 2026: US$440 mfbm",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xUF8zSHNDX2NMVlZnSTF5OXZFbjZ2N3lqZDA1M0MwekUyY2pyRFVtcDd4d0FSVVZIUkxYVC1tZGF0cHI2aDgwODRaR00tZnQ2YVRvVk93?oc=5",
+          "source": "Red Book Lumber Data",
+          "date": "2026-11-21T05:57:17.000Z"
+        },
+        {
+          "title": "US trade war spurs Canada to further diversify its lumber market",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyd1JCWDdNNm1hSkRtLVc0ckRYclBYa3BObDBkRC1reDVaYXlwLVRCd0QxdURkTEVTb0tBOWVjRzRoWFROVzdrWURXVU9hQTk2OVFzOVZ2NlZsWlplTGpGbdIBXEFVX3lxTE5DVTNrZ01DVlJkdmJ4THotRVdGUzVDNXFVZ2FIUkFqZU5WMzhld18xSm01SkF0eDJHc1ozb3ZzNTVtSjR6VG5mbkgtcEFaMFFpck92d0hTcGR6RkZG?oc=5",
+          "source": "Modern Ghana",
+          "date": "2026-11-20T23:30:00.000Z"
+        },
+        {
+          "title": "Imports of softwood lumber to China decrease 11.1% in October",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRF93Qi00cVlublNXX05qTkpYN0FnSmlDdW8xZDg0MEo0bVE1YW1HZXBlQTktRlRudmRFeFQwUjZySkJ2TjFVMzFCUk5VY3hmdExnTXUxWjNJVXJEazhYeWNUOHRxRkpac0xleWk3U1ZBUmxray1WMUwxNzFDS2Rnc0U5R3VCaFVUWlVSdVlZZXVfQlFlZmlFZ2RSa3pVZ1VDN0E?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-11-20T08:00:00.000Z"
+        },
+        {
+          "title": "US cuts Resolute\u2019s 2024 Canadian softwood lumber duty rate to 12.35%",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWI4RzhHWU9NVV9MQzNNVlI5U2NoWTg0Q05ZQnJtaF9uTjctbzlGU3JtRTNiajlkUnc1QkVaWjF1YjJnaElqUDZyR0I3V0VNWVdmUE1KU0lsblRCdmRyM3N5Q3NLamJxT05QTVpacm8yT0ppUzVsbkczbW91eV9kY3NFWUVFbVU?oc=5",
+          "source": "Fordaq",
+          "date": "2026-11-20T06:08:30.000Z"
+        },
+        {
+          "title": "Canadian softwood lumber producer prices rise 1.7% in October",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUVlGOGhMVmJ4N1ZQYUE1UXN4TEhFX3Z3c1VuenRUS3JLZGxHb3NCaGVLdHFFYk1QdFpxUFQ5UHVmY2JXSTFKVzBaRnNTOUFjV0U1UlZueHd5TVhBQlJRUWRLYUJIUzJVZXlBRFMwUFdFLWs1MzdXTmR5OFhQekZsXzYtOW5QNmdfUk13QVpMSmhuODFrS2xUY1FhUlE1YXlJbmc?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-11-19T16:01:07.000Z"
+        },
+        {
+          "title": "Canada Runs Out of NAFTA Challenges as US Lumber Dumping Case Stands",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVLWQ1UEVKTlFab0hvNS0tR2NBWW8wZXByVXlodlFHYVo0VUZSbm9pendNY0sxOVpiUFhQLUNYUHU3aUVXUFdueXQ2eFVEWWRSbS1JYmhGMVV6OVRYY3pGVUlJQWtnang4Znc?oc=5",
+          "source": "Wood Central",
+          "date": "2026-11-18T19:01:35.000Z"
         },
         {
           "title": "Weyerhaeuser Announces Leadership and Organizational Changes",
@@ -2688,82 +2742,28 @@ window.LUMBER_DATA = {
           "date": "2026-11-18T08:00:00.000Z"
         },
         {
+          "title": "CME Lumber Futures (LBR1!) Recover From Two-Year Lows",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEVfV1RxeVVYRGZqTHhIS1l5SGx4YXZ3aWhuTHpfOHg5SUY1am5lS2F6ZzJZM0F0bTRhaEg2RENxMGVLRVVadi1oSUVqRGJob0cwYjhIR0wwT05xSkVzcGVvOU9TNEtfN2lHV3VMclZPSkZLal9QSkZpTE95WEhNbGRKSzIzUXloQkFfcmNaWWtWelpQ?oc=5",
+          "source": "Kalkine",
+          "date": "2026-11-17T08:25:00.000Z"
+        },
+        {
           "title": "Interfor posts third quarter loss of $46 million",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzRKUTNiME5DQm9TcTFjZTJzZnUydTBTNFRSYnhac0NKdkR3M3BWTHJqR19vVXRSWjU1VXZkWXFZOFh2UXJPNW9neGIxOTE1SWNGbDZpZ0J2bHh6VGtJUGs0Sml1MFBaNTd4c2RyZDZGSlhxR0Zzcy1SQUhRQ2pQSzEzdWxuY3hQNGNUXzJmS09GSnRramtWeXVicWFTTG8?oc=5",
           "source": "Woodworking Network",
           "date": "2026-11-17T08:00:00.000Z"
         },
         {
-          "title": "Trustees Seek Public Comment on Plan to Restore Lower Roanoke River Resources",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWjJIanF3MnhyYUFFaW5DalVkeEhHMjAwZV8tWHFGY3FfdVR5R0IyTy1rVzZVaDBUcW9EeXM2UUFZMGk5bkl6cXlwOU8xTzBaQ1B5NzFyR0M4OXNPT2JUbF8xaWhpVWo1WW9RallPc2xBY2EwT2pYeTNmX3AzNWNTX0o3VFFEX0paU3FwNnZiV25HYWxhdm9RTVl2UFAwa1FCUERvb1JZTldQVDVvRGhv?oc=5",
-          "source": "NOAA (.gov)",
-          "date": "2026-11-13T08:00:00.000Z"
+          "title": "European softwood lumber import prices edge up 0.9%, hardwood down 3.7%",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkF4cEdUUG1ob2JOUEZOVlBlTXN2bllXb3VKX2tHMzBMWWw4RGFiOTYzLTV1eDBrOW1ucnd6ZUp5dGE4d1dzUDY2SVpMS1o5YnQwc19oSVlEYVotSFgtQXZwc3FWb21MbVMxVFMwMmhld1RfNk54ajlZSkJ4T2djUm9hUUkwdm1tWms4RHFzSEt4bzlXemtWdVpSR2dyZUNXVDhjZjZ4LTNvQnFD?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-11-16T19:35:57.000Z"
         },
         {
-          "title": "Weyerhaeuser Company Declares Dividend on Common Shares",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamZjckZLdkYyOG5zM240clhMUkVTbFpfOFJobEREalhwTGxXZ1phQi11aWxjQ1lHbW40SEU1UnhIc2dkWFJOQ0NtQkhWbjJBY1U0TG5OanpielBaUlJJRjljaHVmVm5NSGlWYTNhQWhULU91U0d3aTdOUjR4UlhJbkpJR2RPSnIyX0xtcktSRGVaOVhrZ3o5aXM0Y05MbEluVm5jTFEzMXZITEE3cXMw?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-12T08:00:00.000Z"
-        },
-        {
-          "title": "Canfor invests $96M to strengthen Arkansas mill",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeU1wVmZDSlV0MkMyNkZXZU5ZNU5VcWs4UDRJSHZIbkhGczl1RGZHb0FJNTg1ZVM3NWhnQlJ5WnlqdDVhSUM3dlhJTjVIUW10ZzhmUGw1ZjF4S29KWHpzSHJxM295S2dnMFljOGktd0ZPTlh6b042X0F0eFU2cmhvQ25TRm96bkZ1THdqVWN6N2xLVlN6OURqWk1ZeExnbDl5aFpfSFFyZnlOeDU2NWc?oc=5",
-          "source": "Woodworking Network",
-          "date": "2026-11-09T17:19:02.000Z"
-        },
-        {
-          "title": "Interfor Q3 Earnings Call Highlights",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYW1DWkl6ZFA1YXU0dXVnX0t4bHNweXF4N1JCNXpKLWZqdkNIWHZMMkt2dzd4QU5IUWZZbkI5SzdKQ2xvTTZnbjJET3RVUVQxVUJpYjgydlhITUVlTnc3ekR1cUVINTJoSTVQMlMzWG5jYnAxZHk3VFpBMDk3clhQXy1ia1BVQlItX0EyTTluempEalc0RUJBMVh5SnBCMWJmQXE0?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-08T08:00:00.000Z"
-        },
-        {
-          "title": "What Are Wall Street Analysts' Target Price for Weyerhaeuser Stock?",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWlZUEdQU01JbEF0WjRmY1U5dmVwZWRBWEEzcHRMSGJscmxubjZSaW5aNVlKQV8tWVd0Qko0V2E3cHcySS1YdWVBcEpQVWFxMnBXODhBUFJFQnJhT1VaMGdYVUNJR2ppVDl2amMwYWZZcDBzdjZXajVfRGZNSmFFWktpbExFWlROV2ZXMGFtWk1RQ3Fxc2g4R2E0SXVmNW8?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-06T08:00:00.000Z"
-        },
-        {
-          "title": "Interfor Corp. R (8IF1.MU) Q3 FY2026 earnings call transcript",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcXdvbW1tWXU2YXBnaVFUX01tQkc1OWY2TEx3X0xrbXM4dHBNQ1dBUEc1WHRRZGVVSEpCT003ZnVCbWNwVkN3YjAyektCMzNvZEVhUGNUVXJoSXhzOThiTkRwcnAyNlZKSVlMZF9QMGJTS0JJU2VmSThDUWZBcWVsYnVzaG51bkV0ZllFV0k4NWZDX25t?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-06T08:00:00.000Z"
-        },
-        {
-          "title": "Canfor faces market pressures in Q3 2026 despite improved pulp and paper performance",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVy1TVGNwOEN0ZEg4RHRmVVA3dDBtNGNNZ2kwX2JKTnBYOTJBRkRtWTFLS3d0andEYjlFYXJVMXpWbnlaMEcwdXdUdmQ4bDNHRVZlYUFEdGNudXVpR2JRTDVFUnU2ZUs2UXhpLXhlbS0xVW8wNVl2TDllRU4tTXJzQVJ6Z284UG0zb2xVRW9uZWJfeEJfeGpaNGtMa3l0QVQtUHp3Sk5fVHYxVUkwd3h2a2VLMmZJcEhsOEk0SHlFOA?oc=5",
-          "source": "Tissue Online North America",
-          "date": "2026-11-06T08:00:00.000Z"
-        },
-        {
-          "title": "Canfor Earnings: Sluggish US Housing Market Holds Back Lumber Growth",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGtJVmFzekwySm1vZUVRZVBERjBhTTU2RUVXZHBFaGtid0tBS1dKTkZuV2pwVV9KelB1MG0yNmNnd1Z4Y3dXYXEzX2RUTGZaNFIzNU5nelRFRkpCeW5WMkc2d3ZmZE1aZ2hfSjJhazZheEF6Y181ZS1LSGZGNHZ3MUJ2cFZpLW5kN1lsWk12eURUTndPaC1BYnBzdVJEazl3SEVDSFlidmpVZDBaclB4UQ?oc=5",
-          "source": "Morningstar",
-          "date": "2026-11-05T08:00:00.000Z"
-        },
-        {
-          "title": "Canfor Pulp Products Q3 2026 Earnings Call Is Live",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdU5ZN1VLMmN4WDdkdW1uR3dodThtU0dfMnF6dmZrdDF3ZGVlR3Yzc3FNRzc3MTByeTZ4Ri1XQW95Zm1yV0dCQkZ1YUdLSURRQmhWWV9mRWFWd05ta25FY084dzZtTlBaM081c0F6bmVWdEh0Qmhscko1emVfTldZWlVQRk1NMUZfelcxaWdfS2huYUF6cmpVdXhmbzVyQmY2aDBuYzV6MURrTGFQbG1pdkk2OFgySzNWNWVz?oc=5",
-          "source": "TradingView",
-          "date": "2026-11-04T08:00:00.000Z"
-        },
-        {
-          "title": "Louisiana-Pacific: Q3 Earnings Snapshot",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeld6SkhneHpXeTZrYlFWS3JvN1NuY1huSDRPQmZ4RDFYYjNkQy10bXVGZnhxOUFTWno3ZGF0YVZxQUJyVS0waXBYdTBSUUU3aV9Zd0tGLTNTYXdpVnZidGVUcHBwWEhHRGgwMTdEb2ZPanAzSHE0ZXRPdEVQM3h6ODFUWUZJR2FNREo4MG9ocC0ybWw3QkFLUEFlUTRKMEtxT205d0dRT1Z1X3ZUUF9WckEtaHFoTTRCWm1SVXhtN1h1dlVCejRhY1BBeWVBY2RLc0N6Uw?oc=5",
-          "source": "kare11.com",
-          "date": "2026-11-03T11:13:23.000Z"
-        },
-        {
-          "title": "Louisiana-Pacific (LPX) Reports Q3 Earnings: What Key Metrics Have to Say",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTzBmX2xFVDgzNnB2ZFBfbWEzUnpGVzBlam81V0d1NFVGUWs1RnhFN1FpTVJfMldyTWY2WkdMVzN0ZWhzTzQ4SnYtLU9kTkRTTEdseWRUYnFiaW9ObnFSTUh2YjVZdG50M1BqNUpJYmxVUU96Q2N5WHJYYXhScHYxazVsbWpYZEp2aUFiQ2pPSmgyN29kc0VlNjJoNjljdw?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-03T08:00:00.000Z"
-        },
-        {
-          "title": "Louisiana-Pacific (LPX) Beats Q3 Earnings and Revenue Estimates",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLTF5WWxxVWlIcW1ua3VrckUxZnNhZk1abDhURFVwSnZSYjQxYy1DQU1YSUhZckZ4NW9Zc01LUF9QTVBuYTBHOHI2Z2FKbjYzRmo1WGktN1FsS09pWUVRbHpRMXdoVkxUUm5EUlg3YWlGM09pMnlqOGppSGp2Q1JiT25tYTdXWmFOQUJZclpmT3VqS0ZPbkRhVDBhQQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-11-03T08:00:00.000Z"
+          "title": "Lumber futures bounce 4% after two-year low",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6U1dwOF9NanZWbEdSUktqOFdnZnlZOHI4MHkwRE9takZRcUFBajV0c3pPZVVmZDZUbFZDVFNzNnQ4V0dFV0p3NFptVzd3STBkLW9FYjUtcXNnUDBxZFVmcVBVSlVXalNtLURZanZUQXZuZnFYWWVNag?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-11-15T16:22:38.000Z"
         }
       ]
     },
@@ -16166,11 +16166,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-11-29T14:55:24.318Z",
+    "asOf": "2026-11-29T23:37:54.231Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 165,
-    "count": 165,
+    "total": 170,
+    "count": 170,
     "capped": false,
     "fields": [
       "lat",
@@ -16234,6 +16234,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        54.018,
+        -128.674,
+        15,
+        0
+      ],
+      [
         50.972,
         -119.823,
         14,
@@ -16264,10 +16270,22 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        48.918,
+        -101.965,
+        10,
+        0
+      ],
+      [
         55.796,
         -119.06,
         10,
         1
+      ],
+      [
+        49.789,
+        -107.381,
+        10,
+        0
       ],
       [
         48.654,
@@ -16320,6 +16338,12 @@ window.LUMBER_DATA = {
       [
         55.42,
         -123.739,
+        7,
+        0
+      ],
+      [
+        49.568,
+        -104.659,
         7,
         0
       ],
@@ -16518,6 +16542,18 @@ window.LUMBER_DATA = {
       [
         54.797,
         -124.275,
+        3,
+        0
+      ],
+      [
+        49.292,
+        -91.584,
+        3,
+        0
+      ],
+      [
+        45.839,
+        -73.247,
         3,
         0
       ],
@@ -16812,12 +16848,6 @@ window.LUMBER_DATA = {
       [
         55.284,
         -119.305,
-        2,
-        0
-      ],
-      [
-        55.284,
-        -119.303,
         2,
         0
       ],
