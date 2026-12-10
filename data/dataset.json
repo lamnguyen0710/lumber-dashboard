@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "dataThrough": "2025Q2",
     "isPlaceholder": true,
     "live": {
@@ -682,7 +682,7 @@
         },
         {
           "period": "2026-12",
-          "framing_composite": 548
+          "framing_composite": 551
         }
       ]
     },
@@ -2576,8 +2576,80 @@
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-09T09:10:15.589Z",
+      "fetchedAt": "2026-12-10T02:12:15.550Z",
       "items": [
+        {
+          "title": "Federal Reserve Raises Interest Rates for Second Time This Year",
+          "url": "https://getfea.com/end-use/federal-reserve-raises-interest-rates-for-second-time-this-year",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:15:46.000Z",
+          "focus": true
+        },
+        {
+          "title": "US Existing-Home Sales Fall in November",
+          "url": "https://getfea.com/end-use/us-existing-home-sales-fall-in-november",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:12:12.000Z",
+          "focus": true
+        },
+        {
+          "title": "Bank of Canada Raises Policy Rate by 25 Basis Points to 2.75%",
+          "url": "https://getfea.com/end-use/bank-of-canada-raises-policy-rate-by-25-basis-points-to-2-75",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:09:19.000Z",
+          "focus": true
+        },
+        {
+          "title": "Lawmakers Reach Bipartisan Agreement on Fix Our Forests Act",
+          "url": "https://getfea.com/timber/lawmakers-reach-bipartisan-agreement-on-fix-our-forests-act",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:06:41.000Z",
+          "focus": true
+        },
+        {
+          "title": "US Mortgage Applications Fall in the Week Ending December 4",
+          "url": "https://getfea.com/end-use/us-mortgage-applications-fall-in-the-week-ending-december-4",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:02:54.000Z",
+          "focus": true
+        },
+        {
+          "title": "US Mortgage Credit Availability Index Rises in November",
+          "url": "https://getfea.com/end-use/us-mortgage-credit-availability-index-rises-in-november-2",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-09T23:00:50.000Z",
+          "focus": true
+        },
+        {
+          "title": "West Fraser Timber Issues 2027 Lumber Shipment Guidance, Maintains Dividend",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazNOYVlwYTZUOU90bUJpYXhQX3UwMEFfeHpzd2x2THhEelVJYjVQSExSZkQ4emJ4VHpGQlJXZTdxR3N5ZklIeUFQT0J3QTVOdkJMeHlXOU9tc0JZUWJCakdMa3k4SWc4ZFVXSG5qYlM0dFNiSkY4d2NGZEs0QnNOQ1NLQXQ4S2ZxeUNacjItWFVPcjhzaEZGRkdmLWFXdUpxdDJhaWlwMHd3cXJrMG90aVJkWmhPcll5SENwQVNkSFFDb0pVZFE?oc=5",
+          "source": "marketscreener.com",
+          "date": "2026-12-09T22:40:15.000Z"
+        },
+        {
+          "title": "WEST FRASER ANNOUNCES 2027 GUIDANCE AND DECLARES DIVIDEND",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0pUTWVEajAzaVlkUUFDUWlnaUZMN1BHeHBlZC1seFdUSG14RWdWMTF6NUh0Ui1sOGM0RmlzZUFsY1FqLTVLNWRicGdFRzRSSTRwbmQtYnlKZTM3R015MU1LQmtsN0QzMjlDZ0czZTZGNFdhUUJBSklzZDd3bHhZcnVCOGs1bEExNmp6N3NoemtPbnJZUmtaYkRHVzBYUThfay1ONjZnU3lqblZuZVVVOHpqMnB0YjFwSHc?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-09T22:01:00.000Z"
+        },
+        {
+          "title": "BC-Lumber Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWVrRFlZSVBpOTFya3VJbnVWWEU1dTNpajBxZXRYT2hPX3lKdWVVVmtWLXVBcm1PZXFFd2lNWGV5N3JaT3d5SmgtRVY3QnZydjh1azV1ZGxaeDBZWUptYWI4eU1PclJwRmdOX1ZjcUZVbk9NWl9WSWtDakNBWm1uVmEwNVhKVVQydVNGZEZkX3FXRmdGUjExMjdjdV9tNFpoanZtOGhEdGk4U1k?oc=5",
+          "source": "WFMZ.com",
+          "date": "2026-12-09T21:05:12.000Z"
+        },
+        {
+          "title": "Softwood lumber import prices in North America hit 12-month high",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnhmX19BV2c2R3Q2R3E3V2JHQXFNUnBIZ0Zic0R2dllNall3VFF3WDAzNFNrbWc3VlItOFp2bXBybzM3RUR2dzNZbWZlNDhCdEpFZFNScFJPV05oTGJMTkJLQWdscWZXQ0Jlc1BSMjVYODZzc0laYWRWdU9HYzh0RDkzUWtIbzg4SmVIRkNDMm8yR09QYkM1ZGJkV0tTY0ZWMUcyM0Iyaw?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-09T12:29:43.000Z"
+        },
+        {
+          "title": "Madison\u2019s Reporter: Many Lumber Prices Seemed to Hit Bottom at US Thanksgiving Week",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN2FQU19RMnhycUhIZFBBN3pUQmNCYW5hLWRYdVVJdzBmaDBOeUNkY1M0U0l6SnB3bDFiTlFiMWItYlIxMWtmZWRiQS11czI0RXI2M3ZUZjJkbDU3dkd6OVZkWjdpWEpVTkh4WVZyc04yNzY0XzNCZDNXT3NKcXQ3bDdUM3h0ZjRlZ290bHNScnpwNHRvcEhUMmh5UDJueC1HRWJ0V1FmRTNoM1dmX1p1VXh1cU9fUnVFM0Q0am00NFVvSE84SkE?oc=5",
+          "source": "Red Book Lumber Data",
+          "date": "2026-12-09T05:37:33.000Z"
+        },
         {
           "title": "Canada Announces Funding for NorSask Forest Products Sawmill Upgrades",
           "url": "https://getfea.com/mill-capacity-changes/canada-announces-funding-for-norsask-forest-products-sawmill-upgrades",
@@ -2607,19 +2679,6 @@
           "focus": true
         },
         {
-          "title": "NFIB Small Business Optimism Index Falls in November",
-          "url": "https://getfea.com/end-use/nfib-small-business-optimism-index-falls-in-november",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T22:51:56.000Z",
-          "focus": true
-        },
-        {
-          "title": "BC-Lumber Futures",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX2ZRaVlDSHdQaFp3LXNkZGpDR1lDVV9ubXRSdWx4WU8zaGMwUDY4N1VYRW0yM0dBWC1fWkQzVkZnMnAtRzhlVnpoV2xtOXp2UVZ2S3VOX0hPQWVqcElTSnhnM1QtYlYtTVJFVTlYUWxvcEhrWldfZnNzY0VFdUdlLVJ5Zk05NjdtcEtTZmlvckJxWTRORTFyTkN5SUJibFQ1cVNqNS1kM213YjA?oc=5",
-          "source": "WFMZ.com",
-          "date": "2026-12-08T21:17:17.000Z"
-        },
-        {
           "title": "Many Lumber Prices Seemed To Hit Bottom At U.S. Thanksgiving Week",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmlYNXctVldNS0VKSGJiRXZMUnNRclcyYi1fYU9XVG14ODJiMGVCU2trYm13T0dKcXZTcVRCTV9ONU1pTWxYZFNiX21od2hsQlNKYTd4dnFkXy1XQkk4SDdieWtUY3M4YWEzQWgyMjJjSHh5dzhnQTI1VEx4MHRpbGJjYzBDRjdrOE9UcjZTY1p2VXpGVTZobg?oc=5",
           "source": "Wood Business",
@@ -2632,45 +2691,10 @@
           "date": "2026-12-08T17:20:21.000Z"
         },
         {
-          "title": "US Lumber Coalition Loses Bid to Raise Quebec Sawmill\u2019s Duty Deposit",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oLXEyU3k4YVJKeFZObFZRWHNGZzE5eUhNUnlOQTNUM2JGNHdqbnJFS0xxeVNtTF95SXo5bkpNaTZqUGFldGlZYmhDOG9sYWZENHVSUjhBN3JWanV5QVdQanBnbFliRGJ3Z0FJ?oc=5",
-          "source": "Wood Central",
-          "date": "2026-12-08T01:22:53.000Z"
-        },
-        {
-          "title": "Weyerhaeuser Announces Temporary Q4 Production Reductions",
-          "url": "https://getfea.com/mill-capacity-changes/weyerhaeuser-announces-temporary-q4-production-reductions",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T01:13:03.000Z",
-          "focus": true
-        },
-        {
-          "title": "Weyerhaeuser Completes Sale of Arkansas Timberland and Agrees to Sell Oklahoma Timberland",
-          "url": "https://getfea.com/timber/weyerhaeuser-completes-sale-of-arkansas-timberland-and-agrees-to-sell-oklahoma-timberland",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T01:06:59.000Z",
-          "focus": true
-        },
-        {
-          "title": "US Construction Employment Rises in November Despite Residential Losses",
-          "url": "https://getfea.com/end-use/us-construction-employment-rises-in-november-despite-residential-losses",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T00:59:28.000Z",
-          "focus": true
-        },
-        {
-          "title": "Sumitomo Forestry Plans to Build Japan\u2019s First Structural LSL Plant",
-          "url": "https://getfea.com/international-markets/sumitomo-forestry-plans-to-build-japans-first-structural-lsl-plant",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T00:50:45.000Z",
-          "focus": true
-        },
-        {
-          "title": "Canadian Employment Rises by 24,000 in November; Unemployment at 6.4%",
-          "url": "https://getfea.com/end-use/canadian-employment-rises-by-24000-in-november-unemployment-at-6-4",
-          "source": "Forest Economic Advisors",
-          "date": "2026-12-08T00:44:59.000Z",
-          "focus": true
+          "title": "Weyerhaeuser: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLTlwb1ppWjFRemozOUVrd1hERS1hdGx3MzhDUEtkNG1lS1RJY0tJY250WDR1bFhwWXB4TV9Rb2lRUUdjVlRETHFVNE1Fdl9BNXI4cXlLOFRYRDN1T2FPOGxBbUdXcmtnSmQ5U2laVmJyemstU1lHaGtIYVhnMGUyeWdOMEdUekE?oc=5",
+          "source": "Nasdaq",
+          "date": "2026-12-08T04:10:00.000Z"
         },
         {
           "title": "WEYERHAEUSER TRIMS OUTPUT, SELLING NON-CORE TIMBERLANDS",
@@ -2697,6 +2721,12 @@
           "date": "2026-12-07T15:14:02.000Z"
         },
         {
+          "title": "Weyerhaeuser cuts wood products production amid challenging markets",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTZPZE5WenBuS2lpR19tQXB0ZUR4SkE2czUyV1pyZkVhY3Fyd3I5d1hkOVZvOTRnNDNDcWN0MTI5SFpxUTFOejdhS19qRXpaWktHTWYwcXhic29iX3lhSHdDTXFzU3BHRzM4OHBDQXF1aFphbXdTcDNYZHNIdXVxR0ljSXdVcGlJSEd4TVh4eWxsR1gyMjQyQW1CNWk?oc=5",
+          "source": "Tree Frog creative",
+          "date": "2026-12-07T08:00:00.000Z"
+        },
+        {
           "title": "Lumber futures fall 2.6% for the week",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLMGl0czdGOWlaTzlHdnpLOHFPZUpVSDBPbHUzWGNNOVItZWg1bWY3SDZGNE1BRXNjQjFkaVdldnlWX3BxNzNZRGgtSGlYQmlMX1Q3SS1ieEt4S1U0eDN0WlMya1RTODFCZWcxbV8yUTIwMHhJdUc2eUhlcVM?oc=5",
           "source": "Lesprom Network",
@@ -2721,7 +2751,7 @@
           "date": "2026-12-04T23:51:09.000Z"
         },
         {
-          "title": "Weyerhaeuser boosts land outlook, trims Q4 output",
+          "title": "Weyerhaeuser Lifts Strategic Land Solutions Outlook, Trims Q4 Production as Timberland Sales Advance",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOVlWakVUb2xUa0ZCSk1IRzB1UjlfN2Z6bzVuUy1qZ2JxVzlVeGl0NnpFQ3NGVVhIaU9SZHdtdmFQV3JmaG1obzJvaW5LTU1UVmFxLVBnREg3cC1tbGpWYXllZ0xHdW0yWWRpd3RhYWEtb0hOWGFfaDRBYXJBdWhCUENCcmpXeGR6SWVpcVlFWU5MUQ?oc=5",
           "source": "Briefs Finance",
           "date": "2026-12-04T21:26:00.000Z"
@@ -2737,36 +2767,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOFRVX1B6N1ZFcGo5cENmUVpmblJyXy00dGtYT3FxNVl3TEJqVzBSWnQxYnJ6RmRFYkVkaTF3UU44N0RBdWIxWFpFZkZuYk9IT3ktTU9aT2FCa3dCMFhDb1doZ3c5ZHFfLVlOeFVLT3NaVUpWenBnS3l0S2gzcVIxbTBTVWNXZHpEcEdnQS0wcHhKOU9GdHU2MnZ1U1d6X0VldF9Xb1dZaUlZWkVJR3AwMEI4RXdiUm44b093dzdtR2VWZ9IBWkFVX3lxTE9YOXlaRlpvZUlERElwRTBEV3JPQkNLaDRJQldrM2J2QWpibTdrTHh5ZmhmcFMzMUFWa1lVRlo4RlVySjdaVjlnbWJicVBFMHItNE9hbFJLcWVKUQ?oc=5",
           "source": "MLex",
           "date": "2026-12-04T21:10:22.000Z"
-        },
-        {
-          "title": "Turkish lumber producer prices climb 1.9% in November, still trailing manufacturing",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRk1aUkhndnloSk5VLUVXaW1YcElfZmttZDJjMG5zYmQ1ZU01SkV5dXJnZE4tWmlSZFk2eWpoZXhZN0lIWHBWbWlVU2VLSHV5enM2aTY0bmgzQ29XWU9KNmNnZDVUR3lSZTgxSDdlTENhRng3QzhMbjNObndEMlVMOFJ2N2V3YlRyb2w3M3V6ZnZBT2FOTll2SWd0blN2NnhwM1huSVRla19YY3dGOXQ4M2lqN2ZWUGpnbDQtbHdn?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-04T17:41:47.000Z"
-        },
-        {
-          "title": "Weyerhaeuser Provides Updates on Timberlands Portfolio Optimization Actions & Fourth Quarter Operations",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcTg4bDZTUWxnTkhhdWxQenpHV3VRVkEzZlcybnlFTlJMdWJDbzJCVXV6UzBiVEotelFWMktIUkdTdkpzbWFXeUZyWmZrYnN1U3JKYlJwT0s2d0xVZ3l4cTh3d2dVZkR6bldYRkl2aXBVcVRBb2Rfbk1xLUFZcTlqVzNGS2NqTGJ4RTBrUlhlRnhDdV9GcWpCd2FvM192bnpXOXhpS05kZDAySXZLbm5MajA2VzBvQ3M5SEJBdnBOWHU2bE1fUzhpdjhPTjZSWUZBbUtFRU03TktDYllrS3lj?oc=5",
-          "source": "Weyerhaeuser Investor Relations",
-          "date": "2026-12-04T17:27:41.000Z"
-        },
-        {
-          "title": "West Fraser: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDVtMklVOHl5dFpQaElKQ2h2b01QdnY4a3hCa0dCQ0ROeVRqb2ROMEVmUHZaTHJnLUM4Q2Q0THNGcTkzdUVCNW0tLXBVZW01bGJfR0VUSGxweWtEa0JjX19mM0lwUW02UXVZZGtFcXRpRVBPZDc3eEUwa2dxekU3QklOMjlfV05yWGFEc19zVHVhRGlYT0JJ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-03T20:25:07.000Z"
-        },
-        {
-          "title": "Weyerhaeuser (WY) Stock Looks Fairly Valued Given Its Earnings Today",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVJhdFhKTG84cUpocFBjX09YaWVmSGprUG9BVlBiQWpudHNvOVZIQVJYTGFvNy03TjlSbGhiT05HTXdrUk9fYWk1ek0tZ2phZ0Y5cjZDNTkwRzk2TElXd05abG5tLTJrenFudnFQTVFfS0RvOXhucWVTcUpBellId1V3QVFzMkxqODFLZzNZYlM5OGVuRS1jekZIZ25TUHBrcXRQcThvUklZbDY0SzFiOGdFbG03amFmMXhPR3ZFU3d5bVJlM25fTUN30gHPAUFVX3lxTFBzTkdhZ256T0ZOVlBqZzFnd19UWG1LZDVza2pZNVRUaFJ6UEJMUGtsZ3NiSmFQUWxXdkJMWlBpcHVxMXFtaUJZRWZxVTFSdjUxTWo2RER0d29yTlhUMzk0cF9nOGRYZ0JSRHJMczZRVlVwXzRwTy1KeENFTnhWUHBtdklBaGJFcmJta0VJR0xoREFNaVlOeWRmcUNyMGNVNnREZVo2QzFZa3NYdFo4WVhqdkFieFVvSDg5UjNhZXNKdVl2QldGQ0JHUFVPZUc4VQ?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-03T20:14:20.000Z"
-        },
-        {
-          "title": "Why Is Louisiana-Pacific (LPX) Down 0.3% Since Last Earnings Report?",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0NRZ1d5UC1EYjNoYnRfU0FMU1hKMHNaWmpHUVVVMHpWczZCMHBhZ2J1b3NPcG9UT1AxTGFMeWl2Ym5fRy1NNzVjaEFEM2RWTmpQTVFxWjkxTUZaNHVNRmJTb3JTbXRXaGdSZTB1UGpEOUpRUXlJT01veHpQWXg5Qk42WW1rZldDTnc2Vlp6akpHb3NWMTJqbDBBZw?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-03T15:30:15.000Z"
         }
       ]
     },
@@ -6283,7 +6283,11 @@
         },
         {
           "period": "2026-09",
-          "value": 98.6
+          "value": 98.3
+        },
+        {
+          "period": "2026-10",
+          "value": 97
         }
       ]
     },
@@ -7157,15 +7161,15 @@
           },
           {
             "period": "2027-01",
-            "mean": 742498,
+            "mean": 742499,
             "lo": 657053,
-            "hi": 839055
+            "hi": 839057
           },
           {
             "period": "2027-02",
             "mean": 691301,
-            "lo": 607001,
-            "hi": 787308
+            "lo": 607000,
+            "hi": 787311
           }
         ]
       }
@@ -11371,7 +11375,7 @@
     ]
   },
   "mills": {
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "count": 368,
     "live": {
       "BC": 115,
@@ -16183,11 +16187,11 @@
     ]
   },
   "fires": {
-    "asOf": "2026-12-09T09:10:17.039Z",
+    "asOf": "2026-12-10T02:12:17.001Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 356,
-    "count": 356,
+    "total": 394,
+    "count": 394,
     "capped": false,
     "fields": [
       "lat",
@@ -16197,872 +16201,956 @@
     ],
     "points": [
       [
-        42.655,
-        -121.241,
-        97,
+        53.885,
+        -108.679,
+        160,
         0
       ],
       [
-        41.668,
-        -122.011,
-        93,
+        54.335,
+        -105.406,
+        108,
         0
       ],
       [
-        46.333,
-        -97.293,
-        88,
-        1
-      ],
-      [
-        46.336,
-        -97.294,
-        88,
+        41.556,
+        -121.915,
+        85,
         0
       ],
       [
-        41.666,
-        -121.996,
-        80,
+        41.559,
+        -121.916,
+        85,
         0
       ],
       [
-        48.868,
-        -92.946,
-        79,
+        42.468,
+        -124.406,
+        83,
         0
       ],
       [
-        42.652,
-        -121.24,
-        63,
+        52.972,
+        -102.989,
+        75,
         0
       ],
       [
-        42.657,
-        -121.257,
-        48,
+        52.985,
+        -102.997,
+        74,
         0
       ],
       [
-        56.857,
-        -117.067,
-        47,
+        57.13,
+        -116.707,
+        73,
         0
       ],
       [
-        59.953,
-        -117.311,
-        45,
+        52.976,
+        -102.977,
+        72,
         0
       ],
       [
-        41.333,
-        -120.954,
+        41.369,
+        -123.929,
+        62,
+        0
+      ],
+      [
+        42.919,
+        -124.144,
+        61,
+        0
+      ],
+      [
+        42.922,
+        -124.151,
+        61,
+        0
+      ],
+      [
+        41.13,
+        -124.012,
+        58,
+        0
+      ],
+      [
+        41.554,
+        -121.921,
+        56,
+        0
+      ],
+      [
+        41.181,
+        -120.848,
+        46,
+        0
+      ],
+      [
+        54.344,
+        -105.405,
+        44,
+        0
+      ],
+      [
+        41.12,
+        -120.809,
         43,
         0
       ],
       [
-        41.332,
-        -120.959,
+        41.185,
+        -120.845,
         43,
         0
       ],
       [
-        59.954,
-        -117.291,
+        41.188,
+        -120.846,
         43,
         0
       ],
       [
-        59.958,
-        -117.292,
-        43,
+        41.114,
+        -120.802,
+        40,
         0
       ],
       [
-        48.037,
-        -95.268,
-        42,
-        0
-      ],
-      [
-        41.319,
-        -120.951,
-        42,
-        0
-      ],
-      [
-        56.862,
-        -117.059,
-        41,
-        0
-      ],
-      [
-        48.891,
-        -92.952,
+        41.127,
+        -120.811,
         39,
         0
       ],
       [
-        41.572,
-        -121.941,
+        52.968,
+        -102.98,
+        39,
+        0
+      ],
+      [
+        42.078,
+        -119.673,
+        39,
+        0
+      ],
+      [
+        57.384,
+        -117.129,
         37,
         0
       ],
       [
-        41.575,
-        -121.941,
+        57.388,
+        -117.121,
         37,
         0
       ],
       [
-        41.339,
-        -120.985,
+        43.198,
+        -121.821,
+        35,
+        0
+      ],
+      [
+        52.986,
+        -103.004,
+        35,
+        0
+      ],
+      [
+        52.985,
+        -103.007,
+        35,
+        0
+      ],
+      [
+        41.196,
+        -120.864,
         34,
         0
       ],
       [
-        46.332,
-        -97.298,
+        41.198,
+        -120.869,
         34,
         0
       ],
       [
-        46.335,
-        -97.299,
-        34,
-        0
-      ],
-      [
-        48.067,
-        -95.249,
-        32,
-        0
-      ],
-      [
-        48.082,
-        -95.246,
-        32,
-        0
-      ],
-      [
-        42.578,
-        -121.753,
-        31,
-        0
-      ],
-      [
-        59.953,
-        -117.304,
+        41.175,
+        -120.841,
         30,
         0
       ],
       [
-        56.866,
-        -117.069,
+        41.457,
+        -122.682,
         30,
         0
       ],
       [
-        56.868,
-        -117.062,
+        41.151,
+        -120.813,
         29,
         0
       ],
       [
-        56.895,
-        -117.056,
+        41.152,
+        -120.829,
         29,
         0
       ],
       [
-        56.9,
-        -117.056,
+        41.155,
+        -120.83,
         29,
         0
       ],
       [
-        56.845,
-        -117.049,
-        29,
-        0
-      ],
-      [
-        56.846,
-        -117.041,
-        29,
-        0
-      ],
-      [
-        42.479,
-        -121.827,
+        41.19,
+        -120.856,
         28,
         0
       ],
       [
-        56.851,
-        -117.033,
-        28,
-        0
-      ],
-      [
-        48.032,
-        -95.27,
-        28,
-        0
-      ],
-      [
-        52.497,
-        -112.089,
+        42.972,
+        -122.917,
         27,
         0
       ],
       [
-        59.957,
-        -117.308,
+        42.976,
+        -122.918,
+        27,
+        0
+      ],
+      [
+        42.977,
+        -122.913,
+        27,
+        0
+      ],
+      [
+        41.29,
+        -123.92,
         26,
         0
       ],
       [
-        41.344,
-        -121.001,
+        42.416,
+        -124.356,
+        26,
+        0
+      ],
+      [
+        43.2,
+        -121.811,
+        26,
+        0
+      ],
+      [
+        53.877,
+        -108.673,
+        26,
+        0
+      ],
+      [
+        43.221,
+        -121.813,
+        26,
+        0
+      ],
+      [
+        41.201,
+        -120.875,
+        26,
+        0
+      ],
+      [
+        43.901,
+        -120.832,
         25,
         0
       ],
       [
-        41.238,
-        -123.941,
+        43.905,
+        -120.828,
+        25,
+        0
+      ],
+      [
+        41.157,
+        -120.841,
         24,
         0
       ],
       [
-        48.893,
-        -92.943,
+        41.16,
+        -120.847,
+        24,
+        0
+      ],
+      [
+        43.595,
+        -121.451,
+        24,
+        0
+      ],
+      [
+        41.165,
+        -120.833,
         23,
         0
       ],
       [
-        43.323,
-        -121.871,
+        54.064,
+        -114.681,
+        23,
+        0
+      ],
+      [
+        57.387,
+        -117.126,
+        23,
+        0
+      ],
+      [
+        41.116,
+        -120.529,
         22,
         0
       ],
       [
-        43.327,
-        -121.867,
+        41.12,
+        -120.525,
         22,
         0
       ],
       [
-        49.512,
-        -100.587,
+        41.298,
+        -123.922,
+        22,
+        0
+      ],
+      [
+        56.604,
+        -117.315,
+        22,
+        0
+      ],
+      [
+        54.155,
+        -106.811,
         21,
         0
       ],
       [
-        41.659,
-        -121.999,
+        54.155,
+        -106.813,
         21,
         0
       ],
       [
-        41.306,
-        -120.948,
+        57.054,
+        -112.096,
         21,
         0
       ],
       [
-        49.515,
-        -100.588,
+        57.058,
+        -112.096,
         21,
         0
       ],
       [
-        43.026,
-        -121.71,
-        20,
-        0
-      ],
-      [
-        49.034,
-        -92.735,
-        20,
-        0
-      ],
-      [
-        49.038,
-        -92.741,
-        20,
-        0
-      ],
-      [
-        41.336,
-        -120.96,
+        41.895,
+        -122.283,
         19,
         0
       ],
       [
-        49.019,
-        -93.955,
+        54.156,
+        -106.792,
         19,
         0
       ],
       [
-        41.578,
-        -121.923,
+        42.414,
+        -124.356,
+        19,
+        0
+      ],
+      [
+        43.545,
+        -122.911,
+        19,
+        0
+      ],
+      [
+        52.981,
+        -102.987,
         18,
         0
       ],
       [
-        54.124,
-        -107.857,
+        57.108,
+        -116.729,
         18,
         0
       ],
       [
-        54.126,
-        -107.865,
+        57.382,
+        -117.139,
         18,
         0
       ],
       [
-        54.127,
-        -107.859,
-        18,
-        0
-      ],
-      [
-        49.034,
-        -92.746,
-        18,
-        0
-      ],
-      [
-        52.504,
-        -112.079,
-        18,
-        0
-      ],
-      [
-        47.157,
-        -114.238,
+        41.206,
+        -120.867,
         17,
         0
       ],
       [
-        43.03,
-        -121.72,
+        43.21,
+        -121.819,
         17,
         0
       ],
       [
-        56.895,
-        -117.047,
-        17,
-        0
-      ],
-      [
-        41.34,
-        -120.98,
-        17,
-        0
-      ],
-      [
-        41.458,
-        -122.665,
-        17,
-        0
-      ],
-      [
-        56.856,
-        -117.033,
-        17,
-        0
-      ],
-      [
-        42.425,
-        -123.618,
+        53.882,
+        -108.692,
         16,
         0
       ],
       [
-        42.428,
-        -123.619,
+        43.221,
+        -121.818,
         16,
         0
       ],
       [
-        56.845,
-        -117.058,
+        42.47,
+        -124.399,
         16,
         0
       ],
       [
-        48.046,
-        -95.265,
+        57.128,
+        -116.735,
         16,
         0
       ],
       [
-        41.574,
-        -121.927,
+        57.132,
+        -116.736,
         16,
         0
       ],
       [
-        41.577,
-        -121.928,
+        54.154,
+        -106.799,
         16,
         0
       ],
       [
-        46.012,
-        -96.051,
+        54.158,
+        -106.801,
+        16,
+        0
+      ],
+      [
+        59.979,
+        -117.241,
         15,
         0
       ],
       [
-        42.658,
-        -121.255,
-        14,
+        43.302,
+        -121.88,
+        15,
         0
       ],
       [
-        43.909,
+        43.303,
+        -121.875,
+        15,
+        0
+      ],
+      [
+        43.003,
+        -123.252,
+        15,
+        0
+      ],
+      [
+        42.218,
+        -122.965,
+        15,
+        0
+      ],
+      [
+        43.308,
+        -121.866,
+        15,
+        0
+      ],
+      [
+        57.041,
+        -112.098,
+        15,
+        0
+      ],
+      [
+        57.043,
+        -112.091,
+        15,
+        0
+      ],
+      [
+        41.194,
         -120.832,
         14,
         0
       ],
       [
-        43.908,
-        -120.837,
+        41.198,
+        -120.833,
         14,
         0
       ],
       [
-        41.326,
-        -120.977,
-        14,
-        0
-      ],
-      [
-        41.33,
-        -120.973,
-        14,
-        0
-      ],
-      [
-        43.045,
-        -121.759,
+        57.113,
+        -116.721,
         13,
         0
       ],
       [
-        56.891,
-        -117.046,
+        54.289,
+        -107.832,
         13,
         0
       ],
       [
-        48.885,
-        -92.947,
+        42.417,
+        -124.35,
         13,
         0
       ],
       [
-        52.508,
-        -112.082,
+        41.176,
+        -120.832,
         13,
         0
       ],
       [
-        43.025,
-        -121.72,
+        43.666,
+        -119.242,
         13,
         0
       ],
       [
-        41.343,
-        -121.005,
+        57.053,
+        -112.092,
         13,
         0
       ],
       [
-        50.624,
-        -105.854,
+        41.554,
+        -121.925,
         13,
         0
       ],
       [
-        50.628,
-        -105.856,
+        42.409,
+        -123.624,
         13,
         0
       ],
       [
-        43.032,
-        -121.725,
+        43.903,
+        -120.838,
         12,
         0
       ],
       [
-        56.855,
-        -117.042,
+        41.202,
+        -120.85,
         12,
         0
       ],
       [
-        44.621,
-        -107.251,
+        42.78,
+        -123.414,
         12,
         0
       ],
       [
-        59.95,
-        -117.258,
+        53.946,
+        -109.123,
         12,
         0
       ],
       [
-        41.338,
-        -120.97,
+        48.43,
+        -99.324,
         12,
         0
       ],
       [
-        47.576,
-        -97.332,
+        41.144,
+        -120.816,
         12,
         0
       ],
       [
-        48.864,
-        -92.945,
+        41.175,
+        -120.821,
+        12,
+        0
+      ],
+      [
+        41.176,
+        -120.816,
+        12,
+        0
+      ],
+      [
+        41.791,
+        -122.467,
         11,
         0
       ],
       [
-        45.104,
-        -119.12,
+        42.413,
+        -123.626,
         11,
         0
       ],
       [
-        42.429,
-        -123.614,
+        42.417,
+        -123.627,
+        11,
+        0
+      ],
+      [
+        41.795,
+        -122.133,
+        11,
+        0
+      ],
+      [
+        41.193,
+        -120.821,
+        11,
+        0
+      ],
+      [
+        43.571,
+        -123.01,
+        11,
+        0
+      ],
+      [
+        41.479,
+        -90.831,
+        11,
+        0
+      ],
+      [
+        53.815,
+        -111.123,
         10,
         0
       ],
       [
-        44.024,
-        -96.604,
+        42.926,
+        -124.152,
         10,
         0
       ],
       [
-        59.93,
-        -117.276,
+        54.068,
+        -114.682,
         10,
         0
       ],
       [
-        52.013,
-        -102.973,
+        59.972,
+        -117.245,
         10,
         0
       ],
       [
-        42.575,
-        -121.753,
+        59.975,
+        -117.237,
         10,
         0
       ],
       [
-        41.641,
-        -87.134,
+        42.07,
+        -119.681,
         10,
         0
       ],
       [
-        41.64,
-        -87.141,
+        42.338,
+        -122.605,
         10,
         0
       ],
       [
-        44.63,
-        -107.213,
-        10,
-        0
-      ],
-      [
-        42.427,
-        -122.425,
+        43.208,
+        -121.808,
         9,
         0
       ],
       [
-        42.428,
-        -122.421,
+        41.573,
+        -121.901,
         9,
         0
       ],
       [
-        43.307,
-        -123.663,
+        41.577,
+        -121.902,
         9,
         0
       ],
       [
-        46.422,
-        -98.258,
+        52.922,
+        -114.823,
         9,
         0
       ],
       [
-        46.207,
-        -97.849,
+        56.602,
+        -117.316,
         9,
         0
       ],
       [
-        49.01,
-        -93.941,
+        56.605,
+        -117.317,
         9,
         0
       ],
       [
-        41.31,
-        -120.944,
+        59.974,
+        -117.203,
         9,
         0
       ],
       [
-        42.647,
-        -121.249,
+        41.208,
+        -120.857,
         9,
         0
       ],
       [
-        45.203,
-        -119.092,
+        56.473,
+        -117.294,
         9,
         0
       ],
       [
-        52.506,
-        -112.088,
+        42.804,
+        -80.097,
         8,
         0
       ],
       [
-        59.931,
-        -117.275,
+        42.171,
+        -123.416,
         8,
         0
       ],
       [
-        42.467,
-        -124.263,
+        49.625,
+        -92.02,
         8,
         0
       ],
       [
-        54.125,
-        -107.85,
+        43.595,
+        -121.447,
         8,
         0
       ],
       [
-        43.041,
-        -121.738,
+        42.412,
+        -124.355,
         8,
         0
       ],
       [
-        52.309,
-        -113.557,
+        53.865,
+        -108.527,
         8,
         0
       ],
       [
-        44.625,
-        -107.256,
+        49.632,
+        -91.997,
         8,
         0
       ],
       [
-        44.626,
-        -107.25,
+        54.015,
+        -104.54,
         8,
         0
       ],
       [
-        49.008,
-        -93.953,
+        54.143,
+        -106.826,
         8,
         0
       ],
       [
-        48.868,
-        -92.94,
+        54.144,
+        -106.824,
         8,
         0
       ],
       [
-        41.112,
-        -120.536,
+        54.149,
+        -106.826,
         8,
         0
       ],
       [
-        49.016,
-        -93.947,
+        54.149,
+        -106.82,
         8,
         0
       ],
       [
-        43.036,
-        -121.722,
+        49.627,
+        -92.008,
+        8,
+        0
+      ],
+      [
+        41.462,
+        -81.668,
+        7,
+        0
+      ],
+      [
+        41.137,
+        -120.814,
+        7,
+        0
+      ],
+      [
+        50.589,
+        -102.413,
+        7,
+        0
+      ],
+      [
+        41.346,
+        -120.926,
+        7,
+        0
+      ],
+      [
+        41.806,
+        -122.908,
+        7,
+        0
+      ],
+      [
+        41.793,
+        -122.465,
         7,
         0
       ],
       [
         43.274,
-        -79.797,
+        -79.798,
         7,
         0
       ],
       [
-        47.51,
-        -98.539,
+        48.157,
+        -116.641,
         7,
         0
       ],
       [
-        44.602,
-        -121.638,
+        43.321,
+        -121.854,
         7,
         0
       ],
       [
-        44.603,
-        -121.633,
+        43.275,
+        -123.754,
         7,
         0
       ],
       [
-        44.606,
-        -121.639,
+        43.277,
+        -123.761,
         7,
         0
       ],
       [
-        41.113,
-        -120.531,
+        55.481,
+        -117.338,
         7,
         0
       ],
       [
-        43.028,
-        -121.784,
+        42.008,
+        -119.684,
         7,
         0
       ],
       [
-        43.031,
-        -121.785,
+        52.897,
+        -111.421,
         7,
         0
       ],
       [
-        48.771,
-        -92.894,
+        43.198,
+        -121.805,
         7,
         0
       ],
       [
-        52.899,
-        -111.425,
+        52.844,
+        -108.563,
         7,
         0
       ],
       [
-        48.758,
-        -92.879,
+        41.899,
+        -122.222,
         7,
         0
       ],
       [
-        48.759,
-        -92.874,
-        7,
-        0
-      ],
-      [
-        43.038,
-        -121.782,
-        7,
-        0
-      ],
-      [
-        44.616,
-        -121.641,
-        7,
-        0
-      ],
-      [
-        46.331,
-        -97.282,
-        7,
-        0
-      ],
-      [
-        42.466,
-        -124.253,
-        7,
-        0
-      ],
-      [
-        42.644,
-        -123.105,
-        7,
-        0
-      ],
-      [
-        42.64,
-        -123.104,
-        7,
-        0
-      ],
-      [
-        41.368,
-        -84.923,
-        7,
-        0
-      ],
-      [
-        55.472,
-        -123.662,
-        7,
-        0
-      ],
-      [
-        47.573,
-        -97.331,
-        7,
-        0
-      ],
-      [
-        41.83,
-        -123.337,
+        48.786,
+        -117.497,
         6,
         0
       ],
       [
-        41.618,
-        -87.329,
+        43.543,
+        -122.904,
+        6,
+        0
+      ],
+      [
+        41.453,
+        -81.674,
         6,
         0
       ],
@@ -17073,165 +17161,225 @@
         0
       ],
       [
-        43.904,
-        -120.818,
+        43.304,
+        -121.865,
         6,
         0
       ],
       [
-        43.908,
-        -120.819,
+        41.205,
+        -120.851,
         6,
         0
       ],
       [
-        51.869,
-        -101.575,
+        45.944,
+        -113.028,
         6,
+        0
+      ],
+      [
+        41.292,
+        -123.914,
+        6,
+        0
+      ],
+      [
+        53.881,
+        -108.696,
+        6,
+        0
+      ],
+      [
+        41.366,
+        -84.924,
+        6,
+        0
+      ],
+      [
+        56.542,
+        -119.317,
+        6,
+        0
+      ],
+      [
+        52.971,
+        -102.996,
+        6,
+        0
+      ],
+      [
+        42.177,
+        -123.424,
+        6,
+        0
+      ],
+      [
+        41.329,
+        -120.947,
+        6,
+        0
+      ],
+      [
+        53.489,
+        -115.597,
+        6,
+        0
+      ],
+      [
+        54.148,
+        -106.788,
+        6,
+        0
+      ],
+      [
+        48.154,
+        -116.646,
+        6,
+        0
+      ],
+      [
+        55.897,
+        -117.032,
+        6,
+        0
+      ],
+      [
+        42.806,
+        -80.096,
+        6,
+        0
+      ],
+      [
+        43.907,
+        -120.839,
+        6,
+        0
+      ],
+      [
+        41.335,
+        -120.96,
+        5,
+        0
+      ],
+      [
+        43.909,
+        -120.825,
+        5,
+        0
+      ],
+      [
+        49.498,
+        -98.787,
+        5,
+        0
+      ],
+      [
+        42.01,
+        -119.689,
+        5,
+        0
+      ],
+      [
+        46.468,
+        -120.517,
+        5,
+        0
+      ],
+      [
+        56.659,
+        -121.498,
+        5,
+        0
+      ],
+      [
+        43.093,
+        -115.664,
+        5,
+        0
+      ],
+      [
+        44.376,
+        -78.606,
+        5,
+        0
+      ],
+      [
+        54.068,
+        -114.69,
+        5,
+        0
+      ],
+      [
+        41.617,
+        -87.332,
+        5,
+        0
+      ],
+      [
+        57.127,
+        -116.724,
+        5,
+        0
+      ],
+      [
+        48.801,
+        -117.528,
+        5,
+        0
+      ],
+      [
+        54.155,
+        -106.818,
+        5,
+        0
+      ],
+      [
+        50.587,
+        -102.42,
+        5,
+        0
+      ],
+      [
+        49.78,
+        -93.191,
+        5,
+        0
+      ],
+      [
+        55.389,
+        -115.477,
+        5,
+        0
+      ],
+      [
+        42.941,
+        -122.835,
+        5,
         0
       ],
       [
         41.453,
-        -81.673,
-        6,
-        0
-      ],
-      [
-        41.623,
-        -123.104,
-        6,
-        0
-      ],
-      [
-        48.925,
-        -92.955,
-        6,
-        0
-      ],
-      [
-        48.929,
-        -92.956,
-        6,
-        0
-      ],
-      [
-        49.758,
-        -114.452,
-        6,
-        0
-      ],
-      [
-        43.025,
-        -121.783,
-        6,
-        0
-      ],
-      [
-        42.72,
-        -97.029,
-        6,
-        0
-      ],
-      [
-        43.587,
-        -121.664,
-        6,
-        0
-      ],
-      [
-        45.101,
-        -119.113,
-        6,
-        0
-      ],
-      [
-        41.678,
-        -87.431,
-        6,
-        0
-      ],
-      [
-        44.826,
-        -94.01,
+        -81.675,
         5,
         0
       ],
       [
-        42.459,
-        -124.269,
+        41.573,
+        -121.906,
         5,
         0
       ],
       [
-        42.463,
-        -124.264,
+        41.576,
+        -121.907,
         5,
         0
       ],
       [
-        41.34,
-        -96.895,
-        5,
-        0
-      ],
-      [
-        48.925,
-        -92.949,
-        5,
-        0
-      ],
-      [
-        43.329,
-        -121.877,
-        5,
-        0
-      ],
-      [
-        49.513,
-        -100.581,
-        5,
-        0
-      ],
-      [
-        42.424,
-        -122.425,
-        5,
-        0
-      ],
-      [
-        57.051,
-        -111.62,
-        5,
-        0
-      ],
-      [
-        41.339,
-        -120.932,
-        5,
-        0
-      ],
-      [
-        55.838,
-        -121.657,
-        5,
-        0
-      ],
-      [
-        41.46,
-        -122.656,
-        5,
-        0
-      ],
-      [
-        41.364,
-        -84.922,
-        5,
-        0
-      ],
-      [
-        53.818,
-        -108.684,
-        5,
+        54.9,
+        -112.6,
+        4,
         0
       ],
       [
@@ -17241,440 +17389,410 @@
         0
       ],
       [
-        41.452,
-        -81.675,
+        57.384,
+        -117.121,
         4,
         0
       ],
       [
-        43.955,
-        -95.263,
+        45.837,
+        -73.249,
         4,
         0
       ],
       [
-        41.204,
-        -123.855,
+        41.346,
+        -120.985,
         4,
         0
       ],
       [
-        43.311,
-        -123.665,
+        41.429,
+        -122.823,
         4,
         0
       ],
       [
-        43.892,
-        -98.89,
+        48.729,
+        -117.477,
         4,
         0
       ],
       [
-        42.138,
-        -122.47,
+        56.541,
+        -119.308,
         4,
         0
       ],
       [
-        41.567,
-        -84.056,
+        44.172,
+        -81.081,
         4,
         0
       ],
       [
-        41.237,
-        -123.908,
+        43.322,
+        -123.611,
         4,
         0
       ],
       [
-        41.237,
-        -123.903,
+        43.312,
+        -121.862,
         4,
         0
       ],
       [
-        43.042,
-        -121.753,
+        53.865,
+        -108.534,
+        4,
+        0
+      ],
+      [
+        41.82,
+        -122.914,
+        4,
+        0
+      ],
+      [
+        43.315,
+        -121.863,
+        4,
+        0
+      ],
+      [
+        41.179,
+        -87.858,
         4,
         0
       ],
       [
         41.37,
-        -84.914,
+        -84.915,
         4,
         0
       ],
       [
-        46.08,
-        -98.22,
+        48.786,
+        -117.449,
         4,
         0
       ],
       [
-        43.927,
-        -95.12,
+        58.519,
+        -115.723,
         4,
         0
       ],
       [
-        42.588,
-        -71.807,
+        55.437,
+        -118.299,
         4,
         0
       ],
       [
-        42.466,
-        -124.269,
+        53.629,
+        -104.572,
         4,
         0
       ],
       [
-        41.181,
-        -87.86,
+        56.546,
+        -119.311,
         4,
         0
       ],
       [
-        41.116,
-        -85.348,
+        41.693,
+        -92.53,
         4,
         0
       ],
       [
-        45.072,
-        -83.404,
+        49.739,
+        -98.299,
         4,
         0
       ],
       [
-        43.333,
-        -121.886,
+        41.576,
+        -121.942,
         4,
         0
       ],
       [
-        41.464,
-        -81.675,
-        4,
-        0
-      ],
-      [
-        43.264,
-        -79.814,
-        4,
-        0
-      ],
-      [
-        43.27,
-        -79.813,
-        4,
-        0
-      ],
-      [
-        41.68,
-        -87.419,
-        4,
-        0
-      ],
-      [
-        51.871,
-        -101.575,
+        51.796,
+        -100.598,
         3,
         0
       ],
       [
-        43.807,
-        -87.759,
+        48.785,
+        -117.492,
         3,
         0
       ],
       [
-        52.273,
-        -112.894,
+        41.321,
+        -120.954,
         3,
         0
       ],
       [
-        42.802,
-        -80.102,
+        53.327,
+        -112.382,
         3,
         0
       ],
       [
-        42.806,
-        -80.101,
+        41.925,
+        -89.842,
         3,
         0
       ],
       [
-        42.804,
-        -80.095,
+        52.307,
+        -113.558,
         3,
         0
       ],
       [
-        41.619,
-        -123.107,
+        52.312,
+        -113.553,
         3,
         0
       ],
       [
-        51.251,
-        -97.827,
+        50.534,
+        -97.592,
         3,
         0
       ],
       [
-        41.671,
-        -87.466,
+        58.519,
+        -115.725,
         3,
         0
       ],
       [
-        41.271,
-        -97.014,
+        41.64,
+        -87.405,
         3,
         0
       ],
       [
-        41.642,
-        -87.41,
+        42.828,
+        -122.916,
         3,
         0
       ],
       [
-        41.466,
-        -83.371,
+        48.727,
+        -117.512,
         3,
         0
       ],
       [
-        43.038,
-        -121.787,
+        41.682,
+        -87.427,
         3,
         0
       ],
       [
-        42.289,
-        -95.128,
+        41.82,
+        -122.915,
         3,
         0
       ],
       [
-        42.747,
-        -122.586,
+        50.516,
+        -104.628,
         3,
         0
       ],
       [
-        42.75,
-        -122.579,
+        41.832,
+        -123.379,
         3,
         0
       ],
       [
-        50.632,
-        -100.936,
+        48.795,
+        -117.506,
         3,
         0
       ],
       [
-        41.491,
-        -90.883,
+        51.856,
+        -101.944,
         3,
         0
       ],
       [
-        49.352,
-        -99.781,
+        48.753,
+        -98.256,
         3,
         0
       ],
       [
-        41.129,
-        -121.687,
+        43.269,
+        -79.806,
         3,
         0
       ],
       [
-        41.4,
-        -99.68,
+        50.897,
+        -105.322,
         3,
         0
       ],
       [
-        46.622,
-        -119.807,
+        42.885,
+        -116.597,
         3,
         0
       ],
       [
-        44.995,
-        -74.044,
+        51.872,
+        -101.58,
         3,
         0
       ],
       [
-        55.894,
-        -117.794,
+        41.368,
+        -84.925,
         3,
         0
       ],
       [
-        49.744,
-        -114.451,
+        49.815,
+        -118.064,
         3,
         0
       ],
       [
-        49.747,
-        -114.45,
+        41.311,
+        -120.95,
         3,
         0
       ],
       [
-        49.748,
-        -114.456,
+        41.311,
+        -120.955,
         3,
         0
       ],
       [
-        51.857,
-        -101.941,
+        49.017,
+        -95.29,
         3,
         0
       ],
       [
-        42.422,
-        -96.921,
+        41.146,
+        -120.822,
         3,
         0
       ],
       [
-        50.537,
-        -96.191,
-        3,
-        0
-      ],
-      [
-        41.833,
-        -123.381,
-        3,
-        0
-      ],
-      [
-        43.157,
-        -73.061,
-        3,
-        0
-      ],
-      [
-        42.811,
-        -80.095,
-        3,
-        0
-      ],
-      [
-        53.248,
-        -122.858,
-        3,
-        0
-      ],
-      [
-        53.249,
-        -122.866,
-        3,
-        0
-      ],
-      [
-        44.528,
-        -102.479,
-        3,
-        0
-      ],
-      [
-        42.728,
-        -97.065,
-        3,
-        0
-      ],
-      [
-        42.803,
-        -80.106,
-        3,
-        0
-      ],
-      [
-        43.315,
-        -123.661,
-        3,
-        0
-      ],
-      [
-        41.834,
-        -123.333,
-        3,
-        0
-      ],
-      [
-        43.036,
-        -121.726,
-        3,
-        0
-      ],
-      [
-        54.122,
-        -107.848,
-        3,
-        0
-      ],
-      [
-        51.857,
-        -101.932,
+        41.832,
+        -92.418,
         3,
         0
       ],
       [
         46.517,
-        -84.395,
-        3,
-        0
-      ],
-      [
-        41.206,
-        -123.855,
+        -84.396,
         3,
         0
       ],
       [
         41.227,
-        -83.21,
+        -83.211,
         2,
         0
       ],
       [
-        41.463,
-        -81.671,
+        56.85,
+        -117.048,
         2,
         0
       ],
       [
-        46.545,
-        -98.727,
+        48.604,
+        -114.645,
         2,
         0
       ],
       [
-        41.684,
-        -97.691,
+        57.633,
+        -117.241,
         2,
         0
       ],
       [
-        42.766,
-        -82.452,
+        41.342,
+        -120.923,
+        2,
+        0
+      ],
+      [
+        54.278,
+        -110.533,
+        2,
+        0
+      ],
+      [
+        56.836,
+        -117.043,
+        2,
+        0
+      ],
+      [
+        41.46,
+        -81.679,
+        2,
+        0
+      ],
+      [
+        41.337,
+        -120.985,
+        2,
+        0
+      ],
+      [
+        46.586,
+        -121.077,
+        2,
+        0
+      ],
+      [
+        50.233,
+        -118.468,
+        2,
+        0
+      ],
+      [
+        55.964,
+        -120.003,
+        2,
+        0
+      ],
+      [
+        41.325,
+        -92.773,
+        2,
+        0
+      ],
+      [
+        41.496,
+        -95.135,
+        2,
+        0
+      ],
+      [
+        41.469,
+        -83.367,
         2,
         0
       ],
@@ -17685,26 +17803,38 @@
         0
       ],
       [
-        41.153,
-        -121.732,
+        57.63,
+        -117.25,
         2,
         0
       ],
       [
-        42.285,
-        -83.119,
+        41.666,
+        -122.006,
         2,
         0
       ],
       [
-        41.484,
-        -90.825,
+        49.756,
+        -114.438,
         2,
         0
       ],
       [
-        44.919,
-        -72.425,
+        41.337,
+        -120.933,
+        2,
+        0
+      ],
+      [
+        48.602,
+        -114.642,
+        2,
+        0
+      ],
+      [
+        55.433,
+        -118.366,
         2,
         0
       ],
@@ -17715,80 +17845,128 @@
         0
       ],
       [
-        41.629,
-        -123.086,
+        57.804,
+        -117.779,
         2,
         0
       ],
       [
-        47.047,
-        -96.406,
+        41.332,
+        -120.979,
         2,
         0
       ],
       [
-        45.838,
-        -73.255,
+        43.264,
+        -79.808,
         2,
         0
       ],
       [
-        42.562,
-        -94.658,
+        46.583,
+        -121.059,
         2,
         0
       ],
       [
-        51.855,
-        -101.943,
+        46.589,
+        -121.056,
         2,
         0
       ],
       [
-        51.855,
-        -101.934,
+        54.613,
+        -118.663,
         2,
         0
       ],
       [
-        42.765,
-        -82.462,
+        41.345,
+        -120.923,
+        2,
+        0
+      ],
+      [
+        51.854,
+        -101.946,
+        2,
+        0
+      ],
+      [
+        51.854,
+        -101.936,
+        2,
+        0
+      ],
+      [
+        45.073,
+        -83.405,
+        2,
+        0
+      ],
+      [
+        42.151,
+        -124.312,
+        2,
+        0
+      ],
+      [
+        43.682,
+        -81.055,
         2,
         0
       ],
       [
         41.133,
-        -80.69,
+        -80.691,
         2,
         0
       ],
       [
-        41.456,
-        -81.687,
+        55.441,
+        -118.37,
         2,
         0
       ],
       [
-        41.633,
-        -87.133,
+        56.722,
+        -121.204,
         2,
         0
       ],
       [
-        52.864,
-        -122.546,
+        41.244,
+        -123.947,
         2,
         0
       ],
       [
-        41.558,
-        -96.136,
+        48.303,
+        -117.378,
         2,
         0
       ],
       [
-        41.337,
-        -96.894,
+        43.042,
+        -121.78,
+        2,
+        0
+      ],
+      [
+        41.857,
+        -122.153,
+        2,
+        0
+      ],
+      [
+        47.121,
+        -114.765,
+        2,
+        0
+      ],
+      [
+        48.806,
+        -117.438,
         2,
         0
       ],
@@ -17799,38 +17977,62 @@
         0
       ],
       [
-        41.673,
-        -87.455,
-        2,
-        0
-      ],
-      [
-        51.799,
-        -100.598,
-        2,
-        0
-      ],
-      [
-        45.064,
-        -84.826,
-        2,
-        0
-      ],
-      [
-        43.188,
+        43.187,
         -84.842,
         2,
         0
       ],
       [
-        55.021,
-        -118.857,
+        47.13,
+        -114.709,
         2,
         0
       ],
       [
-        41.441,
-        -123.977,
+        41.638,
+        -87.133,
+        2,
+        0
+      ],
+      [
+        55.594,
+        -119.425,
+        2,
+        0
+      ],
+      [
+        57.051,
+        -111.624,
+        2,
+        0
+      ],
+      [
+        57.631,
+        -117.256,
+        2,
+        0
+      ],
+      [
+        53.797,
+        -106.889,
+        2,
+        0
+      ],
+      [
+        46.468,
+        -122.002,
+        2,
+        0
+      ],
+      [
+        46.468,
+        -122.006,
+        2,
+        0
+      ],
+      [
+        50.955,
+        -98.413,
         2,
         0
       ],
@@ -17841,350 +18043,386 @@
         0
       ],
       [
-        43.068,
-        -80.857,
-        2,
-        0
-      ],
-      [
-        48.77,
-        -92.881,
-        2,
-        0
-      ],
-      [
-        55.021,
-        -118.851,
-        2,
-        0
-      ],
-      [
         43.275,
-        -79.803,
+        -79.804,
         2,
         0
       ],
       [
-        46.515,
-        -84.397,
+        48.725,
+        -117.484,
         2,
         0
       ],
       [
-        41.553,
-        -121.919,
+        53.789,
+        -108.475,
         2,
         0
       ],
       [
-        41.224,
-        -83.215,
+        42.811,
+        -80.093,
         2,
         0
       ],
       [
-        41.481,
-        -90.831,
+        55.865,
+        -119.328,
         2,
         0
       ],
       [
-        52.528,
-        -102.724,
+        53.669,
+        -114.305,
+        2,
+        0
+      ],
+      [
+        57.803,
+        -117.774,
+        2,
+        0
+      ],
+      [
+        56.507,
+        -121.197,
+        2,
+        0
+      ],
+      [
+        52.755,
+        -115.166,
+        2,
+        0
+      ],
+      [
+        48.732,
+        -117.466,
+        2,
+        0
+      ],
+      [
+        41.343,
+        -121.004,
+        2,
+        0
+      ],
+      [
+        56.788,
+        -120.904,
         1,
         0
       ],
       [
-        52.528,
-        -102.73,
+        48.367,
+        -117.237,
         1,
         0
       ],
       [
-        54.61,
-        -118.552,
+        48.777,
+        -117.445,
         1,
         0
       ],
       [
-        42.053,
-        -91.398,
+        48.782,
+        -117.45,
         1,
         0
       ],
       [
-        41.415,
-        -88.183,
+        48.969,
+        -118.502,
         1,
         0
       ],
       [
-        41.475,
-        -81.663,
+        41.118,
+        -85.35,
         1,
         0
       ],
       [
-        41.477,
-        -81.669,
+        55.094,
+        -118.205,
         1,
         0
       ],
       [
-        42.924,
-        -124.205,
+        41.667,
+        -91.44,
         1,
         0
       ],
       [
-        53.103,
-        -122.818,
+        41.643,
+        -87.141,
         1,
         0
       ],
       [
-        53.25,
-        -122.876,
+        41.678,
+        -87.419,
         1,
         0
       ],
       [
-        41.925,
-        -89.84,
-        1,
-        0
-      ],
-      [
-        42.284,
-        -83.122,
+        50.132,
+        -96.906,
         1,
         0
       ],
       [
         41.671,
-        -87.463,
+        -87.464,
         1,
         0
       ],
       [
-        41.626,
-        -87.365,
+        43.703,
+        -88.386,
         1,
         0
       ],
       [
-        43.704,
-        -88.385,
+        53.216,
+        -108.851,
         1,
         0
       ],
       [
-        50.474,
-        -99.176,
+        56.861,
+        -117.072,
         1,
         0
       ],
       [
-        49.039,
-        -103.817,
+        57.145,
+        -117.616,
         1,
         0
       ],
       [
-        49.494,
-        -98.789,
+        48.809,
+        -117.521,
         1,
         0
       ],
       [
-        43.017,
-        -96.647,
+        42.35,
+        -103.254,
         1,
         0
       ],
       [
-        41.555,
-        -121.937,
+        42.08,
+        -97.363,
         1,
         0
       ],
       [
-        43.316,
-        -123.667,
+        48.794,
+        -117.441,
         1,
         0
       ],
       [
-        42.283,
-        -83.114,
+        48.798,
+        -117.44,
         1,
         0
       ],
       [
-        42.82,
-        -85.999,
+        56.512,
+        -121.208,
         1,
         0
       ],
       [
-        49.745,
-        -114.44,
+        55.864,
+        -119.323,
+        1,
+        0
+      ],
+      [
+        48.738,
+        -117.481,
+        1,
+        0
+      ],
+      [
+        41.927,
+        -89.84,
         1,
         0
       ],
       [
         45.063,
-        -84.825,
+        -84.826,
+        1,
+        0
+      ],
+      [
+        42.822,
+        -85.998,
+        1,
+        0
+      ],
+      [
+        41.63,
+        -87.144,
+        1,
+        0
+      ],
+      [
+        44.885,
+        -123.315,
+        1,
+        0
+      ],
+      [
+        41.461,
+        -122.668,
         1,
         0
       ],
       [
         42.053,
-        -73.977,
+        -73.978,
         1,
         0
       ],
       [
-        47.924,
-        -103.787,
+        57.009,
+        -111.481,
         1,
         0
       ],
       [
-        41.04,
-        -123.922,
+        48.366,
+        -117.232,
         1,
         0
       ],
       [
-        41.023,
-        -123.925,
+        51.869,
+        -105.468,
         1,
         0
       ],
       [
-        55.821,
-        -118.224,
+        48.661,
+        -116.212,
         1,
         0
       ],
       [
-        41.623,
-        -87.35,
+        41.669,
+        -87.455,
         1,
         0
       ],
       [
-        55.964,
-        -120.002,
+        57.144,
+        -117.618,
         1,
         0
       ],
       [
-        42.946,
-        -82.417,
+        41.237,
+        -123.908,
         1,
         0
       ],
       [
-        45.386,
-        -77.62,
+        52.632,
+        -114.905,
         1,
         0
       ],
       [
         48.19,
-        -64.92,
+        -64.923,
         1,
         0
       ],
       [
-        41.628,
-        -87.146,
+        51.251,
+        -97.826,
         1,
         0
       ],
       [
         41.415,
-        -88.186,
+        -88.187,
         1,
         0
       ],
       [
-        48.494,
-        -102.902,
+        48.109,
+        -114.586,
         1,
         0
       ],
       [
-        48.719,
-        -103.667,
+        46.443,
+        -122.24,
         1,
         0
       ],
       [
-        48.807,
-        -103.323,
+        42.284,
+        -83.113,
         1,
         0
       ],
       [
-        42.725,
+        42.945,
+        -82.418,
+        1,
+        0
+      ],
+      [
+        41.613,
+        -87.328,
+        1,
+        0
+      ],
+      [
+        46.583,
+        -121.079,
+        1,
+        0
+      ],
+      [
+        42.724,
         -83.262,
         1,
         0
       ],
       [
-        47.473,
-        -103.215,
+        55.546,
+        -114.852,
         1,
         0
       ],
       [
-        55.301,
-        -119.134,
-        1,
-        0
-      ],
-      [
-        47.358,
-        -101.834,
-        1,
-        0
-      ],
-      [
-        42.481,
-        -87.884,
+        49.823,
+        -118.061,
         1,
         0
       ],
       [
         41.634,
-        -83.504,
+        -83.505,
         1,
         0
       ],
       [
-        48.811,
-        -103.328,
-        1,
-        0
-      ],
-      [
-        46.73,
-        -92.077,
-        1,
-        0
-      ],
-      [
-        48.835,
-        -103.008,
-        1,
-        0
-      ],
-      [
-        54.956,
-        -119.728,
+        42.481,
+        -87.885,
         1,
         0
       ],
@@ -18195,62 +18433,62 @@
         0
       ],
       [
-        42.082,
-        -97.364,
-        1,
-        0
-      ],
-      [
-        42.214,
-        -89.662,
-        1,
-        0
-      ],
-      [
-        44.168,
-        -87.702,
+        57.141,
+        -117.615,
         1,
         0
       ],
       [
         42.306,
-        -83.153,
+        -83.154,
         1,
         0
       ],
       [
-        47.302,
-        -103.114,
+        44.168,
+        -87.703,
         1,
         0
       ],
       [
-        42.089,
-        -83.421,
+        48.351,
+        -117.254,
         1,
         0
       ],
       [
-        55.595,
-        -119.427,
+        42.088,
+        -83.422,
         1,
         0
       ],
       [
-        55.699,
-        -119.719,
+        54.461,
+        -118.412,
         1,
         0
       ],
       [
         41.775,
-        -89.607,
+        -89.608,
         1,
         0
       ],
       [
-        47.731,
-        -103.319,
+        48.375,
+        -117.241,
+        1,
+        0
+      ],
+      [
+        48.894,
+        -117.962,
+        1,
+        0
+      ],
+      [
+        53.954,
+        -117.241,
         1,
         0
       ],
@@ -18261,74 +18499,68 @@
         0
       ],
       [
-        48.116,
-        -104.387,
+        41.46,
+        -122.655,
         1,
         0
       ],
       [
-        47.478,
-        -95.645,
+        41.461,
+        -122.658,
         1,
         0
       ],
       [
-        56.435,
-        -117.278,
+        48.291,
+        -117.403,
         1,
         0
       ],
       [
-        48.638,
-        -103.315,
+        46.448,
+        -122.226,
         1,
         0
       ],
       [
-        41.952,
-        -88.145,
+        50.956,
+        -98.415,
         1,
         0
       ],
       [
-        47.355,
-        -101.837,
+        46.09,
+        -123.278,
         1,
         0
       ],
       [
-        50.957,
-        -98.413,
-        1,
-        0
-      ],
-      [
-        48.509,
-        -95.846,
+        53.623,
+        -116.86,
         0,
         0
       ],
       [
-        48.208,
-        -104.399,
+        56.641,
+        -121.514,
         0,
         0
       ],
       [
-        54.103,
-        -116.621,
+        46.48,
+        -122.051,
         0,
         0
       ],
       [
-        41.331,
-        -89.081,
-        0,
-        0
-      ],
-      [
-        54.827,
+        54.824,
         -115.117,
+        0,
+        0
+      ],
+      [
+        55.469,
+        -120.165,
         0,
         0
       ]
