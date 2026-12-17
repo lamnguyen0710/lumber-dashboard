@@ -682,7 +682,7 @@
         },
         {
           "period": "2026-12",
-          "framing_composite": 555
+          "framing_composite": 535
         }
       ]
     },
@@ -1532,15 +1532,21 @@
         },
         {
           "period": "2026-09",
-          "total": 1191,
-          "single_family": 831,
-          "multi_family": 360
+          "total": 1197,
+          "single_family": 833,
+          "multi_family": 364
         },
         {
           "period": "2026-10",
-          "total": 1309,
-          "single_family": 864,
-          "multi_family": 445
+          "total": 1282,
+          "single_family": 841,
+          "multi_family": 441
+        },
+        {
+          "period": "2026-11",
+          "total": 1191,
+          "single_family": 786,
+          "multi_family": 405
         }
       ]
     },
@@ -2399,6 +2405,12 @@
           "total": 1297,
           "single_family": 777,
           "multi_family": 520
+        },
+        {
+          "period": "2026-11",
+          "total": 1191,
+          "single_family": 743,
+          "multi_family": 448
         }
       ]
     },
@@ -2576,8 +2588,50 @@
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-17T12:26:16.942Z",
+      "fetchedAt": "2026-12-17T21:43:25.138Z",
       "items": [
+        {
+          "title": "U.S. softwood lumber imports falling to lowest level since 2013",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWFBrZFBaX3dTY1NzdTB0eTlvejlYYUxjR1Ztb3pHN2ZsOVVwYkwteDBhemFkdk92VE1kRG42SGtYYmt0Rml6dERkR2V3aUwwNUI2Q3dNbGdpRTBJYVdCQThMWWdTS1puUW1sSE1mQVdFamFKSHlrTXIwUFE3R1ZGd1Z0LVhMYXU0TkJtTjlvY25PdUVNMzZmSW5WOWR0dkZtQnpMVEtwdFFrQlpDdEx5Wlh5dFpDSHBvVUJPcVZ3SUU2S2QxUTc2dW80cGQ5dmYwVmMw?oc=5",
+          "source": "Northern Ontario Business",
+          "date": "2026-12-17T20:00:00.000Z"
+        },
+        {
+          "title": "Canadian softwood lumber producer prices fall 4.8% in November",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVko5eWtzOEV1RHB0QzUyMG93TUU3Ul9aRG1TSkJsVnotdDVkX0U5MUJVUmpWOWFZMHFmNmdrZEgyLVl3bHk5MXpjaWRSdnRTcmVvblNuVXo2blFfRG5LY2tJNkJGZW5VcENoSXpXNThiZjBZVnRjdVg1bUlkOFpXRkFXR1ZIWWRZR1h3ekVsY1lOamd4RVBocHljWV9VNXByVklR?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-17T16:51:08.000Z"
+        },
+        {
+          "title": "BC-Lumber Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWw4LWxhNVdIUi0zcm5UUjVjcnFLQTVQU0QzS1phVmYtS2lmWXhNVllJQTJmT0FPOThFdzZDMndHVU5YaXlZWlJ0eldMYVRGaHJINlU0bUlmY0pnbHA4cWRJZ2NZLU85ZTBzV2ZPWFdPbHExc0RsdnJFc3hHT1gzSXB5Sk4zM3laQ2FsMkNaWUFlclROX1BtcFk2NlJfU21fUTgzQlZLV3J1Wms?oc=5",
+          "source": "WFMZ.com",
+          "date": "2026-12-17T15:30:12.000Z"
+        },
+        {
+          "title": "Canfor's lawsuit over U.S. lumber duties goes on after court denies dismissal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1I4MzRJVWthVGVWaWRiREQtZ2VtU0Z0UlVFemxIeFdQN0RIaG9ZYnhnelh4TWNiZk5lOUlJcTMydC1HcWVYVGVIcEpFNk1Bdzk1Qnp6ZnVTMmt4YW1CcEhjM09JbDJUdUQtTUdQc0Fydk5JOWZ2YkFTR29mdnhYUno1RldCUUZyOFJXNUNydUpUSW55aDdQdGlhRDg1eXhjdTZFeG94WDNFVWJPX1pHZl8zREVMZw?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-17T15:00:09.000Z"
+        },
+        {
+          "title": "GreenFirst Forest Products Gains Ground with Lumber Market Momentum in View",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXhqZGNSckRneEVKbklJbUFvUjFqZ0pualpTTXJtd1JaSjhyTHVIcFJoVEtubFp3YllCX1dUZHBzVlhnMm9YVVVyeXZaMVI3cU9IVVRENGRBTlZnYlFzMm5pZVJjdEN2SWJXTGlKQ0ZhTHE4d21WN3NZSF8zbHF4ZC1CWXM2dHlNV1hRb2tLSkxSYWROTHRzUHRxSzBZY3BhX21GZklHMUlUN3ZGYUtUWQ?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-17T12:44:00.000Z"
+        },
+        {
+          "title": "Canfor agrees C$30 million forest tenure sale in BC",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUHhkY3BLVjZQQ3lweVFHSnB0Mzl5cVpVQ2pzazBFWk9icDZ2Z0ZxcnZuRkFFWUpWY0xaVGNVR24tQm56eVJabUd3S0lZamg5SjNUQnhuY0VMYXZSbU9xVC1vSEkzM0Fx?oc=5",
+          "source": "Papnews",
+          "date": "2026-12-17T12:28:15.000Z"
+        },
+        {
+          "title": "Is Weyerhaeuser Stock Underperforming the Nasdaq?",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0RTckFzSnZCaXN6R0gwWjMxcDlXZF93UUlXS0JtWGhLMy1zYVFTMlVqdUwzR2lvWWxJMExHb2FLbVhSSlR5aEY3Z0Z3WlNZV2ZfeU12aEZkejVVSzBCelgyeHNRbkgxOVRSbm82Mkp3cFZSRFNBWUpvMTRWUi1BSmN4Yk40MWRWdXBhZ082M3c4d2NsMl9Mc1dfZW16N2JYeTJ5alNLNlpZZw?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-17T10:08:51.000Z"
+        },
         {
           "title": "How GreenFirst Forest Products (TSX:GFP) clawed back ground on the TSX after a slide to 95 cents amid duty-heavy lumber markets",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWNGTDZxZjFhdm9wSmFhWE9IaE96Y1VJNmxVbVhmM0JNY3ZzbmxIUEtoVi0tXzQtblZRQkdMS1F5XzN2aXMzVDRfamNPUVBEU3lqdU1lRm44bE1pcG84QkJkOW1INjBTNU90X3hUM3VUQXRlM1JBNXFpWFFIWlBrUkUwbDBhaHpZV29RclJiZ0xqMTdRUnpxQ09BSURXM3BZR2pkNm42Tm5URWdKN3BlUXUzLTlnT1lsaFBDTGowT0tzODEwbThYWXY5YWZBMUhFXzZ2MVlVZDRFYW1NWTFHRGhENU8zUGw5OVJvSkhJOUhHdw?oc=5",
@@ -2725,933 +2779,8 @@
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLUtlNm5iTFVtWkllRDNDRXlrd29YM1BlbTBCNlJxczk0VDUwS3ViU2NOMkV4X1FRZktBLU1remhjRWd1OXNJdGViMG02Y0RuaHpsNHhuMy1jdFdyam1WeFhTTUlnS3hQUENNazhUV0pwWjBybGlOMEJUQ01aeElTSmw5a1BvSThvSHdMOERhb25sdW5Jc0x0WUpPT3pzRUlSMmU5VTl1amJnMHhMcEZIX0pKSnFaNllfcVpmd0pscWtjZ3fSAcgBQVVfeXFMTnBtUWRnQV9ZamctNHh3ek1lZ3hJMDVzSDdqam91Y0lPN3dWUTNCWkhnR0h1ZTUxY1NaX0tpY0I1c1lLcDhNaG9sc0MzQkFzUm5SODVXbTdkekxkWnF2X3ZoOXhnR0lxM3RrQjNXNkJJMXdtR0Y5X0V6RnpFcTd0djlCVUxaRVpxT3hRaUdLNUo0dkV2S0o5YjBwT0FRa2hacE1zZFBEdFg1eE8tb0tfc1gtQ0k3a2ptTU83cFhndDVEQlUyZXA4WTI?oc=5",
           "source": "Simply Wall St",
           "date": "2026-12-16T16:12:13.000Z"
-        },
-        {
-          "title": "Canfor to sell Georgia sawmills to Langdale Forest Products",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODNtOFlQc20wUVBUYUFTYXZUR25KU21Cb3haT1A2U2R5SWVESk1TTThiQzNKYnZ3WFRzMzA4MzdQX2YzaDlnRkFhVGdsWk9GVFMwTTRacWZSNHFGNURFUmI4N1gtTU1RLVBLSmVXNkYzV2ZtbjlIR2h4bTlBangyTl9jbVFPTHAwS1lOel9CNHdFZUNqOHNMWWN2ak04R3JENzdYVjJpdnhvY3NTNExESDFfSnoyT1Jxd3Bv?oc=5",
-          "source": "Woodworking Network",
-          "date": "2026-12-16T15:55:47.000Z"
-        },
-        {
-          "title": "BC-Lumber Futures",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaWZHV1hjaUNTZW1mSUJKODZoZElwQ0E0Sl9CRVdlWFlhQ21WeEYxOHVvUEZtVVFxeXN4OG8wcEgzYnlyZmVsOW9vZC1ydDZyNm0xLTdCUmY4NnMtYUNrY082SjlaX2dFMUcwdmIwV3FoU0dZX3hwc3l3UmxhYTRKd0pSVXdqYW0wVkIxalBxTTk0TEMyUW5UeXlXd2lhMnpITTVCY0FFN3ZRTWs?oc=5",
-          "source": "WFMZ.com",
-          "date": "2026-12-16T15:52:06.000Z"
-        },
-        {
-          "title": "Reduced Supply Pops Up Lumber Prices Slightly",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VbDAxZEYxSHBxQzhSN1BGaWV1eFpBbmpGTDFpWktmUTBIei1fd2dJWkdZcGJKYkpyY3g2ZnRxUnd6VV84LV9uUTk1ZWZ1Vms5cGVTbWxDVnlmSENwWnEtaUJpRU5ud0wtMFp5SDBEY1NOc29zcnpucl9GREE1NmM?oc=5",
-          "source": "Wood Business",
-          "date": "2026-12-16T15:37:10.000Z"
-        },
-        {
-          "title": "Canfor selling Ga. sawmills",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1UTdxdWJTRlpqVDA5S2RUUklpV19rNG9tM2VFQTIxOFp4SGt5SWJVTUMtdzliTWxyVFRmVWFfVllXdTdoRHZIZ2FMOFlTRHE4NWxMZkJiRFQ0QmE4?oc=5",
-          "source": "HBS Dealer",
-          "date": "2026-12-16T14:55:01.000Z"
-        },
-        {
-          "title": "Madison's Lumber Prices now informs analysis on Vosik",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZtVlF0MXVWNDZiclhiMXZkRkNScV82OC1xaTY0VHRPWE9TQ3VkeWFDUG02cUhYc3FOSjJMR2V6S195Z1hUWjh4Zjd4WXI5d0dKbllaUEg5UTd5cVpncThoNXhFNDh1N0JkNXZHT2NqdXdZdmRmNTBOODhfMTFwWURNV1RraDJsTzBZcGFZM3NfZm42b1ktWndEb0ZUbUdxLVp5Z0VpMXVkQQ?oc=5",
-          "source": "PR Newswire Canada",
-          "date": "2026-12-16T12:00:00.000Z"
-        },
-        {
-          "title": "The biology, physics and politics behind the fraught label on some of NH\u2019s softwood lumber",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1VkR014T2FweFQ2ZnY4SEVGaWVwYnA4S2xhZmlvT042VDlybnNyNlByaWtpSUwxbTdpR2RJZHB5RFVhWjlkSHkwcTFHV0lzcTRhVFVENTZpbDd6YjZUdlJCTkpKeUZTLXZrWjF5ZWMtVlJIcXUzZW5za0o1Q2VUaUZ4SEM3S2FIZkFObklOeVVNb0xfaXJrMkJkdW1ORklqR1hXSHRwWEUyVnBfc0RZVGszZGZoOVE?oc=5",
-          "source": "News From The States",
-          "date": "2026-12-16T10:00:02.000Z"
-        },
-        {
-          "title": "West Fraser Timber Co. Ltd. (TSX:WFG) Lowers Next Year's Capital Budget, Guides Lumber and OSB Shipments and Declares Quarterly Dividend",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMHdXNXZkREc2aXBVbk1oR2w4SGJZMzFuUm5IVGtORmJGQW9wSUpWcEZhWHk4VGktLXNySUhfVlg0X3V3NHJhWlpjeThMRVk1VUlQSWUxMnZfdVlxUHE5b1JPNGpKV3EtN0o3OG90MUtZS1phSVhGU284OXNIRnBIOWFsUGZLR0F5UlZfVWszUXU4TGljejYxUE1KdjMzeEhUQ1ItQlZkWUJPQ2Q5MjU2QUVpVUhFSXpaa1dvVk5hUHVHV1g4cHRkV2FRTFljSGFia1pwUHVtRjV6Q2ZrSEIzWUQtX0JxUHZGaDU2aTc2cTZMOE5MVlRlMg?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-16T09:51:00.000Z"
         }
       ]
-    },
-    "exportsByRegion": {
-      "unit": "MBF",
-      "freq": "monthly",
-      "regions": [
-        "BC Interior",
-        "BC Coast",
-        "Alberta",
-        "Ontario",
-        "Quebec",
-        "Maritimes",
-        "Other"
-      ],
-      "series": [
-        {
-          "period": "2020-01",
-          "BC Interior": 353580,
-          "BC Coast": 30998,
-          "Alberta": 162513,
-          "Ontario": 124674,
-          "Quebec": 196427,
-          "Maritimes": 106362,
-          "Other": 62761
-        },
-        {
-          "period": "2020-02",
-          "BC Interior": 349025,
-          "BC Coast": 37826,
-          "Alberta": 136549,
-          "Ontario": 110851,
-          "Quebec": 152832,
-          "Maritimes": 94234,
-          "Other": 55823
-        },
-        {
-          "period": "2020-03",
-          "BC Interior": 437805,
-          "BC Coast": 43927,
-          "Alberta": 183523,
-          "Ontario": 112737,
-          "Quebec": 218031,
-          "Maritimes": 115423,
-          "Other": 57572
-        },
-        {
-          "period": "2020-04",
-          "BC Interior": 337093,
-          "BC Coast": 31280,
-          "Alberta": 156142,
-          "Ontario": 104299,
-          "Quebec": 187827,
-          "Maritimes": 111122,
-          "Other": 58055
-        },
-        {
-          "period": "2020-05",
-          "BC Interior": 276267,
-          "BC Coast": 48371,
-          "Alberta": 142868,
-          "Ontario": 107267,
-          "Quebec": 191924,
-          "Maritimes": 105670,
-          "Other": 58298
-        },
-        {
-          "period": "2020-06",
-          "BC Interior": 381005,
-          "BC Coast": 53579,
-          "Alberta": 169356,
-          "Ontario": 117965,
-          "Quebec": 177836,
-          "Maritimes": 122101,
-          "Other": 57575
-        },
-        {
-          "period": "2020-07",
-          "BC Interior": 440612,
-          "BC Coast": 50299,
-          "Alberta": 177624,
-          "Ontario": 105583,
-          "Quebec": 167827,
-          "Maritimes": 125722,
-          "Other": 51292
-        },
-        {
-          "period": "2020-08",
-          "BC Interior": 471792,
-          "BC Coast": 50972,
-          "Alberta": 162776,
-          "Ontario": 110449,
-          "Quebec": 174267,
-          "Maritimes": 106392,
-          "Other": 58330
-        },
-        {
-          "period": "2020-09",
-          "BC Interior": 506137,
-          "BC Coast": 64315,
-          "Alberta": 191616,
-          "Ontario": 115835,
-          "Quebec": 217418,
-          "Maritimes": 120115,
-          "Other": 65512
-        },
-        {
-          "period": "2020-10",
-          "BC Interior": 520868,
-          "BC Coast": 68248,
-          "Alberta": 186647,
-          "Ontario": 104414,
-          "Quebec": 195741,
-          "Maritimes": 117858,
-          "Other": 62347
-        },
-        {
-          "period": "2020-11",
-          "BC Interior": 442858,
-          "BC Coast": 53643,
-          "Alberta": 187514,
-          "Ontario": 107072,
-          "Quebec": 202471,
-          "Maritimes": 107888,
-          "Other": 61335
-        },
-        {
-          "period": "2020-12",
-          "BC Interior": 451190,
-          "BC Coast": 58261,
-          "Alberta": 167711,
-          "Ontario": 110202,
-          "Quebec": 180121,
-          "Maritimes": 102094,
-          "Other": 54586
-        },
-        {
-          "period": "2021-01",
-          "BC Interior": 467861,
-          "BC Coast": 54979,
-          "Alberta": 165231,
-          "Ontario": 100346,
-          "Quebec": 176082,
-          "Maritimes": 98503,
-          "Other": 61468
-        },
-        {
-          "period": "2021-02",
-          "BC Interior": 401073,
-          "BC Coast": 58355,
-          "Alberta": 149596,
-          "Ontario": 90677,
-          "Quebec": 183335,
-          "Maritimes": 99531,
-          "Other": 59849
-        },
-        {
-          "period": "2021-03",
-          "BC Interior": 497291,
-          "BC Coast": 65609,
-          "Alberta": 194324,
-          "Ontario": 105153,
-          "Quebec": 199651,
-          "Maritimes": 109778,
-          "Other": 70362
-        },
-        {
-          "period": "2021-04",
-          "BC Interior": 533082,
-          "BC Coast": 63925,
-          "Alberta": 189282,
-          "Ontario": 126973,
-          "Quebec": 200597,
-          "Maritimes": 104924,
-          "Other": 64932
-        },
-        {
-          "period": "2021-05",
-          "BC Interior": 530995,
-          "BC Coast": 71080,
-          "Alberta": 175676,
-          "Ontario": 114163,
-          "Quebec": 190462,
-          "Maritimes": 102502,
-          "Other": 66289
-        },
-        {
-          "period": "2021-06",
-          "BC Interior": 531397,
-          "BC Coast": 70799,
-          "Alberta": 179059,
-          "Ontario": 110993,
-          "Quebec": 181929,
-          "Maritimes": 108537,
-          "Other": 65707
-        },
-        {
-          "period": "2021-07",
-          "BC Interior": 423092,
-          "BC Coast": 53059,
-          "Alberta": 162043,
-          "Ontario": 103267,
-          "Quebec": 157771,
-          "Maritimes": 110348,
-          "Other": 50577
-        },
-        {
-          "period": "2021-08",
-          "BC Interior": 370930,
-          "BC Coast": 42741,
-          "Alberta": 162014,
-          "Ontario": 107148,
-          "Quebec": 187052,
-          "Maritimes": 103697,
-          "Other": 65186
-        },
-        {
-          "period": "2021-09",
-          "BC Interior": 371479,
-          "BC Coast": 42327,
-          "Alberta": 169523,
-          "Ontario": 125413,
-          "Quebec": 230300,
-          "Maritimes": 113435,
-          "Other": 74375
-        },
-        {
-          "period": "2021-10",
-          "BC Interior": 422184,
-          "BC Coast": 40882,
-          "Alberta": 173983,
-          "Ontario": 122692,
-          "Quebec": 202182,
-          "Maritimes": 113527,
-          "Other": 75030
-        },
-        {
-          "period": "2021-11",
-          "BC Interior": 404723,
-          "BC Coast": 49558,
-          "Alberta": 181529,
-          "Ontario": 135021,
-          "Quebec": 220408,
-          "Maritimes": 108952,
-          "Other": 70660
-        },
-        {
-          "period": "2021-12",
-          "BC Interior": 345564,
-          "BC Coast": 29722,
-          "Alberta": 173562,
-          "Ontario": 98656,
-          "Quebec": 158666,
-          "Maritimes": 99190,
-          "Other": 53179
-        },
-        {
-          "period": "2022-01",
-          "BC Interior": 423032,
-          "BC Coast": 40687,
-          "Alberta": 166728,
-          "Ontario": 93753,
-          "Quebec": 168629,
-          "Maritimes": 95601,
-          "Other": 57010
-        },
-        {
-          "period": "2022-02",
-          "BC Interior": 331726,
-          "BC Coast": 41948,
-          "Alberta": 141899,
-          "Ontario": 81681,
-          "Quebec": 137857,
-          "Maritimes": 90456,
-          "Other": 54600
-        },
-        {
-          "period": "2022-03",
-          "BC Interior": 469809,
-          "BC Coast": 52198,
-          "Alberta": 164334,
-          "Ontario": 112902,
-          "Quebec": 169566,
-          "Maritimes": 112704,
-          "Other": 70441
-        },
-        {
-          "period": "2022-04",
-          "BC Interior": 445521,
-          "BC Coast": 50722,
-          "Alberta": 160501,
-          "Ontario": 103090,
-          "Quebec": 145849,
-          "Maritimes": 115973,
-          "Other": 67112
-        },
-        {
-          "period": "2022-05",
-          "BC Interior": 473364,
-          "BC Coast": 58732,
-          "Alberta": 183614,
-          "Ontario": 104955,
-          "Quebec": 180937,
-          "Maritimes": 114984,
-          "Other": 71513
-        },
-        {
-          "period": "2022-06",
-          "BC Interior": 443035,
-          "BC Coast": 50367,
-          "Alberta": 180823,
-          "Ontario": 114137,
-          "Quebec": 191199,
-          "Maritimes": 113917,
-          "Other": 70364
-        },
-        {
-          "period": "2022-07",
-          "BC Interior": 432300,
-          "BC Coast": 45734,
-          "Alberta": 179122,
-          "Ontario": 112376,
-          "Quebec": 160433,
-          "Maritimes": 109272,
-          "Other": 60622
-        },
-        {
-          "period": "2022-08",
-          "BC Interior": 458985,
-          "BC Coast": 49307,
-          "Alberta": 182526,
-          "Ontario": 116496,
-          "Quebec": 158036,
-          "Maritimes": 116329,
-          "Other": 66176
-        },
-        {
-          "period": "2022-09",
-          "BC Interior": 398230,
-          "BC Coast": 48218,
-          "Alberta": 168718,
-          "Ontario": 121511,
-          "Quebec": 187860,
-          "Maritimes": 106068,
-          "Other": 68199
-        },
-        {
-          "period": "2022-10",
-          "BC Interior": 358678,
-          "BC Coast": 45309,
-          "Alberta": 155556,
-          "Ontario": 114225,
-          "Quebec": 192448,
-          "Maritimes": 110710,
-          "Other": 61883
-        },
-        {
-          "period": "2022-11",
-          "BC Interior": 341236,
-          "BC Coast": 44335,
-          "Alberta": 135415,
-          "Ontario": 116367,
-          "Quebec": 195789,
-          "Maritimes": 102277,
-          "Other": 60672
-        },
-        {
-          "period": "2022-12",
-          "BC Interior": 239995,
-          "BC Coast": 36447,
-          "Alberta": 106970,
-          "Ontario": 88516,
-          "Quebec": 153738,
-          "Maritimes": 89854,
-          "Other": 45888
-        },
-        {
-          "period": "2023-01",
-          "BC Interior": 296867,
-          "BC Coast": 42675,
-          "Alberta": 155083,
-          "Ontario": 105214,
-          "Quebec": 172162,
-          "Maritimes": 100171,
-          "Other": 59126
-        },
-        {
-          "period": "2023-02",
-          "BC Interior": 268617,
-          "BC Coast": 43575,
-          "Alberta": 122569,
-          "Ontario": 107188,
-          "Quebec": 165971,
-          "Maritimes": 95499,
-          "Other": 61476
-        },
-        {
-          "period": "2023-03",
-          "BC Interior": 379081,
-          "BC Coast": 52441,
-          "Alberta": 162060,
-          "Ontario": 119067,
-          "Quebec": 181774,
-          "Maritimes": 112104,
-          "Other": 73259
-        },
-        {
-          "period": "2023-04",
-          "BC Interior": 363165,
-          "BC Coast": 40663,
-          "Alberta": 147959,
-          "Ontario": 110927,
-          "Quebec": 176374,
-          "Maritimes": 103171,
-          "Other": 57325
-        },
-        {
-          "period": "2023-05",
-          "BC Interior": 359316,
-          "BC Coast": 53795,
-          "Alberta": 180376,
-          "Ontario": 130864,
-          "Quebec": 174002,
-          "Maritimes": 116477,
-          "Other": 75388
-        },
-        {
-          "period": "2023-06",
-          "BC Interior": 340626,
-          "BC Coast": 61121,
-          "Alberta": 171405,
-          "Ontario": 121529,
-          "Quebec": 145460,
-          "Maritimes": 113567,
-          "Other": 63955
-        },
-        {
-          "period": "2023-07",
-          "BC Interior": 359330,
-          "BC Coast": 54268,
-          "Alberta": 156476,
-          "Ontario": 114501,
-          "Quebec": 120688,
-          "Maritimes": 98829,
-          "Other": 46844
-        },
-        {
-          "period": "2023-08",
-          "BC Interior": 366074,
-          "BC Coast": 57066,
-          "Alberta": 171920,
-          "Ontario": 116554,
-          "Quebec": 142652,
-          "Maritimes": 112905,
-          "Other": 52369
-        },
-        {
-          "period": "2023-09",
-          "BC Interior": 329880,
-          "BC Coast": 47778,
-          "Alberta": 158406,
-          "Ontario": 114369,
-          "Quebec": 175615,
-          "Maritimes": 104616,
-          "Other": 61427
-        },
-        {
-          "period": "2023-10",
-          "BC Interior": 352222,
-          "BC Coast": 45477,
-          "Alberta": 146014,
-          "Ontario": 113295,
-          "Quebec": 188980,
-          "Maritimes": 108944,
-          "Other": 61087
-        },
-        {
-          "period": "2023-11",
-          "BC Interior": 337558,
-          "BC Coast": 42275,
-          "Alberta": 152244,
-          "Ontario": 114290,
-          "Quebec": 175797,
-          "Maritimes": 113495,
-          "Other": 63849
-        },
-        {
-          "period": "2023-12",
-          "BC Interior": 271922,
-          "BC Coast": 32705,
-          "Alberta": 127402,
-          "Ontario": 112294,
-          "Quebec": 144979,
-          "Maritimes": 96296,
-          "Other": 49776
-        },
-        {
-          "period": "2024-01",
-          "BC Interior": 345300,
-          "BC Coast": 34748,
-          "Alberta": 148417,
-          "Ontario": 130521,
-          "Quebec": 180835,
-          "Maritimes": 112423,
-          "Other": 66708
-        },
-        {
-          "period": "2024-02",
-          "BC Interior": 352542,
-          "BC Coast": 47101,
-          "Alberta": 148983,
-          "Ontario": 115062,
-          "Quebec": 193068,
-          "Maritimes": 106492,
-          "Other": 66714
-        },
-        {
-          "period": "2024-03",
-          "BC Interior": 340459,
-          "BC Coast": 43107,
-          "Alberta": 160036,
-          "Ontario": 126957,
-          "Quebec": 209545,
-          "Maritimes": 109688,
-          "Other": 66500
-        },
-        {
-          "period": "2024-04",
-          "BC Interior": 349653,
-          "BC Coast": 38484,
-          "Alberta": 189284,
-          "Ontario": 109957,
-          "Quebec": 197436,
-          "Maritimes": 115478,
-          "Other": 58775
-        },
-        {
-          "period": "2024-05",
-          "BC Interior": 355128,
-          "BC Coast": 42687,
-          "Alberta": 173929,
-          "Ontario": 121641,
-          "Quebec": 218633,
-          "Maritimes": 115014,
-          "Other": 72560
-        },
-        {
-          "period": "2024-06",
-          "BC Interior": 300923,
-          "BC Coast": 44935,
-          "Alberta": 151961,
-          "Ontario": 101630,
-          "Quebec": 178771,
-          "Maritimes": 106979,
-          "Other": 63189
-        },
-        {
-          "period": "2024-07",
-          "BC Interior": 305265,
-          "BC Coast": 50028,
-          "Alberta": 167263,
-          "Ontario": 116771,
-          "Quebec": 188239,
-          "Maritimes": 114490,
-          "Other": 50101
-        },
-        {
-          "period": "2024-08",
-          "BC Interior": 289686,
-          "BC Coast": 47497,
-          "Alberta": 155849,
-          "Ontario": 103793,
-          "Quebec": 170069,
-          "Maritimes": 112123,
-          "Other": 61322
-        },
-        {
-          "period": "2024-09",
-          "BC Interior": 292018,
-          "BC Coast": 38472,
-          "Alberta": 152769,
-          "Ontario": 95289,
-          "Quebec": 173618,
-          "Maritimes": 111455,
-          "Other": 62501
-        },
-        {
-          "period": "2024-10",
-          "BC Interior": 333798,
-          "BC Coast": 41585,
-          "Alberta": 182410,
-          "Ontario": 124699,
-          "Quebec": 202593,
-          "Maritimes": 116431,
-          "Other": 73339
-        },
-        {
-          "period": "2024-11",
-          "BC Interior": 286967,
-          "BC Coast": 37678,
-          "Alberta": 146404,
-          "Ontario": 110257,
-          "Quebec": 178183,
-          "Maritimes": 102511,
-          "Other": 67050
-        },
-        {
-          "period": "2024-12",
-          "BC Interior": 238305,
-          "BC Coast": 36793,
-          "Alberta": 126593,
-          "Ontario": 89643,
-          "Quebec": 129258,
-          "Maritimes": 90404,
-          "Other": 49121
-        },
-        {
-          "period": "2025-01",
-          "BC Interior": 309957,
-          "BC Coast": 47975,
-          "Alberta": 174824,
-          "Ontario": 109328,
-          "Quebec": 164411,
-          "Maritimes": 109938,
-          "Other": 77555
-        },
-        {
-          "period": "2025-02",
-          "BC Interior": 270419,
-          "BC Coast": 40750,
-          "Alberta": 132595,
-          "Ontario": 107599,
-          "Quebec": 137294,
-          "Maritimes": 96062,
-          "Other": 63422
-        },
-        {
-          "period": "2025-03",
-          "BC Interior": 294302,
-          "BC Coast": 46231,
-          "Alberta": 185757,
-          "Ontario": 112379,
-          "Quebec": 168668,
-          "Maritimes": 121761,
-          "Other": 78569
-        },
-        {
-          "period": "2025-04",
-          "BC Interior": 262399,
-          "BC Coast": 33411,
-          "Alberta": 161985,
-          "Ontario": 123634,
-          "Quebec": 153735,
-          "Maritimes": 111963,
-          "Other": 64765
-        },
-        {
-          "period": "2025-05",
-          "BC Interior": 267359,
-          "BC Coast": 37194,
-          "Alberta": 164699,
-          "Ontario": 121222,
-          "Quebec": 183337,
-          "Maritimes": 112529,
-          "Other": 67932
-        },
-        {
-          "period": "2025-06",
-          "BC Interior": 257885,
-          "BC Coast": 38751,
-          "Alberta": 154722,
-          "Ontario": 110838,
-          "Quebec": 156669,
-          "Maritimes": 113995,
-          "Other": 70354
-        },
-        {
-          "period": "2025-07",
-          "BC Interior": 315936,
-          "BC Coast": 58983,
-          "Alberta": 166809,
-          "Ontario": 121134,
-          "Quebec": 179244,
-          "Maritimes": 132544,
-          "Other": 67511
-        },
-        {
-          "period": "2025-08",
-          "BC Interior": 220893,
-          "BC Coast": 19890,
-          "Alberta": 134364,
-          "Ontario": 76915,
-          "Quebec": 81525,
-          "Maritimes": 102810,
-          "Other": 38724
-        },
-        {
-          "period": "2025-09",
-          "BC Interior": 240213,
-          "BC Coast": 23249,
-          "Alberta": 141853,
-          "Ontario": 90307,
-          "Quebec": 111936,
-          "Maritimes": 111320,
-          "Other": 58918
-        },
-        {
-          "period": "2025-10",
-          "BC Interior": 244963,
-          "BC Coast": 24501,
-          "Alberta": 136948,
-          "Ontario": 106127,
-          "Quebec": 126612,
-          "Maritimes": 117329,
-          "Other": 57063
-        },
-        {
-          "period": "2025-11",
-          "BC Interior": 205762,
-          "BC Coast": 22570,
-          "Alberta": 128635,
-          "Ontario": 84142,
-          "Quebec": 115369,
-          "Maritimes": 93896,
-          "Other": 40373
-        },
-        {
-          "period": "2025-12",
-          "BC Interior": 186557,
-          "BC Coast": 18086,
-          "Alberta": 114012,
-          "Ontario": 78920,
-          "Quebec": 114170,
-          "Maritimes": 93688,
-          "Other": 38788
-        },
-        {
-          "period": "2026-01",
-          "BC Interior": 243376,
-          "BC Coast": 18881,
-          "Alberta": 104711,
-          "Ontario": 81763,
-          "Quebec": 116063,
-          "Maritimes": 97516,
-          "Other": 50935
-        },
-        {
-          "period": "2026-02",
-          "BC Interior": 232984,
-          "BC Coast": 25807,
-          "Alberta": 100596,
-          "Ontario": 79354,
-          "Quebec": 115270,
-          "Maritimes": 97247,
-          "Other": 43543
-        },
-        {
-          "period": "2026-03",
-          "BC Interior": 281692,
-          "BC Coast": 32842,
-          "Alberta": 114033,
-          "Ontario": 95999,
-          "Quebec": 150583,
-          "Maritimes": 118640,
-          "Other": 55988
-        },
-        {
-          "period": "2026-04",
-          "BC Interior": 277876,
-          "BC Coast": 32922,
-          "Alberta": 143200,
-          "Ontario": 108322,
-          "Quebec": 171329,
-          "Maritimes": 115928,
-          "Other": 64654
-        },
-        {
-          "period": "2026-05",
-          "BC Interior": 290326,
-          "BC Coast": 28285,
-          "Alberta": 130740,
-          "Ontario": 113790,
-          "Quebec": 158813,
-          "Maritimes": 104002,
-          "Other": 65529
-        },
-        {
-          "period": "2026-06",
-          "BC Interior": 308399,
-          "BC Coast": 31896,
-          "Alberta": 162834,
-          "Ontario": 106187,
-          "Quebec": 156028,
-          "Maritimes": 119004,
-          "Other": 70522
-        },
-        {
-          "period": "2026-07",
-          "BC Interior": 284959,
-          "BC Coast": 26220,
-          "Alberta": 169202,
-          "Ontario": 81750,
-          "Quebec": 116260,
-          "Maritimes": 119732,
-          "Other": 47592
-        },
-        {
-          "period": "2026-08",
-          "BC Interior": 253855,
-          "BC Coast": 25981,
-          "Alberta": 159835,
-          "Ontario": 69416,
-          "Quebec": 114773,
-          "Maritimes": 109586,
-          "Other": 53060
-        },
-        {
-          "period": "2026-09",
-          "BC Interior": 227597,
-          "BC Coast": 27596,
-          "Alberta": 151151,
-          "Ontario": 72794,
-          "Quebec": 124421,
-          "Maritimes": 103637,
-          "Other": 62622
-        },
-        {
-          "period": "2026-10",
-          "BC Interior": 237522,
-          "BC Coast": 26270,
-          "Alberta": 142177,
-          "Ontario": 87523,
-          "Quebec": 139286,
-          "Maritimes": 107321,
-          "Other": 50960
-        },
-        {
-          "period": "2026-11",
-          "BC Interior": 222259,
-          "BC Coast": 24317,
-          "Alberta": 142240,
-          "Ontario": 76544,
-          "Quebec": 144017,
-          "Maritimes": 97903,
-          "Other": 55151
-        }
-      ],
-      "forecast": {
-        "unit": "MMbf (total, all regions)",
-        "metric": "total",
-        "model": "SARIMAX(0,1,1)(0,1,1)[12] + lagged permits & lumber PPI",
-        "interval": "80%",
-        "backtestMAPE": {
-          "h1": 9.6,
-          "h2": 11.3,
-          "h3": 12.7,
-          "naive": 17.6,
-          "window": "60-mo",
-          "coverageH3": 50
-        },
-        "lastActual": {
-          "period": "2026-11",
-          "value": 762431
-        },
-        "series": [
-          {
-            "period": "2026-12",
-            "mean": 644428,
-            "lo": 575050,
-            "hi": 722176
-          },
-          {
-            "period": "2027-01",
-            "mean": 746850,
-            "lo": 660902,
-            "hi": 843975
-          },
-          {
-            "period": "2027-02",
-            "mean": 693389,
-            "lo": 608836,
-            "hi": 789684
-          }
-        ]
-      }
     },
     "newHomeSupply": {
       "unit": "months",
@@ -6014,13 +5143,18 @@
           },
           {
             "period": "2026-09",
-            "starts": 345,
+            "starts": 350,
             "permits": 501
           },
           {
             "period": "2026-10",
-            "starts": 433,
+            "starts": 427,
             "permits": 471
+          },
+          {
+            "period": "2026-11",
+            "starts": 389,
+            "permits": 396
           }
         ]
       },
@@ -6590,11 +5724,15 @@
           },
           {
             "period": "2026-09",
-            "value": 674
+            "value": 670
           },
           {
             "period": "2026-10",
-            "value": 674
+            "value": 676
+          },
+          {
+            "period": "2026-11",
+            "value": 686
           }
         ]
       }
@@ -7170,9 +6308,892 @@
         },
         {
           "period": "2026-10",
-          "value": 97
+          "value": 97.1
         }
       ]
+    },
+    "exportsByRegion": {
+      "unit": "MBF",
+      "freq": "monthly",
+      "regions": [
+        "BC Interior",
+        "BC Coast",
+        "Alberta",
+        "Ontario",
+        "Quebec",
+        "Maritimes",
+        "Other"
+      ],
+      "series": [
+        {
+          "period": "2020-01",
+          "BC Interior": 353580,
+          "BC Coast": 30998,
+          "Alberta": 162513,
+          "Ontario": 124674,
+          "Quebec": 196427,
+          "Maritimes": 106362,
+          "Other": 62761
+        },
+        {
+          "period": "2020-02",
+          "BC Interior": 349025,
+          "BC Coast": 37826,
+          "Alberta": 136549,
+          "Ontario": 110851,
+          "Quebec": 152832,
+          "Maritimes": 94234,
+          "Other": 55823
+        },
+        {
+          "period": "2020-03",
+          "BC Interior": 437805,
+          "BC Coast": 43927,
+          "Alberta": 183523,
+          "Ontario": 112737,
+          "Quebec": 218031,
+          "Maritimes": 115423,
+          "Other": 57572
+        },
+        {
+          "period": "2020-04",
+          "BC Interior": 337093,
+          "BC Coast": 31280,
+          "Alberta": 156142,
+          "Ontario": 104299,
+          "Quebec": 187827,
+          "Maritimes": 111122,
+          "Other": 58055
+        },
+        {
+          "period": "2020-05",
+          "BC Interior": 276267,
+          "BC Coast": 48371,
+          "Alberta": 142868,
+          "Ontario": 107267,
+          "Quebec": 191924,
+          "Maritimes": 105670,
+          "Other": 58298
+        },
+        {
+          "period": "2020-06",
+          "BC Interior": 381005,
+          "BC Coast": 53579,
+          "Alberta": 169356,
+          "Ontario": 117965,
+          "Quebec": 177836,
+          "Maritimes": 122101,
+          "Other": 57575
+        },
+        {
+          "period": "2020-07",
+          "BC Interior": 440612,
+          "BC Coast": 50299,
+          "Alberta": 177624,
+          "Ontario": 105583,
+          "Quebec": 167827,
+          "Maritimes": 125722,
+          "Other": 51292
+        },
+        {
+          "period": "2020-08",
+          "BC Interior": 471792,
+          "BC Coast": 50972,
+          "Alberta": 162776,
+          "Ontario": 110449,
+          "Quebec": 174267,
+          "Maritimes": 106392,
+          "Other": 58330
+        },
+        {
+          "period": "2020-09",
+          "BC Interior": 506137,
+          "BC Coast": 64315,
+          "Alberta": 191616,
+          "Ontario": 115835,
+          "Quebec": 217418,
+          "Maritimes": 120115,
+          "Other": 65512
+        },
+        {
+          "period": "2020-10",
+          "BC Interior": 520868,
+          "BC Coast": 68248,
+          "Alberta": 186647,
+          "Ontario": 104414,
+          "Quebec": 195741,
+          "Maritimes": 117858,
+          "Other": 62347
+        },
+        {
+          "period": "2020-11",
+          "BC Interior": 442858,
+          "BC Coast": 53643,
+          "Alberta": 187514,
+          "Ontario": 107072,
+          "Quebec": 202471,
+          "Maritimes": 107888,
+          "Other": 61335
+        },
+        {
+          "period": "2020-12",
+          "BC Interior": 451190,
+          "BC Coast": 58261,
+          "Alberta": 167711,
+          "Ontario": 110202,
+          "Quebec": 180121,
+          "Maritimes": 102094,
+          "Other": 54586
+        },
+        {
+          "period": "2021-01",
+          "BC Interior": 467861,
+          "BC Coast": 54979,
+          "Alberta": 165231,
+          "Ontario": 100346,
+          "Quebec": 176082,
+          "Maritimes": 98503,
+          "Other": 61468
+        },
+        {
+          "period": "2021-02",
+          "BC Interior": 401073,
+          "BC Coast": 58355,
+          "Alberta": 149596,
+          "Ontario": 90677,
+          "Quebec": 183335,
+          "Maritimes": 99531,
+          "Other": 59849
+        },
+        {
+          "period": "2021-03",
+          "BC Interior": 497291,
+          "BC Coast": 65609,
+          "Alberta": 194324,
+          "Ontario": 105153,
+          "Quebec": 199651,
+          "Maritimes": 109778,
+          "Other": 70362
+        },
+        {
+          "period": "2021-04",
+          "BC Interior": 533082,
+          "BC Coast": 63925,
+          "Alberta": 189282,
+          "Ontario": 126973,
+          "Quebec": 200597,
+          "Maritimes": 104924,
+          "Other": 64932
+        },
+        {
+          "period": "2021-05",
+          "BC Interior": 530995,
+          "BC Coast": 71080,
+          "Alberta": 175676,
+          "Ontario": 114163,
+          "Quebec": 190462,
+          "Maritimes": 102502,
+          "Other": 66289
+        },
+        {
+          "period": "2021-06",
+          "BC Interior": 531397,
+          "BC Coast": 70799,
+          "Alberta": 179059,
+          "Ontario": 110993,
+          "Quebec": 181929,
+          "Maritimes": 108537,
+          "Other": 65707
+        },
+        {
+          "period": "2021-07",
+          "BC Interior": 423092,
+          "BC Coast": 53059,
+          "Alberta": 162043,
+          "Ontario": 103267,
+          "Quebec": 157771,
+          "Maritimes": 110348,
+          "Other": 50577
+        },
+        {
+          "period": "2021-08",
+          "BC Interior": 370930,
+          "BC Coast": 42741,
+          "Alberta": 162014,
+          "Ontario": 107148,
+          "Quebec": 187052,
+          "Maritimes": 103697,
+          "Other": 65186
+        },
+        {
+          "period": "2021-09",
+          "BC Interior": 371479,
+          "BC Coast": 42327,
+          "Alberta": 169523,
+          "Ontario": 125413,
+          "Quebec": 230300,
+          "Maritimes": 113435,
+          "Other": 74375
+        },
+        {
+          "period": "2021-10",
+          "BC Interior": 422184,
+          "BC Coast": 40882,
+          "Alberta": 173983,
+          "Ontario": 122692,
+          "Quebec": 202182,
+          "Maritimes": 113527,
+          "Other": 75030
+        },
+        {
+          "period": "2021-11",
+          "BC Interior": 404723,
+          "BC Coast": 49558,
+          "Alberta": 181529,
+          "Ontario": 135021,
+          "Quebec": 220408,
+          "Maritimes": 108952,
+          "Other": 70660
+        },
+        {
+          "period": "2021-12",
+          "BC Interior": 345564,
+          "BC Coast": 29722,
+          "Alberta": 173562,
+          "Ontario": 98656,
+          "Quebec": 158666,
+          "Maritimes": 99190,
+          "Other": 53179
+        },
+        {
+          "period": "2022-01",
+          "BC Interior": 423032,
+          "BC Coast": 40687,
+          "Alberta": 166728,
+          "Ontario": 93753,
+          "Quebec": 168629,
+          "Maritimes": 95601,
+          "Other": 57010
+        },
+        {
+          "period": "2022-02",
+          "BC Interior": 331726,
+          "BC Coast": 41948,
+          "Alberta": 141899,
+          "Ontario": 81681,
+          "Quebec": 137857,
+          "Maritimes": 90456,
+          "Other": 54600
+        },
+        {
+          "period": "2022-03",
+          "BC Interior": 469809,
+          "BC Coast": 52198,
+          "Alberta": 164334,
+          "Ontario": 112902,
+          "Quebec": 169566,
+          "Maritimes": 112704,
+          "Other": 70441
+        },
+        {
+          "period": "2022-04",
+          "BC Interior": 445521,
+          "BC Coast": 50722,
+          "Alberta": 160501,
+          "Ontario": 103090,
+          "Quebec": 145849,
+          "Maritimes": 115973,
+          "Other": 67112
+        },
+        {
+          "period": "2022-05",
+          "BC Interior": 473364,
+          "BC Coast": 58732,
+          "Alberta": 183614,
+          "Ontario": 104955,
+          "Quebec": 180937,
+          "Maritimes": 114984,
+          "Other": 71513
+        },
+        {
+          "period": "2022-06",
+          "BC Interior": 443035,
+          "BC Coast": 50367,
+          "Alberta": 180823,
+          "Ontario": 114137,
+          "Quebec": 191199,
+          "Maritimes": 113917,
+          "Other": 70364
+        },
+        {
+          "period": "2022-07",
+          "BC Interior": 432300,
+          "BC Coast": 45734,
+          "Alberta": 179122,
+          "Ontario": 112376,
+          "Quebec": 160433,
+          "Maritimes": 109272,
+          "Other": 60622
+        },
+        {
+          "period": "2022-08",
+          "BC Interior": 458985,
+          "BC Coast": 49307,
+          "Alberta": 182526,
+          "Ontario": 116496,
+          "Quebec": 158036,
+          "Maritimes": 116329,
+          "Other": 66176
+        },
+        {
+          "period": "2022-09",
+          "BC Interior": 398230,
+          "BC Coast": 48218,
+          "Alberta": 168718,
+          "Ontario": 121511,
+          "Quebec": 187860,
+          "Maritimes": 106068,
+          "Other": 68199
+        },
+        {
+          "period": "2022-10",
+          "BC Interior": 358678,
+          "BC Coast": 45309,
+          "Alberta": 155556,
+          "Ontario": 114225,
+          "Quebec": 192448,
+          "Maritimes": 110710,
+          "Other": 61883
+        },
+        {
+          "period": "2022-11",
+          "BC Interior": 341236,
+          "BC Coast": 44335,
+          "Alberta": 135415,
+          "Ontario": 116367,
+          "Quebec": 195789,
+          "Maritimes": 102277,
+          "Other": 60672
+        },
+        {
+          "period": "2022-12",
+          "BC Interior": 239995,
+          "BC Coast": 36447,
+          "Alberta": 106970,
+          "Ontario": 88516,
+          "Quebec": 153738,
+          "Maritimes": 89854,
+          "Other": 45888
+        },
+        {
+          "period": "2023-01",
+          "BC Interior": 296867,
+          "BC Coast": 42675,
+          "Alberta": 155083,
+          "Ontario": 105214,
+          "Quebec": 172162,
+          "Maritimes": 100171,
+          "Other": 59126
+        },
+        {
+          "period": "2023-02",
+          "BC Interior": 268617,
+          "BC Coast": 43575,
+          "Alberta": 122569,
+          "Ontario": 107188,
+          "Quebec": 165971,
+          "Maritimes": 95499,
+          "Other": 61476
+        },
+        {
+          "period": "2023-03",
+          "BC Interior": 379081,
+          "BC Coast": 52441,
+          "Alberta": 162060,
+          "Ontario": 119067,
+          "Quebec": 181774,
+          "Maritimes": 112104,
+          "Other": 73259
+        },
+        {
+          "period": "2023-04",
+          "BC Interior": 363165,
+          "BC Coast": 40663,
+          "Alberta": 147959,
+          "Ontario": 110927,
+          "Quebec": 176374,
+          "Maritimes": 103171,
+          "Other": 57325
+        },
+        {
+          "period": "2023-05",
+          "BC Interior": 359316,
+          "BC Coast": 53795,
+          "Alberta": 180376,
+          "Ontario": 130864,
+          "Quebec": 174002,
+          "Maritimes": 116477,
+          "Other": 75388
+        },
+        {
+          "period": "2023-06",
+          "BC Interior": 340626,
+          "BC Coast": 61121,
+          "Alberta": 171405,
+          "Ontario": 121529,
+          "Quebec": 145460,
+          "Maritimes": 113567,
+          "Other": 63955
+        },
+        {
+          "period": "2023-07",
+          "BC Interior": 359330,
+          "BC Coast": 54268,
+          "Alberta": 156476,
+          "Ontario": 114501,
+          "Quebec": 120688,
+          "Maritimes": 98829,
+          "Other": 46844
+        },
+        {
+          "period": "2023-08",
+          "BC Interior": 366074,
+          "BC Coast": 57066,
+          "Alberta": 171920,
+          "Ontario": 116554,
+          "Quebec": 142652,
+          "Maritimes": 112905,
+          "Other": 52369
+        },
+        {
+          "period": "2023-09",
+          "BC Interior": 329880,
+          "BC Coast": 47778,
+          "Alberta": 158406,
+          "Ontario": 114369,
+          "Quebec": 175615,
+          "Maritimes": 104616,
+          "Other": 61427
+        },
+        {
+          "period": "2023-10",
+          "BC Interior": 352222,
+          "BC Coast": 45477,
+          "Alberta": 146014,
+          "Ontario": 113295,
+          "Quebec": 188980,
+          "Maritimes": 108944,
+          "Other": 61087
+        },
+        {
+          "period": "2023-11",
+          "BC Interior": 337558,
+          "BC Coast": 42275,
+          "Alberta": 152244,
+          "Ontario": 114290,
+          "Quebec": 175797,
+          "Maritimes": 113495,
+          "Other": 63849
+        },
+        {
+          "period": "2023-12",
+          "BC Interior": 271922,
+          "BC Coast": 32705,
+          "Alberta": 127402,
+          "Ontario": 112294,
+          "Quebec": 144979,
+          "Maritimes": 96296,
+          "Other": 49776
+        },
+        {
+          "period": "2024-01",
+          "BC Interior": 345300,
+          "BC Coast": 34748,
+          "Alberta": 148417,
+          "Ontario": 130521,
+          "Quebec": 180835,
+          "Maritimes": 112423,
+          "Other": 66708
+        },
+        {
+          "period": "2024-02",
+          "BC Interior": 352542,
+          "BC Coast": 47101,
+          "Alberta": 148983,
+          "Ontario": 115062,
+          "Quebec": 193068,
+          "Maritimes": 106492,
+          "Other": 66714
+        },
+        {
+          "period": "2024-03",
+          "BC Interior": 340459,
+          "BC Coast": 43107,
+          "Alberta": 160036,
+          "Ontario": 126957,
+          "Quebec": 209545,
+          "Maritimes": 109688,
+          "Other": 66500
+        },
+        {
+          "period": "2024-04",
+          "BC Interior": 349653,
+          "BC Coast": 38484,
+          "Alberta": 189284,
+          "Ontario": 109957,
+          "Quebec": 197436,
+          "Maritimes": 115478,
+          "Other": 58775
+        },
+        {
+          "period": "2024-05",
+          "BC Interior": 355128,
+          "BC Coast": 42687,
+          "Alberta": 173929,
+          "Ontario": 121641,
+          "Quebec": 218633,
+          "Maritimes": 115014,
+          "Other": 72560
+        },
+        {
+          "period": "2024-06",
+          "BC Interior": 300923,
+          "BC Coast": 44935,
+          "Alberta": 151961,
+          "Ontario": 101630,
+          "Quebec": 178771,
+          "Maritimes": 106979,
+          "Other": 63189
+        },
+        {
+          "period": "2024-07",
+          "BC Interior": 305265,
+          "BC Coast": 50028,
+          "Alberta": 167263,
+          "Ontario": 116771,
+          "Quebec": 188239,
+          "Maritimes": 114490,
+          "Other": 50101
+        },
+        {
+          "period": "2024-08",
+          "BC Interior": 289686,
+          "BC Coast": 47497,
+          "Alberta": 155849,
+          "Ontario": 103793,
+          "Quebec": 170069,
+          "Maritimes": 112123,
+          "Other": 61322
+        },
+        {
+          "period": "2024-09",
+          "BC Interior": 292018,
+          "BC Coast": 38472,
+          "Alberta": 152769,
+          "Ontario": 95289,
+          "Quebec": 173618,
+          "Maritimes": 111455,
+          "Other": 62501
+        },
+        {
+          "period": "2024-10",
+          "BC Interior": 333798,
+          "BC Coast": 41585,
+          "Alberta": 182410,
+          "Ontario": 124699,
+          "Quebec": 202593,
+          "Maritimes": 116431,
+          "Other": 73339
+        },
+        {
+          "period": "2024-11",
+          "BC Interior": 286967,
+          "BC Coast": 37678,
+          "Alberta": 146404,
+          "Ontario": 110257,
+          "Quebec": 178183,
+          "Maritimes": 102511,
+          "Other": 67050
+        },
+        {
+          "period": "2024-12",
+          "BC Interior": 238305,
+          "BC Coast": 36793,
+          "Alberta": 126593,
+          "Ontario": 89643,
+          "Quebec": 129258,
+          "Maritimes": 90404,
+          "Other": 49121
+        },
+        {
+          "period": "2025-01",
+          "BC Interior": 309957,
+          "BC Coast": 47975,
+          "Alberta": 174824,
+          "Ontario": 109328,
+          "Quebec": 164411,
+          "Maritimes": 109938,
+          "Other": 77555
+        },
+        {
+          "period": "2025-02",
+          "BC Interior": 270419,
+          "BC Coast": 40750,
+          "Alberta": 132595,
+          "Ontario": 107599,
+          "Quebec": 137294,
+          "Maritimes": 96062,
+          "Other": 63422
+        },
+        {
+          "period": "2025-03",
+          "BC Interior": 294302,
+          "BC Coast": 46231,
+          "Alberta": 185757,
+          "Ontario": 112379,
+          "Quebec": 168668,
+          "Maritimes": 121761,
+          "Other": 78569
+        },
+        {
+          "period": "2025-04",
+          "BC Interior": 262399,
+          "BC Coast": 33411,
+          "Alberta": 161985,
+          "Ontario": 123634,
+          "Quebec": 153735,
+          "Maritimes": 111963,
+          "Other": 64765
+        },
+        {
+          "period": "2025-05",
+          "BC Interior": 267359,
+          "BC Coast": 37194,
+          "Alberta": 164699,
+          "Ontario": 121222,
+          "Quebec": 183337,
+          "Maritimes": 112529,
+          "Other": 67932
+        },
+        {
+          "period": "2025-06",
+          "BC Interior": 257885,
+          "BC Coast": 38751,
+          "Alberta": 154722,
+          "Ontario": 110838,
+          "Quebec": 156669,
+          "Maritimes": 113995,
+          "Other": 70354
+        },
+        {
+          "period": "2025-07",
+          "BC Interior": 315936,
+          "BC Coast": 58983,
+          "Alberta": 166809,
+          "Ontario": 121134,
+          "Quebec": 179244,
+          "Maritimes": 132544,
+          "Other": 67511
+        },
+        {
+          "period": "2025-08",
+          "BC Interior": 220893,
+          "BC Coast": 19890,
+          "Alberta": 134364,
+          "Ontario": 76915,
+          "Quebec": 81525,
+          "Maritimes": 102810,
+          "Other": 38724
+        },
+        {
+          "period": "2025-09",
+          "BC Interior": 240213,
+          "BC Coast": 23249,
+          "Alberta": 141853,
+          "Ontario": 90307,
+          "Quebec": 111936,
+          "Maritimes": 111320,
+          "Other": 58918
+        },
+        {
+          "period": "2025-10",
+          "BC Interior": 244963,
+          "BC Coast": 24501,
+          "Alberta": 136948,
+          "Ontario": 106127,
+          "Quebec": 126612,
+          "Maritimes": 117329,
+          "Other": 57063
+        },
+        {
+          "period": "2025-11",
+          "BC Interior": 205762,
+          "BC Coast": 22570,
+          "Alberta": 128635,
+          "Ontario": 84142,
+          "Quebec": 115369,
+          "Maritimes": 93896,
+          "Other": 40373
+        },
+        {
+          "period": "2025-12",
+          "BC Interior": 186557,
+          "BC Coast": 18086,
+          "Alberta": 114012,
+          "Ontario": 78920,
+          "Quebec": 114170,
+          "Maritimes": 93688,
+          "Other": 38788
+        },
+        {
+          "period": "2026-01",
+          "BC Interior": 243376,
+          "BC Coast": 18881,
+          "Alberta": 104711,
+          "Ontario": 81763,
+          "Quebec": 116063,
+          "Maritimes": 97516,
+          "Other": 50935
+        },
+        {
+          "period": "2026-02",
+          "BC Interior": 232984,
+          "BC Coast": 25807,
+          "Alberta": 100596,
+          "Ontario": 79354,
+          "Quebec": 115270,
+          "Maritimes": 97247,
+          "Other": 43543
+        },
+        {
+          "period": "2026-03",
+          "BC Interior": 281692,
+          "BC Coast": 32842,
+          "Alberta": 114033,
+          "Ontario": 95999,
+          "Quebec": 150583,
+          "Maritimes": 118640,
+          "Other": 55988
+        },
+        {
+          "period": "2026-04",
+          "BC Interior": 277876,
+          "BC Coast": 32922,
+          "Alberta": 143200,
+          "Ontario": 108322,
+          "Quebec": 171329,
+          "Maritimes": 115928,
+          "Other": 64654
+        },
+        {
+          "period": "2026-05",
+          "BC Interior": 290326,
+          "BC Coast": 28285,
+          "Alberta": 130740,
+          "Ontario": 113790,
+          "Quebec": 158813,
+          "Maritimes": 104002,
+          "Other": 65529
+        },
+        {
+          "period": "2026-06",
+          "BC Interior": 308399,
+          "BC Coast": 31896,
+          "Alberta": 162834,
+          "Ontario": 106187,
+          "Quebec": 156028,
+          "Maritimes": 119004,
+          "Other": 70522
+        },
+        {
+          "period": "2026-07",
+          "BC Interior": 284959,
+          "BC Coast": 26220,
+          "Alberta": 169202,
+          "Ontario": 81750,
+          "Quebec": 116260,
+          "Maritimes": 119732,
+          "Other": 47592
+        },
+        {
+          "period": "2026-08",
+          "BC Interior": 253855,
+          "BC Coast": 25981,
+          "Alberta": 159835,
+          "Ontario": 69416,
+          "Quebec": 114773,
+          "Maritimes": 109586,
+          "Other": 53060
+        },
+        {
+          "period": "2026-09",
+          "BC Interior": 227597,
+          "BC Coast": 27596,
+          "Alberta": 151151,
+          "Ontario": 72794,
+          "Quebec": 124421,
+          "Maritimes": 103637,
+          "Other": 62622
+        },
+        {
+          "period": "2026-10",
+          "BC Interior": 237522,
+          "BC Coast": 26270,
+          "Alberta": 142177,
+          "Ontario": 87523,
+          "Quebec": 139286,
+          "Maritimes": 107321,
+          "Other": 50960
+        },
+        {
+          "period": "2026-11",
+          "BC Interior": 222259,
+          "BC Coast": 24317,
+          "Alberta": 142240,
+          "Ontario": 76544,
+          "Quebec": 144017,
+          "Maritimes": 97903,
+          "Other": 55151
+        }
+      ],
+      "forecast": {
+        "unit": "MMbf (total, all regions)",
+        "metric": "total",
+        "model": "SARIMAX(0,1,1)(0,1,1)[12] + lagged permits & lumber PPI",
+        "interval": "80%",
+        "backtestMAPE": {
+          "h1": 9.6,
+          "h2": 11.3,
+          "h3": 12.7,
+          "naive": 17.6,
+          "window": "60-mo",
+          "coverageH3": 50
+        },
+        "lastActual": {
+          "period": "2026-11",
+          "value": 762431
+        },
+        "series": [
+          {
+            "period": "2026-12",
+            "mean": 644428,
+            "lo": 575050,
+            "hi": 722176
+          },
+          {
+            "period": "2027-01",
+            "mean": 746850,
+            "lo": 660902,
+            "hi": 843975
+          },
+          {
+            "period": "2027-02",
+            "mean": 685981,
+            "lo": 602332,
+            "hi": 781248
+          }
+        ]
+      }
     },
     "lira": {
       "unit": "$ billions (annualized)",
@@ -16187,11 +16208,11 @@
     ]
   },
   "fires": {
-    "asOf": "2026-12-17T12:26:18.706Z",
+    "asOf": "2026-12-17T21:43:26.409Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 278,
-    "count": 278,
+    "total": 319,
+    "count": 319,
     "capped": false,
     "fields": [
       "lat",
@@ -16225,6 +16246,24 @@
         0
       ],
       [
+        53.107,
+        -114.848,
+        25,
+        0
+      ],
+      [
+        42.373,
+        -107.702,
+        24,
+        0
+      ],
+      [
+        42.376,
+        -107.704,
+        24,
+        0
+      ],
+      [
         51.892,
         -112.866,
         23,
@@ -16237,8 +16276,32 @@
         0
       ],
       [
+        55.54,
+        -115.497,
+        23,
+        0
+      ],
+      [
+        55.542,
+        -115.49,
+        23,
+        0
+      ],
+      [
+        48.2,
+        -97.149,
+        22,
+        0
+      ],
+      [
         43.521,
         -109.716,
+        22,
+        0
+      ],
+      [
+        55.549,
+        -115.488,
         22,
         0
       ],
@@ -16249,8 +16312,20 @@
         0
       ],
       [
-        41.479,
-        -106.536,
+        49.77,
+        -114.402,
+        20,
+        0
+      ],
+      [
+        49.772,
+        -114.41,
+        20,
+        0
+      ],
+      [
+        41.477,
+        -106.542,
         19,
         1
       ],
@@ -16321,6 +16396,24 @@
         0
       ],
       [
+        41.748,
+        -106.211,
+        14,
+        0
+      ],
+      [
+        49.263,
+        -114.01,
+        14,
+        0
+      ],
+      [
+        52.368,
+        -113.618,
+        13,
+        0
+      ],
+      [
         47.271,
         -111.922,
         13,
@@ -16387,10 +16480,10 @@
         1
       ],
       [
-        42.685,
-        -111.594,
+        55.315,
+        -113.69,
         10,
-        1
+        0
       ],
       [
         41.815,
@@ -16429,8 +16522,20 @@
         0
       ],
       [
+        41.222,
+        -121.895,
+        9,
+        0
+      ],
+      [
         48.818,
         -117.67,
+        8,
+        0
+      ],
+      [
+        55.54,
+        -115.482,
         8,
         0
       ],
@@ -16443,6 +16548,12 @@
       [
         44.654,
         -119.424,
+        8,
+        0
+      ],
+      [
+        55.55,
+        -115.496,
         8,
         0
       ],
@@ -16468,6 +16579,24 @@
         41.616,
         -87.331,
         8,
+        0
+      ],
+      [
+        49.597,
+        -106.226,
+        8,
+        0
+      ],
+      [
+        41.225,
+        -121.898,
+        8,
+        0
+      ],
+      [
+        42.577,
+        -95.618,
+        7,
         0
       ],
       [
@@ -16519,14 +16648,20 @@
         0
       ],
       [
-        54.815,
-        -118.738,
+        42.854,
+        -123.88,
         7,
         0
       ],
       [
-        42.854,
-        -123.879,
+        49.599,
+        -106.215,
+        7,
+        0
+      ],
+      [
+        55.564,
+        -115.483,
         7,
         0
       ],
@@ -16545,6 +16680,12 @@
       [
         51.672,
         -119.91,
+        6,
+        0
+      ],
+      [
+        56.052,
+        -116.611,
         6,
         0
       ],
@@ -16573,14 +16714,26 @@
         0
       ],
       [
-        51.895,
-        -123.508,
+        51.894,
+        -123.509,
+        6,
+        0
+      ],
+      [
+        55.549,
+        -115.482,
         6,
         0
       ],
       [
         52.595,
         -114.143,
+        6,
+        0
+      ],
+      [
+        55.312,
+        -113.668,
         6,
         0
       ],
@@ -16627,14 +16780,14 @@
         0
       ],
       [
-        43.51,
-        -121.79,
+        51.804,
+        -120.519,
         5,
         0
       ],
       [
-        51.804,
-        -120.519,
+        43.51,
+        -121.79,
         5,
         0
       ],
@@ -16647,6 +16800,12 @@
       [
         44.142,
         -116.189,
+        5,
+        0
+      ],
+      [
+        50.59,
+        -106.181,
         5,
         0
       ],
@@ -16681,6 +16840,12 @@
         0
       ],
       [
+        44.365,
+        -100.299,
+        5,
+        0
+      ],
+      [
         54.701,
         -109.604,
         5,
@@ -16699,8 +16864,14 @@
         0
       ],
       [
-        42.853,
-        -123.875,
+        46.772,
+        -96.439,
+        5,
+        0
+      ],
+      [
+        56.803,
+        -117.628,
         5,
         0
       ],
@@ -16725,6 +16896,24 @@
       [
         43.277,
         -79.798,
+        5,
+        0
+      ],
+      [
+        46.576,
+        -116.377,
+        5,
+        0
+      ],
+      [
+        41.268,
+        -96.991,
+        5,
+        0
+      ],
+      [
+        44.367,
+        -100.299,
         5,
         0
       ],
@@ -16795,6 +16984,12 @@
         0
       ],
       [
+        43.336,
+        -97.159,
+        4,
+        0
+      ],
+      [
         45.078,
         -116.639,
         4,
@@ -16826,7 +17021,7 @@
       ],
       [
         51.799,
-        -120.509,
+        -120.51,
         4,
         0
       ],
@@ -16845,6 +17040,12 @@
       [
         51.712,
         -113.805,
+        4,
+        0
+      ],
+      [
+        54.413,
+        -119.587,
         4,
         0
       ],
@@ -16873,6 +17074,18 @@
         0
       ],
       [
+        55.215,
+        -115.332,
+        4,
+        0
+      ],
+      [
+        55.565,
+        -115.476,
+        4,
+        0
+      ],
+      [
         48.586,
         -116.356,
         4,
@@ -16885,9 +17098,27 @@
         0
       ],
       [
-        54.368,
-        -118.475,
+        54.367,
+        -118.476,
         4,
+        0
+      ],
+      [
+        46.897,
+        -93.784,
+        4,
+        0
+      ],
+      [
+        55.562,
+        -115.475,
+        4,
+        0
+      ],
+      [
+        52.495,
+        -121.612,
+        3,
         0
       ],
       [
@@ -16898,7 +17129,7 @@
       ],
       [
         44.141,
-        -116.184,
+        -116.185,
         3,
         0
       ],
@@ -16927,14 +17158,20 @@
         0
       ],
       [
+        41.757,
+        -120.262,
+        3,
+        0
+      ],
+      [
         41.455,
         -81.679,
         3,
         0
       ],
       [
-        41.757,
-        -120.262,
+        41.55,
+        -74.467,
         3,
         0
       ],
@@ -16957,26 +17194,20 @@
         0
       ],
       [
-        52.369,
-        -113.623,
-        3,
-        0
-      ],
-      [
         43.265,
         -79.807,
         3,
         0
       ],
       [
-        43.265,
-        -79.804,
+        45.824,
+        -113.41,
         3,
         0
       ],
       [
-        45.824,
-        -113.409,
+        54.093,
+        -118.735,
         3,
         0
       ],
@@ -16993,14 +17224,14 @@
         0
       ],
       [
-        53.939,
-        -117.208,
+        52.593,
+        -118.909,
         3,
         0
       ],
       [
-        52.593,
-        -118.908,
+        53.939,
+        -117.208,
         3,
         0
       ],
@@ -17017,14 +17248,20 @@
         0
       ],
       [
+        55.591,
+        -114.537,
+        3,
+        0
+      ],
+      [
         41.642,
         -87.411,
         3,
         0
       ],
       [
-        42.895,
-        -123.882,
+        41.732,
+        -75.174,
         3,
         0
       ],
@@ -17048,7 +17285,7 @@
       ],
       [
         44.144,
-        -116.196,
+        -116.197,
         3,
         0
       ],
@@ -17061,12 +17298,6 @@
       [
         41.462,
         -81.676,
-        3,
-        0
-      ],
-      [
-        41.462,
-        -81.674,
         3,
         0
       ],
@@ -17085,12 +17316,6 @@
       [
         42.803,
         -80.107,
-        3,
-        0
-      ],
-      [
-        42.803,
-        -80.105,
         3,
         0
       ],
@@ -17149,14 +17374,26 @@
         0
       ],
       [
+        53.158,
+        -114.291,
+        3,
+        0
+      ],
+      [
         45.025,
         -119.793,
         3,
         0
       ],
       [
-        52.494,
-        -121.592,
+        41.461,
+        -81.674,
+        3,
+        0
+      ],
+      [
+        52.493,
+        -121.593,
         2,
         0
       ],
@@ -17185,14 +17422,38 @@
         0
       ],
       [
+        54.818,
+        -118.736,
+        2,
+        0
+      ],
+      [
+        48.543,
+        -95.553,
+        2,
+        0
+      ],
+      [
+        49.883,
+        -106.851,
+        2,
+        0
+      ],
+      [
         52.496,
-        -121.609,
+        -121.61,
         2,
         0
       ],
       [
         51.806,
         -120.53,
+        2,
+        0
+      ],
+      [
+        54.096,
+        -118.726,
         2,
         0
       ],
@@ -17215,14 +17476,20 @@
         0
       ],
       [
-        41.836,
-        -120.284,
+        54.031,
+        -118.965,
         2,
         0
       ],
       [
-        54.031,
-        -118.965,
+        54.034,
+        -118.964,
+        2,
+        0
+      ],
+      [
+        41.836,
+        -120.284,
         2,
         0
       ],
@@ -17239,8 +17506,8 @@
         0
       ],
       [
-        44.229,
-        -123.839,
+        44.228,
+        -123.84,
         2,
         0
       ],
@@ -17282,7 +17549,7 @@
       ],
       [
         44.146,
-        -116.205,
+        -116.206,
         2,
         0
       ],
@@ -17293,14 +17560,26 @@
         0
       ],
       [
-        43.261,
-        -79.809,
+        43.262,
+        -79.811,
         2,
         0
       ],
       [
         54.397,
         -117.296,
+        2,
+        0
+      ],
+      [
+        54.035,
+        -118.964,
+        2,
+        0
+      ],
+      [
+        44.133,
+        -116.208,
         2,
         0
       ],
@@ -17313,12 +17592,6 @@
       [
         54.425,
         -119.583,
-        2,
-        0
-      ],
-      [
-        44.133,
-        -116.207,
         2,
         0
       ],
@@ -17347,20 +17620,14 @@
         0
       ],
       [
-        54.096,
-        -118.724,
-        2,
-        0
-      ],
-      [
-        54.421,
-        -119.597,
-        2,
-        0
-      ],
-      [
         44.137,
         -116.206,
+        2,
+        0
+      ],
+      [
+        54.42,
+        -119.598,
         2,
         0
       ],
@@ -17378,19 +17645,13 @@
       ],
       [
         42.732,
-        -122.903,
+        -122.904,
         2,
         0
       ],
       [
         43.072,
         -80.861,
-        2,
-        0
-      ],
-      [
-        54.09,
-        -118.727,
         2,
         0
       ],
@@ -17402,25 +17663,13 @@
       ],
       [
         45.021,
-        -119.783,
+        -119.784,
         2,
         0
       ],
       [
         52.491,
-        -121.599,
-        2,
-        0
-      ],
-      [
-        52.492,
-        -121.605,
-        2,
-        0
-      ],
-      [
-        52.495,
-        -121.604,
+        -121.6,
         2,
         0
       ],
@@ -17449,14 +17698,14 @@
         0
       ],
       [
-        48.896,
-        -117.715,
+        42.89,
+        -123.874,
         2,
         0
       ],
       [
-        42.89,
-        -123.873,
+        48.896,
+        -117.715,
         2,
         0
       ],
@@ -17473,14 +17722,14 @@
         0
       ],
       [
-        54.412,
-        -119.588,
+        42.898,
+        -123.881,
         1,
         0
       ],
       [
-        54.416,
-        -119.587,
+        54.415,
+        -119.588,
         1,
         0
       ],
@@ -17516,7 +17765,7 @@
       ],
       [
         54.735,
-        -118.496,
+        -118.497,
         1,
         0
       ],
@@ -17533,8 +17782,20 @@
         0
       ],
       [
+        54.102,
+        -118.716,
+        1,
+        0
+      ],
+      [
         54.105,
-        -118.714,
+        -118.715,
+        1,
+        0
+      ],
+      [
+        45.018,
+        -119.785,
         1,
         0
       ],
@@ -17546,7 +17807,7 @@
       ],
       [
         55.968,
-        -120.673,
+        -120.674,
         1,
         0
       ],
@@ -17563,14 +17824,14 @@
         0
       ],
       [
-        55.137,
-        -119.893,
+        51.839,
+        -121.338,
         1,
         0
       ],
       [
-        51.84,
-        -121.338,
+        55.137,
+        -119.893,
         1,
         0
       ],
@@ -17617,8 +17878,8 @@
         0
       ],
       [
-        44.145,
-        -116.203,
+        44.148,
+        -116.197,
         1,
         0
       ],
@@ -17653,14 +17914,14 @@
         0
       ],
       [
-        42.187,
-        -123.39,
+        54.411,
+        -119.583,
         1,
         0
       ],
       [
-        54.412,
-        -119.583,
+        42.187,
+        -123.39,
         1,
         0
       ],
@@ -17677,14 +17938,8 @@
         0
       ],
       [
-        42.73,
+        42.729,
         -122.909,
-        1,
-        0
-      ],
-      [
-        45.782,
-        -73.913,
         1,
         0
       ],
@@ -17695,8 +17950,26 @@
         0
       ],
       [
+        45.782,
+        -73.913,
+        1,
+        0
+      ],
+      [
         50.839,
         -119.084,
+        1,
+        0
+      ],
+      [
+        54.405,
+        -119.586,
+        1,
+        0
+      ],
+      [
+        46.975,
+        -122.293,
         1,
         0
       ],
@@ -17713,26 +17986,20 @@
         0
       ],
       [
-        46.975,
-        -122.293,
+        48.285,
+        -118.444,
         1,
         0
       ],
       [
-        56.048,
+        56.047,
         -120.793,
         1,
         0
       ],
       [
         56.048,
-        -120.799,
-        1,
-        0
-      ],
-      [
-        48.285,
-        -118.443,
+        -120.8,
         1,
         0
       ],
@@ -17745,6 +18012,12 @@
       [
         45.84,
         -73.249,
+        1,
+        0
+      ],
+      [
+        54.647,
+        -124.474,
         1,
         0
       ],
@@ -17763,12 +18036,6 @@
       [
         45.027,
         -119.781,
-        1,
-        0
-      ],
-      [
-        54.647,
-        -124.473,
         1,
         0
       ],
@@ -17803,14 +18070,14 @@
         0
       ],
       [
-        55.12,
-        -119.894,
+        55.119,
+        -119.895,
         1,
         0
       ],
       [
         54.418,
-        -119.58,
+        -119.581,
         1,
         0
       ],
