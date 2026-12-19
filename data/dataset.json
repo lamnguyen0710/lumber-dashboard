@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "dataThrough": "2025Q2",
     "isPlaceholder": true,
     "live": {
@@ -11,18 +11,18 @@
       "companies": true,
       "regionExports": true
     },
-    "disclaimer": "PLACEHOLDER DATA \u2014 synthetic values scaled to realistic magnitudes so every chart renders. Replace with the live pipeline output (pipeline/fetch/*) before using for analysis.",
+    "disclaimer": "PLACEHOLDER DATA — synthetic values scaled to realistic magnitudes so every chart renders. Replace with the live pipeline output (pipeline/fetch/*) before using for analysis.",
     "sources": [
       {
-        "name": "US Census \u2014 New Residential Construction (starts & permits)",
+        "name": "US Census — New Residential Construction (starts & permits)",
         "url": "https://www.census.gov/construction/nrc/"
       },
       {
-        "name": "Statistics Canada \u2014 Softwood lumber exports",
+        "name": "Statistics Canada — Softwood lumber exports",
         "url": "https://www.statcan.gc.ca/"
       },
       {
-        "name": "Random Lengths \u2014 Framing Lumber Composite",
+        "name": "Random Lengths — Framing Lumber Composite",
         "url": "https://www.randomlengths.com/"
       },
       {
@@ -30,7 +30,7 @@
         "url": "https://www.sec.gov/edgar"
       },
       {
-        "name": "Internal \u2014 ICTLF / softwood_exports_pivot",
+        "name": "Internal — ICTLF / softwood_exports_pivot",
         "url": ""
       }
     ]
@@ -2588,8 +2588,20 @@
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-18T21:31:31.224Z",
+      "fetchedAt": "2026-12-19T03:38:21.482Z",
       "items": [
+        {
+          "title": "Madison's Lumber Prices Index edges up 1%, up 3% from November",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGlBYXJQM3hjcEF1ejRWU0gtUjJaYzA1MnpEYmFEeDB5S2wzSEdZbjNKczI4dU9RVk12bDhzemlJRF9Zcl9wSVBKbGxycS1hQU1EM2pESFd6bXBiSkI4M2lYNkp3bEgzOHBobXltNkw0X3NvWTFuZG0zUXk1Y3NfLTVHdWxRMU5rdmhicTM4RklvQTBqdTlwSXRRRkdwRFk?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-19T01:42:02.000Z"
+        },
+        {
+          "title": "Imports of softwood lumber to Germany slip 2.1% in September",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3V1V0xsVjJCRzNwREV2YTQ5R0JOS0ZUdkFiR3pXNU12aFhuNkFZbGh5RlZuSnU2YkpYQ0pjeFVmdWptR3F0ME5JUWxuemdCR1BCY05hSG1jNkpXVFpQTWFlUktDVjVYb0R3SHJtNlZ2MDhKYkxnNG43blNqSlBiNWxVRlRoUmgwTmxCR1NUV182dHpRRDJPOVJjclA3d0U2?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-18T23:17:57.000Z"
+        },
         {
           "title": "The Conference Board US Leading Economic Index Declines 0.5% in November",
           "url": "https://getfea.com/end-use/the-conference-board-us-leading-economic-index-declines-0-5-in-november",
@@ -2642,12 +2654,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkV5M216Q29uenV6UUJWZUd4WUtVVzJhM2xVSUJlTmp5YTFEQXRjdlFIakZ1UGxpWnlPSkliOXpaUWg3NnBpMVNxRmpIZnlHRlJNODdzNVdNU1Z2RFdiWUhCMlR2ZHZrZWV4N2Vud3ZUTDBjajdZOFNUSXoxY2QybEFjZUNDQ0laQnluYThKeGlQd1E5NjNRWUstQWFUTUNxYWRDLUxfNnM5cEU?oc=5",
           "source": "WFMZ.com",
           "date": "2026-12-18T15:48:14.000Z"
-        },
-        {
-          "title": "German pallet lumber prices edge down 0.3% in December",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzlTR1BmY2M5RlZqRklfLVo3eExuMHdmQ0pRTm1mTUVKVUZJeEFTM0xJaGFDcnN4dGtHUVltcmxNVmlUaGFsMnc4cHdNeDFZYlo5UENZNUtIeVhVTnE5OEllZXg0UmRpWGlwUlZ4VnpQdjJNVlRzTFlpMWdMbDc3REJBdHB2RTdZdmNma3plWVJwZjBTUE9TYw?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-18T13:24:52.000Z"
         },
         {
           "title": "GreenFirst Forest Products Stock Slips as Lumber Market Weakness and Profitability Concerns Intensify",
@@ -2733,12 +2739,6 @@
           "date": "2026-12-17T12:44:00.000Z"
         },
         {
-          "title": "Canfor to Sell Prince George Tenure for $30 Million",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1haX3luckFuRXJJRzdBSnQ0MTJyV0laZWYxT3lKZkw3STJxeUhQa2M1MXVEcGZfb3lhbFBMNWZzNXl0QzZjVEx2Y1pCUXRSdGFxV3FkX1hXTnNvbmxBdGw0WFF6aHZneTd5cFR2X2dHbS0tOUxkWDZoMmt2cDRjMEpxR001b3BMak1WeVowdjRteWRVbW9IS3N1em1IeG9ycnhNS1l2amt0N2d1ck45Qi1ZV0RRcFZhLU51SQ?oc=5",
-          "source": "Business Examiner",
-          "date": "2026-12-17T12:23:41.000Z"
-        },
-        {
           "title": "Is Weyerhaeuser Stock Underperforming the Nasdaq?",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0RTckFzSnZCaXN6R0gwWjMxcDlXZF93UUlXS0JtWGhLMy1zYVFTMlVqdUwzR2lvWWxJMExHb2FLbVhSSlR5aEY3Z0Z3WlNZV2ZfeU12aEZkejVVSzBCelgyeHNRbkgxOVRSbm82Mkp3cFZSRFNBWUpvMTRWUi1BSmN4Yk40MWRWdXBhZ082M3c4d2NsMl9Mc1dfZW16N2JYeTJ5alNLNlpZZw?oc=5",
           "source": "Yahoo Finance",
@@ -2763,6 +2763,12 @@
           "date": "2026-12-17T02:00:00.000Z"
         },
         {
+          "title": "Canfor selling a portion of its B.C. forest tenure and two mills in Georgia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWhkRTQwaGNPTVVQQUd6S1l1VlNrTnFLNVF5c2tqZzVmcVBIaGkxZWlON2h1WkdwaU9DNWlmQWVFRzJPalRzTDU1YVl6RFZqUGt4QjVnbHRleVpYcWZucTZ3QUJLOURhdGp2eW1lamtPUWx6UWFzUHhSLVl6a3g3aA?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-16T19:28:46.000Z"
+        },
+        {
           "title": "European softwood lumber import prices slip 1.7%",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXg2ckN4XzhWVDB0VU1YNktNaF9lWWV4Vm5lS3B2b3lBYUN4b0lLZnFnS0NNNURmYzdMbXYtZFhjZmEwV2c4ZXFzRlhtTW9mQVVtNWJHQlBxRUc3M2lsU3BsZVN6TjJuLUlzWVJoUlBIVlpLVG9Oa296NWdJM05HaVZaRUZOdm5ibnBHZHhkdWI?oc=5",
           "source": "Lesprom Network",
@@ -2773,12 +2779,6 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1pqMjJKYXhjcGdsOEVZUUliNG8yMDlzS1ktUVFDc0lqcko2UGN0MXh2UGFXSDZMcUtEMHBUdnNWRzE4UHAxcHNNOHRXYTJzT0o0OUhlTU9UWlpDN3V2UEZWcEtWVWkwbmZfTXhwbnFWQUhPcVZtUi1HdFkzbWY5V0o1UQ?oc=5",
           "source": "Eye On Housing",
           "date": "2026-12-16T19:01:38.000Z"
-        },
-        {
-          "title": "Finland's softwood lumber exports grow 5% in third quarter",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMDFfeE15bHhrRmw2b1RKMXd5a0EzTjFzTzQwNXR3R0dGRmQ4VldMRGtacFJmZEduNE8ycUpmSmd6Nk5mYjFEYUVvVFk5VnNEUzhRcWJ1OWRacmJRQ1VBejJCV0Z0NnNOcndzVGdxTEVFU3dFZUZoV2NkWmV5Nmk3Y3RiQ3dsTmRhVEdLazVoLUEyM2R6UWpSa3JTWlM?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-16T18:03:07.000Z"
         }
       ]
     },
@@ -7199,7 +7199,7 @@
       "unit": "$ billions (annualized)",
       "freq": "quarterly",
       "asOf": "2026 Q1",
-      "source": "Harvard JCHS \u2014 Leading Indicator of Remodeling Activity (LIRA)",
+      "source": "Harvard JCHS — Leading Indicator of Remodeling Activity (LIRA)",
       "metric": "4-quarter moving total of homeowner improvement & repair spending",
       "actual": {
         "labels": [
@@ -11196,8 +11196,8 @@
           84863
         ],
         "expected2026": 86750,
-        "guidance": "86,000\u201387,500",
-        "guidanceAsOf": "Q2 FY26 \u00b7 Apr 2026"
+        "guidance": "86,000–87,500",
+        "guidanceAsOf": "Q2 FY26 · Apr 2026"
       },
       {
         "name": "Lennar",
@@ -11214,8 +11214,8 @@
           82583
         ],
         "expected2026": 85000,
-        "guidance": "\u2248 85,000",
-        "guidanceAsOf": "FY25 report \u00b7 Dec 2025"
+        "guidance": "≈ 85,000",
+        "guidanceAsOf": "FY25 report · Dec 2025"
       },
       {
         "name": "PulteGroup",
@@ -11232,8 +11232,8 @@
           29572
         ],
         "expected2026": 28750,
-        "guidance": "28,500\u201329,000",
-        "guidanceAsOf": "Q4 FY25 call \u00b7 Jan 2026"
+        "guidance": "28,500–29,000",
+        "guidanceAsOf": "Q4 FY25 call · Jan 2026"
       },
       {
         "name": "NVR",
@@ -11269,7 +11269,7 @@
         ],
         "expected2026": 15026,
         "guidance": "within ~5% of 2025",
-        "guidanceAsOf": "Q1 FY26 \u00b7 Apr 2026"
+        "guidanceAsOf": "Q1 FY26 · Apr 2026"
       },
       {
         "name": "Taylor Morrison",
@@ -11286,8 +11286,8 @@
           12997
         ],
         "expected2026": 11000,
-        "guidance": "\u2248 11,000",
-        "guidanceAsOf": "Q1 FY26 \u00b7 Apr 2026"
+        "guidance": "≈ 11,000",
+        "guidanceAsOf": "Q1 FY26 · Apr 2026"
       },
       {
         "name": "KB Home",
@@ -11304,8 +11304,8 @@
           12902
         ],
         "expected2026": 10750,
-        "guidance": "10,500\u201311,000",
-        "guidanceAsOf": "Q2 FY26 \u00b7 Jun 2026"
+        "guidance": "10,500–11,000",
+        "guidanceAsOf": "Q2 FY26 · Jun 2026"
       },
       {
         "name": "Toll Brothers",
@@ -11322,8 +11322,8 @@
           11292
         ],
         "expected2026": 10550,
-        "guidance": "10,400\u201310,700",
-        "guidanceAsOf": "Q2 FY26 \u00b7 May 2026"
+        "guidance": "10,400–10,700",
+        "guidanceAsOf": "Q2 FY26 · May 2026"
       },
       {
         "name": "M/I Homes",
@@ -11365,8 +11365,8 @@
   },
   "stumpage": {
     "asOf": "2026-07",
-    "unit": "C$/m\u00b3",
-    "note": "Current softwood-sawlog stumpage/dues, one figure per region as each province publishes it. Systems differ (BC appraisal \u00b7 AB formula dues \u00b7 ON residual value \u00b7 QC auction), so this is indicative rather than like-for-like.",
+    "unit": "C$/m³",
+    "note": "Current softwood-sawlog stumpage/dues, one figure per region as each province publishes it. Systems differ (BC appraisal · AB formula dues · ON residual value · QC auction), so this is indicative rather than like-for-like.",
     "regions": [
       {
         "region": "Alberta",
@@ -11374,9 +11374,9 @@
         "detail": "timber dues, general operator (Jul 2026)"
       },
       {
-        "region": "Qu\u00e9bec",
+        "region": "Québec",
         "rate": 7.4,
-        "detail": "illustrative recent auction \u2014 no published avg"
+        "detail": "illustrative recent auction — no published avg"
       },
       {
         "region": "BC Interior",
@@ -11396,7 +11396,7 @@
     ]
   },
   "mills": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "count": 368,
     "live": {
       "BC": 115,
@@ -11415,10 +11415,10 @@
     },
     "note": "Comprehensive census where an official geodataset exists (BC, QC, ON); major producers geocoded to town where none does (AB and the Atlantic/Prairie provinces).",
     "sources": [
-      "BC Data Catalogue \u2014 Major Timber Processing Facilities (live WFS)",
-      "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire du bois (live CSV)",
-      "Ontario MNRF \u2014 Forest resource mills (xlsx, baked)",
-      "Company disclosures \u2014 AB + Atlantic/Prairie majors (town-level, baked)"
+      "BC Data Catalogue — Major Timber Processing Facilities (live WFS)",
+      "MRNF Québec — Usines de transformation primaire du bois (live CSV)",
+      "Ontario MNRF — Forest resource mills (xlsx, baked)",
+      "Company disclosures — AB + Atlantic/Prairie majors (town-level, baked)"
     ],
     "features": [
       {
@@ -12924,10 +12924,10 @@
         "lon": -72.804,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 72k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 72k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -12937,10 +12937,10 @@
         "lon": -67.2438,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 110k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 110k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -12950,10 +12950,10 @@
         "lon": -71.8746,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 240k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 240k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -12963,49 +12963,49 @@
         "lon": -72.2536,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 7k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 7k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "9551069 Canada inc. (MultiFib)",
-        "town": "D\u00e9gelis",
+        "town": "Dégelis",
         "lat": 47.553,
         "lon": -68.6318,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 35k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 35k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Clermond Hamel lt\u00e9e (Scierie BH)",
-        "town": "Saint-\u00c9phrem-de-Beauce",
+        "company": "Clermond Hamel ltée (Scierie BH)",
+        "town": "Saint-Éphrem-de-Beauce",
         "lat": 46.0429,
         "lon": -70.5513,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 60k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 60k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Groupe Cr\u00eate division St-Faustin inc.",
+        "company": "Groupe Crête division St-Faustin inc.",
         "town": "Mont-Blanc",
         "lat": 46.1237,
         "lon": -74.4499,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 300k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 300k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13015,10 +13015,10 @@
         "lon": -72.5311,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 75k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 75k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13028,23 +13028,23 @@
         "lon": -76.7176,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 39k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 39k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie Carri\u00e8re lt\u00e9e",
+        "company": "Scierie Carrière ltée",
         "town": "Lachute",
         "lat": 45.6342,
         "lon": -74.3663,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 57k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 57k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13054,10 +13054,10 @@
         "lon": -72.6504,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 7k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 7k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13067,10 +13067,10 @@
         "lon": -71.8456,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 60k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 60k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13080,36 +13080,36 @@
         "lon": -70.6612,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 86k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 86k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "For\u00eat Coupe inc. (C\u00e8dr\u00e9co)",
-        "town": "Saint-Aim\u00e9-des-Lacs",
+        "company": "Forêt Coupe inc. (Cèdréco)",
+        "town": "Saint-Aimé-des-Lacs",
         "lat": 47.7308,
         "lon": -70.3833,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 45k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 45k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Maniwaki)",
+        "company": "PF Résolu Canada inc. (Maniwaki)",
         "town": "Maniwaki",
         "lat": 46.3894,
         "lon": -76.0005,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 806k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 806k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13119,10 +13119,10 @@
         "lon": -66.6911,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 151k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 151k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13132,36 +13132,36 @@
         "lon": -71.7818,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 95k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 95k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Bois Lambert inc.",
-        "town": "Lac-M\u00e9gantic",
+        "town": "Lac-Mégantic",
         "lat": 45.5799,
         "lon": -70.8744,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 14k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 14k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "C\u00e8dre JD Sirois inc.",
-        "town": "M\u00e9tis-sur-Mer",
+        "company": "Cèdre JD Sirois inc.",
+        "town": "Métis-sur-Mer",
         "lat": 48.679,
         "lon": -67.9592,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 10k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 10k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13171,49 +13171,49 @@
         "lon": -79.24,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 5k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 5k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "9143-6121 Qu\u00e9bec inc. (R\u00e9cup\u00e9ration foresti\u00e8re Qu\u00e9bec)",
+        "company": "9143-6121 Québec inc. (Récupération forestière Québec)",
         "town": "Montebello",
         "lat": 45.6647,
         "lon": -74.9508,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 8k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 8k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Foresterie P. Belleville inc.",
-        "town": "Sainte-\u00c9m\u00e9lie-de-l'\u00c9nergie",
+        "town": "Sainte-Émélie-de-l'Énergie",
         "lat": 46.3215,
         "lon": -73.6392,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 3k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 3k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "9268-1881 Qu\u00e9bec inc. (Scierie familiale Gagnon)",
+        "company": "9268-1881 Québec inc. (Scierie familiale Gagnon)",
         "town": "Amherst",
         "lat": 45.9747,
         "lon": -74.7199,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 2k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 2k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13223,10 +13223,10 @@
         "lon": -71.5385,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 90k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 90k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13236,10 +13236,10 @@
         "lon": -71.3505,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 40k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 40k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13249,10 +13249,10 @@
         "lon": -68.836,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 66k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 66k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13262,23 +13262,23 @@
         "lon": -72.0155,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 18k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 18k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie BP inc.",
-        "town": "Saint-Honor\u00e9-de-Shenley",
+        "town": "Saint-Honoré-de-Shenley",
         "lat": 45.9609,
         "lon": -70.8167,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 13k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 13k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13288,10 +13288,10 @@
         "lon": -69.776,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 520k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 520k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13301,10 +13301,10 @@
         "lon": -72.0793,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 3k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 3k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13314,10 +13314,10 @@
         "lon": -71.5082,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 13k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 13k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13327,62 +13327,62 @@
         "lon": -68.1179,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 450k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 450k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Mat\u00e9riaux Blanchet inc. (Saint-Pamphile)",
+        "company": "Matériaux Blanchet inc. (Saint-Pamphile)",
         "town": "Saint-Pamphile",
         "lat": 46.943,
         "lon": -69.7515,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 495k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 495k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Produits Forestiers D&G Lt\u00e9e (Saint-C\u00f4me-Lini\u00e8re)",
-        "town": "Saint-C\u00f4me - Lini\u00e8re",
+        "company": "Les Produits Forestiers D&G Ltée (Saint-Côme-Linière)",
+        "town": "Saint-Côme - Linière",
         "lat": 46.0105,
         "lon": -70.484,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 125k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 125k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Maibec inc. (Saint-Th\u00e9ophile)",
-        "town": "Saint-Th\u00e9ophile",
+        "company": "Maibec inc. (Saint-Théophile)",
+        "town": "Saint-Théophile",
         "lat": 45.9588,
         "lon": -70.4496,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 51k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 51k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Clermond Hamel lt\u00e9e",
-        "town": "Saint-\u00c9phrem-de-Beauce",
+        "company": "Clermond Hamel ltée",
+        "town": "Saint-Éphrem-de-Beauce",
         "lat": 46.0721,
         "lon": -70.9216,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 675k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 675k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13392,36 +13392,36 @@
         "lon": -68.7656,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 10k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 10k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Bardobec inc.",
-        "town": "Saint-Just-de-Breteni\u00e8res",
+        "town": "Saint-Just-de-Bretenières",
         "lat": 46.6035,
         "lon": -70.0399,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 40k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 40k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Produits de bois R\u00e9ginald Dingman et Fils d'Austin limit\u00e9e",
+        "company": "Produits de bois Réginald Dingman et Fils d'Austin limitée",
         "town": "Coaticook",
         "lat": 45.1252,
         "lon": -71.8105,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 8k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 8k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13431,36 +13431,36 @@
         "lon": -69.7764,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 73k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 73k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Ir\u00e9n\u00e9e Grondin & Fils lt\u00e9e",
+        "company": "Irénée Grondin & Fils ltée",
         "town": "Saint-Zacharie",
         "lat": 46.1292,
         "lon": -70.3552,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 159k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 159k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Produits Forestiers Miniers Abitibi inc.",
-        "town": "Rivi\u00e8re-H\u00e9va",
+        "town": "Rivière-Héva",
         "lat": 48.1382,
         "lon": -78.1352,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 9k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 9k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13470,49 +13470,49 @@
         "lon": -71.7721,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 512k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 512k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Bardeaux Lajoie inc. (Saint-Eus\u00e8be)",
-        "town": "Saint-Eus\u00e8be",
+        "company": "Les Bardeaux Lajoie inc. (Saint-Eusèbe)",
+        "town": "Saint-Eusèbe",
         "lat": 47.547,
         "lon": -68.9462,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 29k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 29k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Groupe Lebel inc. (D\u00e9gelis)",
-        "town": "D\u00e9gelis",
+        "company": "Groupe Lebel inc. (Dégelis)",
+        "town": "Dégelis",
         "lat": 47.5533,
         "lon": -68.6469,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 450k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 450k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Champeau M\u00e9gantic inc. (Frontenac)",
+        "company": "Champeau Mégantic inc. (Frontenac)",
         "town": "Frontenac",
         "lat": 45.6058,
         "lon": -70.8432,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 12k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 12k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13522,10 +13522,10 @@
         "lon": -70.6949,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 35k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 35k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13535,10 +13535,10 @@
         "lon": -71.6514,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 21k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 21k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13548,114 +13548,114 @@
         "lon": -66.6863,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 274k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 274k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Carrier & B\u00e9gin inc.",
-        "town": "Saint-Honor\u00e9-de-Shenley",
+        "company": "Carrier & Bégin inc.",
+        "town": "Saint-Honoré-de-Shenley",
         "lat": 45.9552,
         "lon": -70.8319,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 320k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 320k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Girardville)",
+        "company": "PF Résolu Canada inc. (Girardville)",
         "town": "Girardville",
         "lat": 49.1232,
         "lon": -72.6036,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 940k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 940k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Saint-Thomas)",
+        "company": "PF Résolu Canada inc. (Saint-Thomas)",
         "town": "Saint-Thomas-Didyme",
         "lat": 48.9162,
         "lon": -72.6525,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 450k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 450k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Chantiers de Chibougamau lt\u00e9e",
+        "company": "Les Chantiers de Chibougamau ltée",
         "town": "Chibougamau",
         "lat": 49.9313,
         "lon": -74.3677,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 1300k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 1300k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Barrette-Chapais lt\u00e9e",
+        "company": "Barrette-Chapais ltée",
         "town": "Chapais",
         "lat": 49.7907,
         "lon": -74.7098,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 1000k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 1000k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie Lachance 2015",
-        "town": "H\u00e9bertville",
+        "town": "Hébertville",
         "lat": 48.4658,
         "lon": -71.5874,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 12k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 12k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Chantiers de Chibougamau lt\u00e9e (Scierie La Sarre)",
+        "company": "Les Chantiers de Chibougamau ltée (Scierie La Sarre)",
         "town": "La Sarre",
         "lat": 48.8036,
         "lon": -79.2333,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 635k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 635k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Groupe Lebel inc. (Vall\u00e9e-des-Lacs)",
+        "company": "Groupe Lebel inc. (Vallée-des-Lacs)",
         "town": "Saint-Michel-du-Squatec",
         "lat": 47.8792,
         "lon": -68.7256,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 450k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 450k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13665,23 +13665,23 @@
         "lon": -68.6048,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 50k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 50k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Le Sp\u00e9cialiste du bardeau de c\u00e8dre inc.",
+        "company": "Le Spécialiste du bardeau de cèdre inc.",
         "town": "Saint-Prosper",
         "lat": 46.2087,
         "lon": -70.5408,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 73k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 73k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13691,23 +13691,23 @@
         "lon": -71.589,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 81k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 81k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie Lauz\u00e9 inc.",
-        "town": "Saint-\u00c9douard-de-Lotbini\u00e8re",
+        "company": "Scierie Lauzé inc.",
+        "town": "Saint-Édouard-de-Lotbinière",
         "lat": 46.5657,
         "lon": -71.8441,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 10k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 10k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13717,23 +13717,23 @@
         "lon": -71.8468,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 250k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 250k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Groupe Cr\u00eate division St-Faustin inc. (Usine Chertsey)",
+        "company": "Groupe Crête division St-Faustin inc. (Usine Chertsey)",
         "town": "Chertsey",
         "lat": 46.0788,
         "lon": -73.9034,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 225k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 225k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13743,23 +13743,23 @@
         "lon": -67.8213,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 70k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 70k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie Bois St-Fran\u00e7ois inc.",
-        "town": "Saint-Fran\u00e7ois-du-Lac",
+        "company": "Scierie Bois St-François inc.",
+        "town": "Saint-François-du-Lac",
         "lat": 46.0606,
         "lon": -72.8237,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 18k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 18k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13769,10 +13769,10 @@
         "lon": -66.3561,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 612k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 612k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13782,23 +13782,23 @@
         "lon": -65.629,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 80k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 80k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Industries G.D.S. inc. (Pointe-\u00e0-la-Croix)",
-        "town": "Pointe-\u00e0-la-Croix",
+        "company": "Industries G.D.S. inc. (Pointe-à-la-Croix)",
+        "town": "Pointe-à-la-Croix",
         "lat": 48.0295,
         "lon": -66.7161,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 255k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 255k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13808,10 +13808,10 @@
         "lon": -69.6425,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 154k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 154k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13821,49 +13821,49 @@
         "lon": -72.9453,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 140k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 140k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "La Compagnie Commonwealth Plywood lt\u00e9e (Low)",
+        "company": "La Compagnie Commonwealth Plywood ltée (Low)",
         "town": "Low",
         "lat": 45.8083,
         "lon": -75.9493,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 125k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 125k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Senneterre)",
+        "company": "PF Résolu Canada inc. (Senneterre)",
         "town": "Senneterre",
         "lat": 48.3857,
         "lon": -77.2318,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 925k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 925k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Comtois)",
-        "town": "Lebel-sur-Qu\u00e9villon",
+        "company": "PF Résolu Canada inc. (Comtois)",
+        "town": "Lebel-sur-Quévillon",
         "lat": 49.11,
         "lon": -77.152,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 590k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 590k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13873,10 +13873,10 @@
         "lon": -77.9514,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 780k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 780k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13886,36 +13886,36 @@
         "lon": -68.335,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 180k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 180k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Groupe Cr\u00eate Ferme-Neuve inc.",
+        "company": "Groupe Crête Ferme-Neuve inc.",
         "town": "Ferme-Neuve",
         "lat": 46.7092,
         "lon": -75.4397,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 580k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 580k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie Lapointe & Roy lt\u00e9e",
-        "town": "Courcelles - Saint-\u00c9variste",
+        "company": "Scierie Lapointe & Roy ltée",
+        "town": "Courcelles - Saint-Évariste",
         "lat": 45.873,
         "lon": -70.986,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 100k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 100k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13925,23 +13925,23 @@
         "lon": -72.9834,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 50k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 50k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Chantiers de Chibougamau lt\u00e9e (Scierie Matagami)",
+        "company": "Les Chantiers de Chibougamau ltée (Scierie Matagami)",
         "town": "Matagami",
         "lat": 49.7307,
         "lon": -77.7011,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 540k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 540k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13951,23 +13951,23 @@
         "lon": -71.5126,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 58k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 58k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Pr\u00e9verco inc. (Division Scierie)",
+        "company": "Préverco inc. (Division Scierie)",
         "town": "Daveluyville",
         "lat": 46.208,
         "lon": -72.1435,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 58k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 58k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13977,10 +13977,10 @@
         "lon": -66.5466,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 26k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 26k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -13990,23 +13990,23 @@
         "lon": -71.7671,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 20k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 20k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Produits Forestiers D&G Lt\u00e9e (Sainte-Aur\u00e9lie)",
-        "town": "Sainte-Aur\u00e9lie",
+        "company": "Les Produits Forestiers D&G Ltée (Sainte-Aurélie)",
+        "town": "Sainte-Aurélie",
         "lat": 46.1809,
         "lon": -70.3692,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 530k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 530k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14016,36 +14016,36 @@
         "lon": -70.9922,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 224k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 224k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Produits forestiers Lachance inc.",
-        "town": "Sainte-\u00c9m\u00e9lie-de-l'\u00c9nergie",
+        "town": "Sainte-Émélie-de-l'Énergie",
         "lat": 46.3291,
         "lon": -73.6129,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 77k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 77k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Multi C\u00e8dre lt\u00e9e (MultiCed)",
+        "company": "Multi Cèdre ltée (MultiCed)",
         "town": "Esprit-Saint",
         "lat": 48.0744,
         "lon": -68.5533,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 32k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 32k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14055,23 +14055,23 @@
         "lon": -71.0863,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 45k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 45k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie St-Elz\u00e9ar inc.",
-        "town": "Saint-Elz\u00e9ar",
+        "company": "Scierie St-Elzéar inc.",
+        "town": "Saint-Elzéar",
         "lat": 48.1653,
         "lon": -65.3996,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 240k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 240k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14081,10 +14081,10 @@
         "lon": -75.629,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 40k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 40k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14094,10 +14094,10 @@
         "lon": -71.1175,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 52k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 52k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14107,10 +14107,10 @@
         "lon": -73.9247,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 2k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 2k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14120,10 +14120,10 @@
         "lon": -75.248,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 258k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 258k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14133,10 +14133,10 @@
         "lon": -72.281,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 61k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 61k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14146,23 +14146,23 @@
         "lon": -73.9257,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 400k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 400k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Baie-Comeau - Sciage)",
+        "company": "PF Résolu Canada inc. (Baie-Comeau - Sciage)",
         "town": "Baie-Comeau",
         "lat": 49.1795,
         "lon": -68.4045,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 800k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 800k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14172,10 +14172,10 @@
         "lon": -70.2185,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 24k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 24k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14185,10 +14185,10 @@
         "lon": -71.4055,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 122k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 122k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14198,10 +14198,10 @@
         "lon": -68.72,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 50k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 50k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14211,49 +14211,49 @@
         "lon": -74.6352,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 735k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 735k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "La Compagnie Commonwealth Plywood lt\u00e9e (Rapides-des-Joachims)",
+        "company": "La Compagnie Commonwealth Plywood ltée (Rapides-des-Joachims)",
         "town": "Rapides-des-Joachims",
         "lat": 46.2014,
         "lon": -77.7094,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 121k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 121k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Boisaco inc.",
-        "town": "Sacr\u00e9-Coeur",
+        "town": "Sacré-Coeur",
         "lat": 48.2784,
         "lon": -69.8854,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 630k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 630k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (La Dor\u00e9)",
-        "town": "La Dor\u00e9",
+        "company": "PF Résolu Canada inc. (La Doré)",
+        "town": "La Doré",
         "lat": 48.7244,
         "lon": -72.6279,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 1050k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 1050k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14263,49 +14263,49 @@
         "lon": -70.8592,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 48k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 48k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Entreprise Foresti\u00e8re Lambert inc.",
+        "company": "Entreprise Forestière Lambert inc.",
         "town": "Saint-Augustin-de-Woburn",
         "lat": 45.3886,
         "lon": -70.8677,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 90k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 90k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Mat\u00e9riaux Blanchet inc. (Amos)",
+        "company": "Matériaux Blanchet inc. (Amos)",
         "town": "Amos",
         "lat": 48.5605,
         "lon": -78.1694,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 530k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 530k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Arbec, Bois d'oeuvre inc. (Saint-Roch)",
-        "town": "Saint-Roch-de-M\u00e9kinac",
+        "town": "Saint-Roch-de-Mékinac",
         "lat": 46.7994,
         "lon": -72.7643,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 740k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 740k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14315,10 +14315,10 @@
         "lon": -71.5024,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 140k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 140k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14328,10 +14328,10 @@
         "lon": -70.8554,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 325k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 325k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14341,10 +14341,10 @@
         "lon": -72.3917,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 31k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 31k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14354,36 +14354,36 @@
         "lon": -70.3954,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 220k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 220k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "B\u00e9gin & B\u00e9gin inc. (Saint-Juste-du-Lac)",
+        "company": "Bégin & Bégin inc. (Saint-Juste-du-Lac)",
         "town": "Saint-Juste-du-Lac",
         "lat": 47.6668,
         "lon": -68.6693,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 130k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 130k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Groupe NBG inc.",
-        "town": "Rivi\u00e8re-Bleue",
+        "town": "Rivière-Bleue",
         "lat": 47.4358,
         "lon": -69.0659,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 195k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 195k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14393,10 +14393,10 @@
         "lon": -69.7497,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 28k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 28k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14406,23 +14406,23 @@
         "lon": -72.5879,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 96k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 96k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Bois Daaquam inc. (Saint-Just-de-Breteni\u00e8res)",
-        "town": "Saint-Just-de-Breteni\u00e8res",
+        "company": "Bois Daaquam inc. (Saint-Just-de-Bretenières)",
+        "town": "Saint-Just-de-Bretenières",
         "lat": 46.5695,
         "lon": -70.0978,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 467k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 467k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14432,49 +14432,49 @@
         "lon": -71.8397,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 600k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 600k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Ad\u00e9lard Goyette & Fils lt\u00e9e",
-        "town": "Rivi\u00e8re-\u00e0-Pierre",
+        "company": "Adélard Goyette & Fils ltée",
+        "town": "Rivière-à-Pierre",
         "lat": 46.9991,
         "lon": -72.1751,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 33k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 33k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Chantiers de Chibougamau lt\u00e9e (Scierie B\u00e9arn)",
-        "town": "B\u00e9arn",
+        "company": "Les Chantiers de Chibougamau ltée (Scierie Béarn)",
+        "town": "Béarn",
         "lat": 47.2807,
         "lon": -79.3295,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 650k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 650k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Les Scieries du Lac St-Jean inc.",
-        "town": "M\u00e9tabetchouan - Lac-\u00e0-la-Croix",
+        "town": "Métabetchouan - Lac-à-la-Croix",
         "lat": 48.3791,
         "lon": -71.8862,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 255k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 255k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14484,49 +14484,49 @@
         "lon": -71.6109,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 1130k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 1130k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "La Scierie Martel lt\u00e9e",
+        "company": "La Scierie Martel ltée",
         "town": "Alma",
         "lat": 48.5106,
         "lon": -71.5898,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 118k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 118k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "La Compagnie Commonwealth Plywood lt\u00e9e (Mont-Laurier)",
+        "company": "La Compagnie Commonwealth Plywood ltée (Mont-Laurier)",
         "town": "Mont-Laurier",
         "lat": 46.5481,
         "lon": -75.4744,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 115k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 115k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie Cojovi Toupin & fils inc.",
-        "town": "Saint-C\u00e9lestin",
+        "town": "Saint-Célestin",
         "lat": 46.1895,
         "lon": -72.4109,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 2k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 2k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14536,49 +14536,49 @@
         "lon": -67.2365,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 660k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 660k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Entreprises foresti\u00e8res Gauthier SNC",
-        "town": "Saint-Andr\u00e9-Avellin",
+        "company": "Les Entreprises forestières Gauthier SNC",
+        "town": "Saint-André-Avellin",
         "lat": 45.6657,
         "lon": -75.0853,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 3k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 3k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Saint-F\u00e9licien)",
-        "town": "Saint-F\u00e9licien",
+        "company": "PF Résolu Canada inc. (Saint-Félicien)",
+        "town": "Saint-Félicien",
         "lat": 48.6406,
         "lon": -72.4458,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 680k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 680k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "PF R\u00e9solu Canada inc. (Dolbeau-Mistassini - Sciage)",
+        "company": "PF Résolu Canada inc. (Dolbeau-Mistassini - Sciage)",
         "town": "Dolbeau-Mistassini",
         "lat": 48.8823,
         "lon": -72.2032,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 900k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 900k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14588,10 +14588,10 @@
         "lon": -70.7695,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 330k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 330k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14601,36 +14601,36 @@
         "lon": -71.2926,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 380k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 380k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie de la Rouge inc.",
-        "town": "Rivi\u00e8re-Rouge",
+        "town": "Rivière-Rouge",
         "lat": 46.3735,
         "lon": -74.8574,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 27k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 27k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Bois Granval G.D.S. inc. (Grande-Vall\u00e9e)",
-        "town": "Grande-Vall\u00e9e",
+        "company": "Bois Granval G.D.S. inc. (Grande-Vallée)",
+        "town": "Grande-Vallée",
         "lat": 49.2186,
         "lon": -65.1337,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 246k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 246k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14640,10 +14640,10 @@
         "lon": -66.0723,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 242k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 242k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14653,36 +14653,36 @@
         "lon": -69.5375,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 72k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 72k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie Arbotek inc.",
-        "town": "Saint-Just-de-Breteni\u00e8res",
+        "town": "Saint-Just-de-Bretenières",
         "lat": 46.5553,
         "lon": -70.0778,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 30k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 30k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
         "company": "Scierie SerDam inc.",
-        "town": "La R\u00e9demption",
+        "town": "La Rédemption",
         "lat": 48.4456,
         "lon": -67.8757,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 53k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 53k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14692,10 +14692,10 @@
         "lon": -71.8121,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 25k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 25k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14705,10 +14705,10 @@
         "lon": -66.8243,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 720k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 720k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14718,10 +14718,10 @@
         "lon": -72.0222,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 18k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 18k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14731,23 +14731,23 @@
         "lon": -72.8897,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 648k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 648k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Les Chantiers de Chibougamau lt\u00e9e (Mont Bourbeau)",
+        "company": "Les Chantiers de Chibougamau ltée (Mont Bourbeau)",
         "town": "Chibougamau",
         "lat": 49.9204,
         "lon": -74.3465,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 2k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 2k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14757,10 +14757,10 @@
         "lon": -71.4573,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 3k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 3k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14770,23 +14770,23 @@
         "lon": -74.9239,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 29k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 29k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Soci\u00e9t\u00e9 en commandite Scierie Opitciwan",
+        "company": "Société en commandite Scierie Opitciwan",
         "town": "Obedjiwan",
         "lat": 48.6674,
         "lon": -74.9292,
         "sizeTier": "lg",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 276k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 276k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
@@ -14796,23 +14796,23 @@
         "lon": -73.9124,
         "sizeTier": "sm",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 5k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 5k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "QC",
-        "company": "Scierie de la Vall\u00e9e",
+        "company": "Scierie de la Vallée",
         "town": "Amqui",
         "lat": 48.4984,
         "lon": -67.4829,
         "sizeTier": "md",
         "capacityMMbf": null,
-        "capacityLabel": "permitted 43k m\u00b3/yr (roundwood)",
+        "capacityLabel": "permitted 43k m³/yr (roundwood)",
         "status": "operating",
         "coordAccuracy": "exact",
-        "source": "MRNF Qu\u00e9bec \u2014 Usines de transformation primaire (live)"
+        "source": "MRNF Québec — Usines de transformation primaire (live)"
       },
       {
         "province": "ON",
@@ -16208,11 +16208,11 @@
     ]
   },
   "fires": {
-    "asOf": "2026-12-18T21:31:36.168Z",
-    "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
+    "asOf": "2026-12-19T03:38:22.569Z",
+    "source": "NASA FIRMS — VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 274,
-    "count": 274,
+    "total": 127,
+    "count": 127,
     "capped": false,
     "fields": [
       "lat",
@@ -16222,15 +16222,9 @@
     ],
     "points": [
       [
-        55.253,
-        -119.996,
+        55.254,
+        -119.995,
         79,
-        0
-      ],
-      [
-        54.328,
-        -125.715,
-        75,
         0
       ],
       [
@@ -16240,26 +16234,32 @@
         0
       ],
       [
-        55.572,
-        -115.484,
+        58.697,
+        -115.498,
         39,
         0
       ],
       [
-        55.573,
-        -115.495,
+        55.572,
+        -115.483,
+        39,
+        0
+      ],
+      [
+        55.574,
+        -115.494,
         37,
         0
       ],
       [
         55.249,
-        -119.986,
+        -119.984,
         35,
         0
       ],
       [
-        54.198,
-        -125.503,
+        54.199,
+        -125.502,
         34,
         0
       ],
@@ -16270,62 +16270,62 @@
         0
       ],
       [
-        54.216,
-        -118.547,
+        54.217,
+        -118.546,
         33,
         0
       ],
       [
         54.217,
-        -118.539,
+        -118.537,
         33,
         0
       ],
       [
-        58.691,
-        -115.522,
+        58.692,
+        -115.521,
         31,
         0
       ],
       [
-        58.693,
-        -115.514,
+        58.694,
+        -115.513,
         31,
         0
       ],
       [
-        58.696,
-        -115.516,
+        58.695,
+        -115.524,
         31,
         0
       ],
       [
-        56.329,
-        -119.186,
+        56.33,
+        -119.185,
         28,
         0
       ],
       [
-        56.331,
-        -119.179,
+        56.332,
+        -119.178,
         28,
         0
       ],
       [
-        56.323,
-        -119.19,
+        56.324,
+        -119.189,
         27,
         0
       ],
       [
         56.326,
-        -119.2,
+        -119.199,
         27,
         0
       ],
       [
         58.698,
-        -115.492,
+        -115.491,
         26,
         0
       ],
@@ -16336,177 +16336,75 @@
         0
       ],
       [
-        53.108,
-        -114.847,
-        25,
-        0
-      ],
-      [
-        42.373,
-        -107.702,
-        24,
-        0
-      ],
-      [
-        42.376,
-        -107.703,
-        24,
-        0
-      ],
-      [
         54.207,
-        -118.538,
+        -118.537,
         24,
-        0
-      ],
-      [
-        55.245,
-        -119.986,
-        24,
-        0
-      ],
-      [
-        55.541,
-        -115.496,
-        23,
-        0
-      ],
-      [
-        55.542,
-        -115.49,
-        23,
-        0
-      ],
-      [
-        48.201,
-        -97.147,
-        22,
-        0
-      ],
-      [
-        55.55,
-        -115.487,
-        22,
         0
       ],
       [
         54.197,
-        -118.548,
+        -118.546,
         20,
         0
       ],
       [
-        49.771,
-        -114.402,
-        20,
-        0
-      ],
-      [
-        49.773,
-        -114.41,
-        20,
-        0
-      ],
-      [
-        58.696,
-        -115.498,
-        20,
-        0
-      ],
-      [
-        49.995,
-        -119.54,
+        49.996,
+        -119.539,
         19,
         0
       ],
       [
-        41.477,
-        -106.542,
+        53.974,
+        -124.094,
         19,
-        1
+        0
       ],
       [
-        57.801,
-        -117.769,
+        53.976,
+        -124.088,
+        19,
+        0
+      ],
+      [
+        57.802,
+        -117.768,
         18,
         0
       ],
       [
-        57.803,
-        -117.763,
+        57.804,
+        -117.762,
         18,
         0
       ],
       [
-        57.805,
-        -117.772,
+        57.806,
+        -117.771,
         18,
         0
       ],
       [
-        55.57,
-        -115.475,
+        55.571,
+        -115.474,
         17,
         0
       ],
       [
-        49.999,
+        49.994,
         -119.545,
-        17,
-        0
-      ],
-      [
-        49.993,
-        -119.546,
         16,
         0
       ],
       [
-        55.577,
-        -115.48,
-        16,
-        0
-      ],
-      [
-        55.564,
+        55.578,
         -115.479,
         16,
         0
       ],
       [
-        41.215,
-        -121.906,
-        15,
-        0
-      ],
-      [
-        41.748,
-        -106.211,
-        14,
-        0
-      ],
-      [
-        53.973,
-        -124.095,
-        14,
-        0
-      ],
-      [
-        53.975,
-        -124.09,
-        14,
-        0
-      ],
-      [
-        49.263,
-        -114.009,
-        14,
-        0
-      ],
-      [
-        52.368,
-        -113.617,
-        13,
+        55.565,
+        -115.478,
+        16,
         0
       ],
       [
@@ -16516,98 +16414,38 @@
         0
       ],
       [
-        53.976,
-        -124.106,
+        48.933,
+        -99.481,
         12,
-        0
-      ],
-      [
-        48.932,
-        -99.482,
-        12,
-        0
-      ],
-      [
-        41.225,
-        -121.891,
-        11,
-        0
-      ],
-      [
-        41.224,
-        -121.897,
-        11,
-        0
-      ],
-      [
-        42.684,
-        -111.595,
-        10,
-        1
-      ],
-      [
-        55.316,
-        -113.689,
-        10,
         0
       ],
       [
         41.219,
-        -121.856,
+        -121.855,
         10,
         0
       ],
       [
-        55.311,
-        -113.688,
-        9,
+        55.245,
+        -119.993,
+        10,
         0
       ],
       [
-        55.577,
-        -115.498,
-        9,
-        0
-      ],
-      [
-        49.393,
+        49.394,
         -100.065,
         9,
         0
       ],
       [
-        55.244,
-        -119.995,
+        55.578,
+        -115.497,
         9,
         0
       ],
       [
-        53.157,
-        -114.282,
-        9,
-        0
-      ],
-      [
-        41.214,
-        -121.908,
-        9,
-        0
-      ],
-      [
-        41.215,
-        -121.903,
-        9,
-        0
-      ],
-      [
-        55.54,
-        -115.481,
-        8,
-        0
-      ],
-      [
-        55.551,
-        -115.496,
+        55.575,
+        -115.473,
         8,
         0
       ],
@@ -16618,38 +16456,20 @@
         0
       ],
       [
-        41.156,
+        41.157,
         -122.182,
         8,
         0
       ],
       [
-        41.226,
-        -121.896,
-        8,
-        0
-      ],
-      [
-        49.598,
-        -106.226,
-        8,
-        0
-      ],
-      [
-        42.577,
-        -95.617,
-        8,
-        0
-      ],
-      [
-        49.981,
-        -119.526,
+        49.982,
+        -119.525,
         7,
         0
       ],
       [
-        55.244,
-        -119.985,
+        55.245,
+        -119.984,
         7,
         0
       ],
@@ -16661,7 +16481,7 @@
       ],
       [
         46.899,
-        -97.778,
+        -97.777,
         7,
         0
       ],
@@ -16672,21 +16492,9 @@
         0
       ],
       [
-        54.815,
-        -118.739,
-        7,
-        0
-      ],
-      [
-        42.854,
-        -123.88,
-        7,
-        0
-      ],
-      [
-        49.599,
-        -106.215,
-        7,
+        54.811,
+        -118.74,
+        6,
         0
       ],
       [
@@ -16696,56 +16504,20 @@
         0
       ],
       [
-        42.855,
-        -97.98,
+        42.856,
+        -97.979,
         6,
         0
       ],
       [
-        56.053,
-        -116.611,
+        42.619,
+        -96.942,
         6,
         0
       ],
       [
-        42.618,
-        -96.943,
-        6,
-        0
-      ],
-      [
-        51.894,
-        -123.509,
-        6,
-        0
-      ],
-      [
-        41.215,
-        -121.861,
-        6,
-        0
-      ],
-      [
-        55.55,
-        -115.481,
-        6,
-        0
-      ],
-      [
-        41.267,
-        -96.993,
-        6,
-        0
-      ],
-      [
-        55.312,
-        -113.668,
-        6,
-        0
-      ],
-      [
-        43.472,
-        -89.89,
+        43.473,
+        -89.889,
         6,
         0
       ],
@@ -16756,20 +16528,8 @@
         0
       ],
       [
-        54.531,
-        -118.354,
-        5,
-        0
-      ],
-      [
-        41.266,
-        -96.995,
-        5,
-        0
-      ],
-      [
-        51.804,
-        -120.519,
+        54.532,
+        -118.353,
         5,
         0
       ],
@@ -16780,38 +16540,14 @@
         0
       ],
       [
-        44.142,
-        -116.189,
+        54.329,
+        -125.711,
         5,
         0
       ],
       [
-        41.766,
-        -120.288,
-        5,
-        0
-      ],
-      [
-        42.856,
-        -123.874,
-        5,
-        0
-      ],
-      [
-        44.365,
-        -100.299,
-        5,
-        0
-      ],
-      [
-        42.081,
+        42.082,
         -97.02,
-        5,
-        0
-      ],
-      [
-        46.772,
-        -96.438,
         5,
         0
       ],
@@ -16822,45 +16558,15 @@
         0
       ],
       [
-        56.804,
-        -117.628,
-        5,
-        0
-      ],
-      [
-        43.273,
-        -79.799,
-        5,
-        0
-      ],
-      [
-        43.277,
-        -79.798,
-        5,
-        0
-      ],
-      [
-        44.367,
-        -100.299,
-        5,
-        0
-      ],
-      [
-        41.212,
+        41.213,
         -121.849,
         5,
         0
       ],
       [
-        58.685,
-        -115.456,
+        58.686,
+        -115.455,
         5,
-        0
-      ],
-      [
-        42.689,
-        -111.596,
-        4,
         0
       ],
       [
@@ -16870,8 +16576,14 @@
         0
       ],
       [
-        41.446,
-        -122.697,
+        41.447,
+        -122.696,
+        4,
+        0
+      ],
+      [
+        56.337,
+        -120.192,
         4,
         0
       ],
@@ -16882,26 +16594,8 @@
         0
       ],
       [
-        56.337,
-        -120.193,
-        4,
-        0
-      ],
-      [
-        43.337,
-        -97.159,
-        4,
-        0
-      ],
-      [
         50.216,
         -96.334,
-        4,
-        0
-      ],
-      [
-        41.839,
-        -123.381,
         4,
         0
       ],
@@ -16912,8 +16606,14 @@
         0
       ],
       [
+        41.84,
+        -123.381,
+        4,
+        0
+      ],
+      [
         42.934,
-        -94.68,
+        -94.679,
         4,
         0
       ],
@@ -16924,62 +16624,20 @@
         0
       ],
       [
-        51.799,
-        -120.51,
-        4,
-        0
-      ],
-      [
-        54.413,
-        -119.587,
-        4,
-        0
-      ],
-      [
-        55.216,
-        -115.332,
-        4,
-        0
-      ],
-      [
         42.413,
         -121.545,
         4,
         0
       ],
       [
-        54.367,
-        -118.476,
-        4,
-        0
-      ],
-      [
-        46.897,
-        -93.784,
-        4,
-        0
-      ],
-      [
-        41.814,
-        -120.291,
-        4,
-        0
-      ],
-      [
-        55.562,
-        -115.474,
-        4,
-        0
-      ],
-      [
         50.088,
-        -115.766,
+        -115.764,
         3,
         0
       ],
       [
-        52.495,
-        -121.612,
+        53.108,
+        -114.847,
         3,
         0
       ],
@@ -16990,50 +16648,14 @@
         0
       ],
       [
-        44.141,
-        -116.185,
-        3,
-        0
-      ],
-      [
-        44.004,
-        -88.208,
-        3,
-        0
-      ],
-      [
-        41.757,
-        -120.262,
-        3,
-        0
-      ],
-      [
         52.972,
         -111.622,
         3,
         0
       ],
       [
-        41.455,
-        -81.679,
-        3,
-        0
-      ],
-      [
-        41.55,
-        -74.467,
-        3,
-        0
-      ],
-      [
-        42.304,
-        -97.816,
-        3,
-        0
-      ],
-      [
         51.781,
-        -121.195,
+        -121.194,
         3,
         0
       ],
@@ -17044,62 +16666,8 @@
         0
       ],
       [
-        43.265,
-        -79.807,
-        3,
-        0
-      ],
-      [
-        45.824,
-        -113.41,
-        3,
-        0
-      ],
-      [
         56.363,
         -118.598,
-        3,
-        0
-      ],
-      [
-        54.093,
-        -118.735,
-        3,
-        0
-      ],
-      [
-        41.776,
-        -122.473,
-        3,
-        0
-      ],
-      [
-        58.591,
-        -122.641,
-        3,
-        0
-      ],
-      [
-        42.737,
-        -122.912,
-        3,
-        0
-      ],
-      [
-        41.47,
-        -83.366,
-        3,
-        0
-      ],
-      [
-        52.593,
-        -118.909,
-        3,
-        0
-      ],
-      [
-        55.591,
-        -114.537,
         3,
         0
       ],
@@ -17140,50 +16708,14 @@
         0
       ],
       [
-        42.892,
-        -123.883,
-        3,
-        0
-      ],
-      [
-        41.732,
-        -75.174,
-        3,
-        0
-      ],
-      [
-        44.144,
-        -116.197,
-        3,
-        0
-      ],
-      [
         54.357,
         -125.714,
         3,
         0
       ],
       [
-        41.462,
-        -81.676,
-        3,
-        0
-      ],
-      [
-        42.803,
-        -80.107,
-        3,
-        0
-      ],
-      [
         58.575,
         -116.886,
-        3,
-        0
-      ],
-      [
-        43.305,
-        -105.703,
         3,
         0
       ],
@@ -17200,20 +16732,8 @@
         0
       ],
       [
-        53.159,
-        -114.29,
-        3,
-        0
-      ],
-      [
         54.06,
         -125.946,
-        3,
-        0
-      ],
-      [
-        41.461,
-        -81.674,
         3,
         0
       ],
@@ -17224,8 +16744,8 @@
         0
       ],
       [
-        52.493,
-        -121.593,
+        44.366,
+        -100.298,
         2,
         0
       ],
@@ -17236,80 +16756,14 @@
         0
       ],
       [
-        48.544,
-        -95.552,
-        2,
-        0
-      ],
-      [
-        52.496,
-        -121.61,
-        2,
-        0
-      ],
-      [
-        49.884,
-        -106.851,
-        2,
-        0
-      ],
-      [
         54.364,
         -125.717,
         2,
         0
       ],
       [
-        51.806,
-        -120.53,
-        2,
-        0
-      ],
-      [
-        54.096,
-        -118.726,
-        2,
-        0
-      ],
-      [
-        42.807,
-        -80.096,
-        2,
-        0
-      ],
-      [
-        42.813,
-        -80.092,
-        2,
-        0
-      ],
-      [
-        54.031,
-        -118.965,
-        2,
-        0
-      ],
-      [
-        54.034,
-        -118.964,
-        2,
-        0
-      ],
-      [
-        44.228,
-        -123.84,
-        2,
-        0
-      ],
-      [
         46.696,
         -112.969,
-        2,
-        0
-      ],
-      [
-        42.83,
-        -124.058,
         2,
         0
       ],
@@ -17326,44 +16780,8 @@
         0
       ],
       [
-        44.146,
-        -116.206,
-        2,
-        0
-      ],
-      [
-        43.262,
-        -79.811,
-        2,
-        0
-      ],
-      [
         45.074,
         -83.407,
-        2,
-        0
-      ],
-      [
-        54.035,
-        -118.964,
-        2,
-        0
-      ],
-      [
-        44.133,
-        -116.208,
-        2,
-        0
-      ],
-      [
-        41.227,
-        -83.213,
-        2,
-        0
-      ],
-      [
-        54.425,
-        -119.583,
         2,
         0
       ],
@@ -17374,32 +16792,14 @@
         0
       ],
       [
-        44.135,
-        -116.188,
-        2,
-        0
-      ],
-      [
         54.874,
         -118.575,
         2,
         0
       ],
       [
-        42.61,
-        -96.939,
-        2,
-        0
-      ],
-      [
-        44.137,
-        -116.206,
-        2,
-        0
-      ],
-      [
-        54.42,
-        -119.598,
+        42.611,
+        -96.938,
         2,
         0
       ],
@@ -17410,32 +16810,8 @@
         0
       ],
       [
-        42.732,
-        -122.904,
-        2,
-        0
-      ],
-      [
-        43.072,
-        -80.861,
-        2,
-        0
-      ],
-      [
-        41.46,
-        -83.367,
-        2,
-        0
-      ],
-      [
         54.875,
         -118.571,
-        2,
-        0
-      ],
-      [
-        45.021,
-        -119.784,
         2,
         0
       ],
@@ -17452,12 +16828,6 @@
         0
       ],
       [
-        52.491,
-        -121.6,
-        2,
-        0
-      ],
-      [
         42.674,
         -121.894,
         2,
@@ -17470,26 +16840,8 @@
         0
       ],
       [
-        46.043,
-        -73.143,
-        2,
-        0
-      ],
-      [
-        46.046,
-        -73.142,
-        2,
-        0
-      ],
-      [
         54.238,
         -117.736,
-        2,
-        0
-      ],
-      [
-        42.89,
-        -123.874,
         2,
         0
       ],
@@ -17506,14 +16858,8 @@
         0
       ],
       [
-        42.898,
-        -123.881,
-        1,
-        0
-      ],
-      [
-        54.415,
-        -119.588,
+        51.815,
+        -120.53,
         1,
         0
       ],
@@ -17524,56 +16870,8 @@
         0
       ],
       [
-        54.734,
-        -118.491,
-        1,
-        0
-      ],
-      [
-        54.735,
-        -118.497,
-        1,
-        0
-      ],
-      [
         54.875,
         -118.587,
-        1,
-        0
-      ],
-      [
-        41.811,
-        -120.298,
-        1,
-        0
-      ],
-      [
-        54.102,
-        -118.716,
-        1,
-        0
-      ],
-      [
-        54.105,
-        -118.715,
-        1,
-        0
-      ],
-      [
-        41.762,
-        -120.289,
-        1,
-        0
-      ],
-      [
-        45.018,
-        -119.785,
-        1,
-        0
-      ],
-      [
-        55.968,
-        -120.674,
         1,
         0
       ],
@@ -17590,18 +16888,6 @@
         0
       ],
       [
-        51.839,
-        -121.338,
-        1,
-        0
-      ],
-      [
-        55.137,
-        -119.893,
-        1,
-        0
-      ],
-      [
         56.319,
         -119.209,
         1,
@@ -17610,54 +16896,6 @@
       [
         46.697,
         -112.975,
-        1,
-        0
-      ],
-      [
-        44.148,
-        -116.197,
-        1,
-        0
-      ],
-      [
-        41.834,
-        -120.301,
-        1,
-        0
-      ],
-      [
-        42.946,
-        -82.416,
-        1,
-        0
-      ],
-      [
-        54.411,
-        -119.583,
-        1,
-        0
-      ],
-      [
-        41.802,
-        -120.29,
-        1,
-        0
-      ],
-      [
-        42.418,
-        -95.498,
-        1,
-        0
-      ],
-      [
-        52.642,
-        -122.207,
-        1,
-        0
-      ],
-      [
-        42.729,
-        -122.909,
         1,
         0
       ],
@@ -17674,74 +16912,8 @@
         0
       ],
       [
-        53.269,
-        -122.889,
-        1,
-        0
-      ],
-      [
-        45.782,
-        -73.913,
-        1,
-        0
-      ],
-      [
-        54.405,
-        -119.586,
-        1,
-        0
-      ],
-      [
-        46.975,
-        -122.293,
-        1,
-        0
-      ],
-      [
-        47.569,
-        -122.343,
-        1,
-        0
-      ],
-      [
-        41.475,
-        -81.67,
-        1,
-        0
-      ],
-      [
-        48.285,
-        -118.444,
-        1,
-        0
-      ],
-      [
-        56.048,
-        -120.8,
-        1,
-        0
-      ],
-      [
-        45.84,
-        -73.249,
-        1,
-        0
-      ],
-      [
-        54.647,
-        -124.474,
-        1,
-        0
-      ],
-      [
         53.547,
         -113.703,
-        1,
-        0
-      ],
-      [
-        45.031,
-        -119.78,
         1,
         0
       ],
@@ -17752,20 +16924,8 @@
         0
       ],
       [
-        42.824,
-        -124.064,
-        1,
-        0
-      ],
-      [
-        43.474,
-        -105.811,
-        1,
-        0
-      ],
-      [
-        42.149,
-        -123.337,
+        55.137,
+        -119.892,
         1,
         0
       ],
@@ -17782,38 +16942,8 @@
         0
       ],
       [
-        43.504,
-        -105.732,
-        1,
-        0
-      ],
-      [
-        55.119,
-        -119.895,
-        1,
-        0
-      ],
-      [
         56.264,
         -119.852,
-        1,
-        0
-      ],
-      [
-        54.418,
-        -119.581,
-        1,
-        0
-      ],
-      [
-        41.132,
-        -80.694,
-        1,
-        0
-      ],
-      [
-        45.813,
-        -73.278,
         1,
         0
       ],
@@ -17842,20 +16972,8 @@
         0
       ],
       [
-        41.209,
-        -80.816,
-        1,
-        0
-      ],
-      [
         56.307,
         -122.029,
-        0,
-        0
-      ],
-      [
-        45.822,
-        -73.265,
         0,
         0
       ],
