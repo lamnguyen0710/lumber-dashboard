@@ -2589,7 +2589,7 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-20T11:31:34.305Z",
+      "fetchedAt": "2026-12-20T16:43:15.720Z",
       "items": [
         {
           "title": "Lumber futures fall 5.6% for the week",
@@ -2687,6 +2687,18 @@ window.LUMBER_DATA = {
           "date": "2026-12-18T03:37:32.000Z"
         },
         {
+          "title": "Lumber Futures (CME): 524 (Dec 2026) — Historical Chart & Data",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sLWdDR3FSTDRMM3RmZGFOcUdBUzJfT1htMGN6WlpwWUdTN0JCTU55QnFrUGtWYVJTYkU5X0ZuZm5UR0RwT1pyV0wyeW1tRkZCMU1ZU0xRRkxLdURTczlsSjJWOGU5UWpfYUxWaF94Y1hIWWo5VmZmOQ?oc=5",
+          "source": "GuruFocus",
+          "date": "2026-12-18T02:05:14.000Z"
+        },
+        {
+          "title": "Washington Trims 2017 Canadian Lumber Duties After Nine-Year Fight",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HdjJBaGkzelJRNG1ua1hOcHNySndiOFNvXy1zSHNDODdwdnJGZEV0WVV5WU5kUnEyZ2VtbHR1OWtQbUFZVmE3RFhlNkNXR1VpYzN0aDZyMlpkQldleC1KWWp1a292YW1wbGZQV2tIWW8?oc=5",
+          "source": "Wood Central",
+          "date": "2026-12-17T23:02:23.000Z"
+        },
+        {
           "title": "US Housing Starts, Permits, and Completions Decline in November",
           "url": "https://getfea.com/end-use/us-housing-starts-permits-and-completions-decline-in-november",
           "source": "Forest Economic Advisors",
@@ -2708,12 +2720,6 @@ window.LUMBER_DATA = {
           "focus": true
         },
         {
-          "title": "Weyerhaeuser Q4 2026 Earnings Call Set for January 29",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWRPaS1xNkNGSUtReU1FeEo1eXBtZnFjRzlvT24wVDFGUXdKSkFnY25PNVVMV1drMkdObnNMZnpGUTc5c1hsaDlMVVJQYWtJbjhBbGJRUjUza2FPVDZLNzBNQkZCVmtfanlNQWJRWTVsSXhRUkFGQzdZRjUybDFoSkMzQjUySnRLQWdwaFhYMzdjd0ZiQXJN?oc=5",
-          "source": "kalkine.com",
-          "date": "2026-12-17T22:25:19.000Z"
-        },
-        {
           "title": "US Mortgage Rates Trend Lower in the Week Ending December 17",
           "url": "https://getfea.com/end-use/us-mortgage-rates-trend-lower-in-the-week-ending-december-17",
           "source": "Forest Economic Advisors",
@@ -2732,6 +2738,12 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclZabURMalZ6UDc4dklzTVp2cGRVT2FJQ09OTnFZUlBsT040RWFDYXdBRXVRVUJyTjVtVUhQaXIyQ1JoNGQ0VlgtcHJ6TVQyWHVEOTBHUndCSnJ5X2FIRm9JeENadXBYYVcyVFUtZU9uN2ZOY3NMV3VzdlJGazFsRmdxRE1ZempTWXNBaXlpQXhCLUNGM2dTNm40QlBraGM2Q1ZBb1lqVHVCbEJGWU5TYUtybzRmMHZseElKa24zONIBWkFVX3lxTE1vNFM1Mkt5RklhZVhsYUg1QWw3b25PU20tN2pfRnBIY3c1QkNsdDBGV2hsNWNheEtUcTZ1VVhSMzJsUnR2dVRpS3dxRFByeVFWYVRVY00yX3V6dw?oc=5",
           "source": "MLex",
           "date": "2026-12-17T21:51:25.000Z"
+        },
+        {
+          "title": "Canfor's lawsuit over U.S. lumber duties goes on after court denies dismissal",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1I4MzRJVWthVGVWaWRiREQtZ2VtU0Z0UlVFemxIeFdQN0RIaG9ZYnhnelh4TWNiZk5lOUlJcTMydC1HcWVYVGVIcEpFNk1Bdzk1Qnp6ZnVTMmt4YW1CcEhjM09JbDJUdUQtTUdQc0Fydk5JOWZ2YkFTR29mdnhYUno1RldCUUZyOFJXNUNydUpUSW55aDdQdGlhRDg1eXhjdTZFeG94WDNFVWJPX1pHZl8zREVMZw?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-17T15:00:09.000Z"
         },
         {
           "title": "GreenFirst Forest Products Gains Ground with Lumber Market Momentum in View",
@@ -2764,22 +2776,10 @@ window.LUMBER_DATA = {
           "date": "2026-12-17T02:58:00.000Z"
         },
         {
-          "title": "Canfor selling a portion of its B.C. forest tenure and two mills in Georgia",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2VSNHlxc3lFd1B1aDRmemxKdGhMSHV0d0djQWdrblBLNkV5MURDazRQaTJKb2Z3d2RRY3ZwZnBUWWo2VnIyVmhpWG9nbFF2TzRUQkdzVFN3cUFidFVKY1JsWTlFUU9YWTg3d2lRenlJOXpjVlZaOUt6MTBaRExkNXhQdklocE5zRWlOSEJIV1BIdDQ2SVQxY0J0clpHS3Q5Z21CaWM5WS16Q2F5X1BXLUNkbi02U2pZUGxtNA?oc=5",
-          "source": "Castanet",
-          "date": "2026-12-16T22:23:00.000Z"
-        },
-        {
           "title": "European softwood lumber import prices slip 1.7%",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXg2ckN4XzhWVDB0VU1YNktNaF9lWWV4Vm5lS3B2b3lBYUN4b0lLZnFnS0NNNURmYzdMbXYtZFhjZmEwV2c4ZXFzRlhtTW9mQVVtNWJHQlBxRUc3M2lsU3BsZVN6TjJuLUlzWVJoUlBIVlpLVG9Oa296NWdJM05HaVZaRUZOdm5ibnBHZHhkdWI?oc=5",
           "source": "Lesprom Network",
           "date": "2026-12-16T19:13:30.000Z"
-        },
-        {
-          "title": "Sawmill Output Steady in the Second Quarter",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1pqMjJKYXhjcGdsOEVZUUliNG8yMDlzS1ktUVFDc0lqcko2UGN0MXh2UGFXSDZMcUtEMHBUdnNWRzE4UHAxcHNNOHRXYTJzT0o0OUhlTU9UWlpDN3V2UEZWcEtWVWkwbmZfTXhwbnFWQUhPcVZtUi1HdFkzbWY5V0o1UQ?oc=5",
-          "source": "Eye On Housing",
-          "date": "2026-12-16T19:01:38.000Z"
         }
       ]
     },
@@ -16209,7 +16209,7 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-20T11:31:36.570Z",
+    "asOf": "2026-12-20T16:43:16.665Z",
     "source": "NASA FIRMS — VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
     "total": 134,
