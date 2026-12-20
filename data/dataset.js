@@ -2589,8 +2589,20 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-20T16:43:15.720Z",
+      "fetchedAt": "2026-12-20T21:01:04.567Z",
       "items": [
+        {
+          "title": "Imports of softwood lumber to China decrease 16.6% in November",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2Jvc3hUN3RlRlVha1JMTXVGQXhVT3REYlJrSGYwT3VpcWVqSlhHNWVqNkdlNEp4MkszRUNTcjR6bTlTUUJSVmlzVTNDaTlwWENuVmlHMTMwQ1diMGhzZnQ0ay1JekF1eXBDR083NUMxbnJkMF9od2VxNUtFUzFFV0d0eHpoLS00aGVnR00tSGE1SThzRm9CcFhLWWNmZHh3ZnNZ?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-20T17:22:22.000Z"
+        },
+        {
+          "title": "Lumber Tariff Hangs Over Carney’s ‘Almost There’ Deal With Trump",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NGtNWDkyQ25HVDQ2VEM3Qm5NNGN3Y2o4X1dJdnV4eVExYVFHWXlnWnRYb290VnV4YzhpSzJ3bTM4c0pNTUFzWEloY3RkbEdCVTRta2hPZ0RuTzFlejFmcnlpVnlUaWZuN1VF?oc=5",
+          "source": "Wood Central",
+          "date": "2026-12-20T17:18:31.000Z"
+        },
         {
           "title": "Lumber futures fall 5.6% for the week",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pcEtRU1FWMXJjV2UzeHpibzBERTFyZDJKSUNpMUwzejNZYU82Qm1hS05LamRoel9yUVNpVFhkY0gtcFBZMWZmODdQWUxDVUJjM1lWVWhPU281SDJ3dmpWc2NGQkFOclZhYUxsXzFlNHBZZTZJai11Y0dHdlI?oc=5",
@@ -2735,7 +2747,7 @@ window.LUMBER_DATA = {
         },
         {
           "title": "US trade court denies government bid to dismiss softwood lumber challenge",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPclZabURMalZ6UDc4dklzTVp2cGRVT2FJQ09OTnFZUlBsT040RWFDYXdBRXVRVUJyTjVtVUhQaXIyQ1JoNGQ0VlgtcHJ6TVQyWHVEOTBHUndCSnJ5X2FIRm9JeENadXBYYVcyVFUtZU9uN2ZOY3NMV3VzdlJGazFsRmdxRE1ZempTWXNBaXlpQXhCLUNGM2dTNm40QlBraGM2Q1ZBb1lqVHVCbEJGWU5TYUtybzRmMHZseElKa24zONIBWkFVX3lxTE1vNFM1Mkt5RklhZVhsYUg1QWw3b25PU20tN2pfRnBIY3c1QkNsdDBGV2hsNWNheEtUcTZ1VVhSMzJsUnR2dVRpS3dxRFByeVFWYVRVY00yX3V6dw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0MyUGtOSnFxcXNGOWhZWnV1eVUwRWhiY1ZfTHdRMHViYm9yeDNZSkVpYXduNWowdS1LeFZCN3FVYmRPVnFPU3lIdWVieG9MVzRJV0s3TEp3TEdZa2RRT213aUk5WGFjOVNQZmF6OGtBOWp3LWVwZlA0TVFfV3dHQUVJZFpXbFdDT2c3dVFfNnpZMFVQSXBfRmVRdTFMXzQzRk9MaldBUWtnWnVIa3B0WTlDRnRzaDTSAVpBVV95cUxNbzRTNTJLeUZJYWVYbGFINUFsN29uT1NtLTdqX0ZwSGN3NUJDbHQwRldobDVjYXhLVHE2dVVYUjMybFJ0dnVUaUt3cURQcnlRVmFUVWNNMl91enc?oc=5",
           "source": "MLex",
           "date": "2026-12-17T21:51:25.000Z"
         },
@@ -2768,18 +2780,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlluZktyNXFiajVpVXh3b0xrSHlfZkVlVGR3VGJfOW9oZnIwLUQtSk5xTHQyLWN1RUNuY3pERlNIMWlDZDF1WC1DNXNPUjN5a1dvdnZza2hBWDA0NnpSLXVETGVOMm40MnNWSXJJeU96cmxHMDlWdmVFZ25adXJkUTFoeVpWRm1EeEN2ck16cVRKUzY2MXZqN0lPZmZlc3pRN2hWUms5NGY1Z1FKdUdlU2VHdw?oc=5",
           "source": "Prince George Citizen",
           "date": "2026-12-17T03:00:00.000Z"
-        },
-        {
-          "title": "Louisiana-Pacific: 3 Key Takeaways for Long-Term Investors",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjNybElQdG5TTWFwamdIYlM1NHI5OHFrN3lZekVCNEhuaVA4VmJDcjVPVTVnbFppQUhkQ3Y2VWtvZUpNd0hBY1huLXNLbFBUcE5EUWtTWV82dzdtOHFGRms4RjRQb0Y1WFItRVQ0NnhPM3FabVVxdDFjZVEyNlpXT2szbmtUUkZjRHFhSUZwRlBBSFdlN0dDU3luNTFHNkU?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-17T02:58:00.000Z"
-        },
-        {
-          "title": "European softwood lumber import prices slip 1.7%",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXg2ckN4XzhWVDB0VU1YNktNaF9lWWV4Vm5lS3B2b3lBYUN4b0lLZnFnS0NNNURmYzdMbXYtZFhjZmEwV2c4ZXFzRlhtTW9mQVVtNWJHQlBxRUc3M2lsU3BsZVN6TjJuLUlzWVJoUlBIVlpLVG9Oa296NWdJM05HaVZaRUZOdm5ibnBHZHhkdWI?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-16T19:13:30.000Z"
         }
       ]
     },
@@ -16209,7 +16209,7 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-20T16:43:16.665Z",
+    "asOf": "2026-12-20T21:01:06.109Z",
     "source": "NASA FIRMS — VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
     "total": 134,
