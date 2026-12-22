@@ -2589,8 +2589,14 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-22T06:10:33.187Z",
+      "fetchedAt": "2026-12-22T13:43:38.481Z",
       "items": [
+        {
+          "title": "Italian lumber producer prices fall 0.1% in November",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGdZTnQzSHl5bUF4YjRnbzc2NjNWS2JHWWJ4cmF2OXh3dXlieHU4cHVfQVp4VUwwRGVsZml6eW1vNkFjMkJzN1FMell3WkVoNVgyQ25Tbi14M2NKODJfdjNQdXRnS2ZacnNrMEpKZW8zTXI1WkgyeElSTHM4bG1YMnBVcjlLWlNnTzJRSXVoSG00WmJ1V3c?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-22T12:53:52.000Z"
+        },
         {
           "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
@@ -2643,12 +2649,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmkwNWJQazZNQUM0anlKUHNfYTZfU0JCdzNPOURjSDJPb3l5VkhpM2lsd3BwcE91eHB1djZUNXFPdllseDl6cTJtODF4N2ZDQWFjNTc3a3ZhdGFQbW0wRFdKOUtKWUlxQkJHRlVZU25BTWVvOHp6TnBkSXFxaVdlSndpdU5UZUxBaEp1T2hkV2kyYzJOcm1Bc1NFQkhZZ1pMdXphd2dUa2pDejRsdk5Ib0t4cjJ3ZWxvbGkxU29TR3lCN1BqTl9zMkkyTG01TDduRVFkOHhIN0htQQ?oc=5",
           "source": "CBC",
           "date": "2026-12-21T13:04:12.000Z"
-        },
-        {
-          "title": "U.S. softwood lumber imports headed for lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
-          "source": "Interior Daily",
-          "date": "2026-12-21T10:05:45.000Z"
         },
         {
           "title": "Lumber Tariff Hangs Over Carney\u2019s \u2018Almost There\u2019 Deal With Trump",
@@ -2722,6 +2722,18 @@ window.LUMBER_DATA = {
           "focus": true
         },
         {
+          "title": "Summerville approves development deal, sports complex remains uncertain",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkY1U0JlWWtQTXFvb3o1aWtZM1E5cHZrUG1wQkRESEtfSGdvUnRuRDNOWmcwT1JuY09YMzJSZEhyay1FY2QxRFlPN1R6UE5BbjlvRGZtbWJzNmdWLUg3RFFVZUFRUGZBRzFuSVlBLUNqTy10Yzdyd3V2djFDVEVNSUNWUUV1OUtObDRic1M5dE04bGs3NEdyRDJKVTlsLVY1ZE92Qg?oc=5",
+          "source": "WCIV",
+          "date": "2026-12-18T20:19:07.000Z"
+        },
+        {
+          "title": "These 2 Dividend Stocks Own 14 Million Acres of American Forests and Yield Over 4%",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTmF0akUybXdYWktKcVRnTk9IVTRSLWZrUFBSaWxDenhGVGNaWGRTRHhNQ1ZtMnZUWkYzVGFlUS1kN2dvNHRoYm9uT2k5Z2ZpOWJQMHFSSENLWUN2d3gwQlA5eDU4X3VrcjhfUWZTaUZGUWtGYi1SWXRwNUV6aDJNd3AyVzlDMk1QWFQtMlhwVzF6UkJXMW5WRDBHS2RCQWVSbFlLU182QmMtc1k1aHJiZFFJTUdic2hNRVVWcFIwdlctdVE?oc=5",
+          "source": "24/7 Wall St.",
+          "date": "2026-12-18T19:17:00.000Z"
+        },
+        {
           "title": "BC-Lumber Futures",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkV5M216Q29uenV6UUJWZUd4WUtVVzJhM2xVSUJlTmp5YTFEQXRjdlFIakZ1UGxpWnlPSkliOXpaUWg3NnBpMVNxRmpIZnlHRlJNODdzNVdNU1Z2RFdiWUhCMlR2ZHZrZWV4N2Vud3ZUTDBjajdZOFNUSXoxY2QybEFjZUNDQ0laQnluYThKeGlQd1E5NjNRWUstQWFUTUNxYWRDLUxfNnM5cEU?oc=5",
           "source": "WFMZ.com",
@@ -2768,18 +2780,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1haX3luckFuRXJJRzdBSnQ0MTJyV0laZWYxT3lKZkw3STJxeUhQa2M1MXVEcGZfb3lhbFBMNWZzNXl0QzZjVEx2Y1pCUXRSdGFxV3FkX1hXTnNvbmxBdGw0WFF6aHZneTd5cFR2X2dHbS0tOUxkWDZoMmt2cDRjMEpxR001b3BMak1WeVowdjRteWRVbW9IS3N1em1IeG9ycnhNS1l2amt0N2d1ck45Qi1ZV0RRcFZhLU51SQ?oc=5",
           "source": "Business Examiner",
           "date": "2026-12-17T12:23:41.000Z"
-        },
-        {
-          "title": "Is Weyerhaeuser Stock Underperforming the Nasdaq?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0RTckFzSnZCaXN6R0gwWjMxcDlXZF93UUlXS0JtWGhLMy1zYVFTMlVqdUwzR2lvWWxJMExHb2FLbVhSSlR5aEY3Z0Z3WlNZV2ZfeU12aEZkejVVSzBCelgyeHNRbkgxOVRSbm82Mkp3cFZSRFNBWUpvMTRWUi1BSmN4Yk40MWRWdXBhZ082M3c4d2NsMl9Mc1dfZW16N2JYeTJ5alNLNlpZZw?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-17T10:08:51.000Z"
-        },
-        {
-          "title": "Canfor set to sell tenure volume valued at $30m to Tano T'enneh",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlluZktyNXFiajVpVXh3b0xrSHlfZkVlVGR3VGJfOW9oZnIwLUQtSk5xTHQyLWN1RUNuY3pERlNIMWlDZDF1WC1DNXNPUjN5a1dvdnZza2hBWDA0NnpSLXVETGVOMm40MnNWSXJJeU96cmxHMDlWdmVFZ25adXJkUTFoeVpWRm1EeEN2ck16cVRKUzY2MXZqN0lPZmZlc3pRN2hWUms5NGY1Z1FKdUdlU2VHdw?oc=5",
-          "source": "Prince George Citizen",
-          "date": "2026-12-17T03:00:00.000Z"
         }
       ]
     },
@@ -16209,11 +16209,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-22T06:10:35.003Z",
+    "asOf": "2026-12-22T13:43:40.481Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 63,
-    "count": 63,
+    "total": 92,
+    "count": 92,
     "capped": false,
     "fields": [
       "lat",
@@ -16247,6 +16247,18 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        51.294,
+        -119.85,
+        8,
+        0
+      ],
+      [
+        50.11,
+        -120.221,
+        8,
+        0
+      ],
+      [
         41.463,
         -81.675,
         7,
@@ -16268,6 +16280,24 @@ window.LUMBER_DATA = {
         48.495,
         -122.935,
         6,
+        0
+      ],
+      [
+        51.296,
+        -119.843,
+        6,
+        0
+      ],
+      [
+        53.395,
+        -123.572,
+        6,
+        0
+      ],
+      [
+        48.404,
+        -119.204,
+        5,
         0
       ],
       [
@@ -16307,8 +16337,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        50.558,
+        -119.261,
+        5,
+        0
+      ],
+      [
         41.685,
         -122.642,
+        4,
+        0
+      ],
+      [
+        47.571,
+        -122.371,
         4,
         0
       ],
@@ -16331,8 +16373,26 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        54.789,
+        -118.437,
+        4,
+        0
+      ],
+      [
+        53.222,
+        -121.604,
+        3,
+        0
+      ],
+      [
         41.451,
         -81.678,
+        3,
+        0
+      ],
+      [
+        50.12,
+        -120.217,
         3,
         0
       ],
@@ -16355,8 +16415,26 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        50.953,
+        -119.432,
+        3,
+        0
+      ],
+      [
+        41.46,
+        -81.677,
+        3,
+        0
+      ],
+      [
         41.481,
         -90.835,
+        3,
+        0
+      ],
+      [
+        51.326,
+        -119.829,
         3,
         0
       ],
@@ -16385,9 +16463,21 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        41.463,
-        -81.677,
-        3,
+        54.123,
+        -118.748,
+        2,
+        0
+      ],
+      [
+        54.125,
+        -118.741,
+        2,
+        0
+      ],
+      [
+        54.126,
+        -118.747,
+        2,
         0
       ],
       [
@@ -16415,6 +16505,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        44.297,
+        -123.538,
+        2,
+        0
+      ],
+      [
         44.798,
         -117.874,
         2,
@@ -16427,6 +16523,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        42.079,
+        -97.359,
+        2,
+        0
+      ],
+      [
         43.272,
         -79.806,
         2,
@@ -16435,6 +16537,12 @@ window.LUMBER_DATA = {
       [
         43.262,
         -79.809,
+        2,
+        0
+      ],
+      [
+        51.297,
+        -119.848,
         2,
         0
       ],
@@ -16453,6 +16561,12 @@ window.LUMBER_DATA = {
       [
         41.893,
         -83.357,
+        1,
+        0
+      ],
+      [
+        41.133,
+        -80.694,
         1,
         0
       ],
@@ -16481,6 +16595,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        48.862,
+        -122.762,
+        1,
+        0
+      ],
+      [
         45.071,
         -83.405,
         1,
@@ -16505,6 +16625,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        45.112,
+        -73.012,
+        1,
+        0
+      ],
+      [
         45.282,
         -66.021,
         1,
@@ -16517,6 +16643,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        48.114,
+        -104.383,
+        1,
+        0
+      ],
+      [
         42.805,
         -80.101,
         1,
@@ -16525,6 +16657,18 @@ window.LUMBER_DATA = {
       [
         42.806,
         -80.106,
+        1,
+        0
+      ],
+      [
+        48.495,
+        -122.937,
+        1,
+        0
+      ],
+      [
+        47.472,
+        -122.052,
         1,
         0
       ],
@@ -16565,8 +16709,26 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        44.669,
+        -123.338,
+        1,
+        0
+      ],
+      [
         41.461,
         -83.365,
+        1,
+        0
+      ],
+      [
+        48.187,
+        -103.797,
+        1,
+        0
+      ],
+      [
+        41.216,
+        -80.51,
         1,
         0
       ],
@@ -16583,6 +16745,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.381,
+        -123.041,
+        1,
+        0
+      ],
+      [
         43.278,
         -79.824,
         1,
@@ -16592,6 +16760,12 @@ window.LUMBER_DATA = {
         43.279,
         -79.829,
         1,
+        0
+      ],
+      [
+        46.975,
+        -122.289,
+        0,
         0
       ],
       [
