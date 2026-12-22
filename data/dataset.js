@@ -2589,8 +2589,14 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-22T00:10:11.675Z",
+      "fetchedAt": "2026-12-22T06:10:33.187Z",
       "items": [
+        {
+          "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
+          "source": "Kalkine",
+          "date": "2026-12-22T05:29:00.000Z"
+        },
         {
           "title": "US New-Home Purchase Mortgage Applications Drop in November",
           "url": "https://getfea.com/end-use/us-new-home-purchase-mortgage-applications-drop-in-november",
@@ -2643,12 +2649,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
           "source": "Interior Daily",
           "date": "2026-12-21T10:05:45.000Z"
-        },
-        {
-          "title": "Imports of softwood lumber to China decrease 16.6% in November",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2Jvc3hUN3RlRlVha1JMTXVGQXhVT3REYlJrSGYwT3VpcWVqSlhHNWVqNkdlNEp4MkszRUNTcjR6bTlTUUJSVmlzVTNDaTlwWENuVmlHMTMwQ1diMGhzZnQ0ay1JekF1eXBDR083NUMxbnJkMF9od2VxNUtFUzFFV0d0eHpoLS00aGVnR00tSGE1SThzRm9CcFhLWWNmZHh3ZnNZ?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-20T17:22:22.000Z"
         },
         {
           "title": "Lumber Tariff Hangs Over Carney\u2019s \u2018Almost There\u2019 Deal With Trump",
@@ -16209,7 +16209,7 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-22T00:10:13.124Z",
+    "asOf": "2026-12-22T06:10:35.003Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
     "total": 63,
@@ -16253,8 +16253,8 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        42.234,
-        -122.963,
+        42.235,
+        -122.961,
         7,
         0
       ],
@@ -16308,7 +16308,7 @@ window.LUMBER_DATA = {
       ],
       [
         41.685,
-        -122.644,
+        -122.642,
         4,
         0
       ],
