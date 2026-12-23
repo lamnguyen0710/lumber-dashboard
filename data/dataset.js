@@ -683,7 +683,7 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-12",
-          "framing_composite": 535
+          "framing_composite": 542
         }
       ]
     },
@@ -2589,8 +2589,14 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-23T04:31:18.449Z",
+      "fetchedAt": "2026-12-23T13:00:08.826Z",
       "items": [
+        {
+          "title": "Texas overtakes Washington as top state for softwood lumber imports",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnZLdWdTaVM5N2x1NXltUk43MTZ3SzJpRE9mY0xvNV92OE9IbHJObEJWYzBZaUZLSWtOTFcyaDB5ZndsX0JCSWdodUdGbDVTYlpzLVJYM2FlY3ZYTDhxNlktS3hNcDVZNEJYVlBDeENEekk2LVZocTVmYkt6S0M0OU41Qld0ZlpiLXpmbFFkWUcyUURaUWUxWXB4dC1sY1M3aGNnbFE2QTRPcnc?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-23T04:34:01.000Z"
+        },
         {
           "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
           "url": "https://getfea.com/lumber/interfor-to-sell-two-idled-ontario-sawmills-to-bmi-group",
@@ -2700,7 +2706,7 @@ window.LUMBER_DATA = {
         {
           "title": "U.S. softwood lumber imports headed for lowest level since 2013",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
-          "source": "Interior Daily",
+          "source": "InteriorDaily",
           "date": "2026-12-21T10:05:45.000Z"
         },
         {
@@ -2728,12 +2734,6 @@ window.LUMBER_DATA = {
           "date": "2026-12-19T15:00:00.000Z"
         },
         {
-          "title": "Madison\u2019s Lumber Prices Index Dec 18, 2026: US$459 mfbm",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0tMV2NqNk9SRzNXQkJkMmdEekFTV0hJMllkcDVidnRfTmRwUFc0QXR1WVBGS1R5cDV4Vlg4TXNPV21RNldmaERDWDFVUDNJUU10NU96bXpUdWxmZ294dkVLYjJybGJQRndvbUQwdUN2Nzd0d2p0SGVTcnQ5elNhRmk3X21nWjNxSG84ajhPb3NqNXR3UEVqcnZlRDlsdw?oc=5",
-          "source": "Red Book Lumber Data",
-          "date": "2026-12-19T06:07:25.000Z"
-        },
-        {
           "title": "Madison's Lumber Prices Index edges up 1%, up 3% from November",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGlBYXJQM3hjcEF1ejRWU0gtUjJaYzA1MnpEYmFEeDB5S2wzSEdZbjNKczI4dU9RVk12bDhzemlJRF9Zcl9wSVBKbGxycS1hQU1EM2pESFd6bXBiSkI4M2lYNkp3bEgzOHBobXltNkw0X3NvWTFuZG0zUXk1Y3NfLTVHdWxRMU5rdmhicTM4RklvQTBqdTlwSXRRRkdwRFk?oc=5",
           "source": "Lesprom Network",
@@ -2744,12 +2744,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkY1U0JlWWtQTXFvb3o1aWtZM1E5cHZrUG1wQkRESEtfSGdvUnRuRDNOWmcwT1JuY09YMzJSZEhyay1FY2QxRFlPN1R6UE5BbjlvRGZtbWJzNmdWLUg3RFFVZUFRUGZBRzFuSVlBLUNqTy10Yzdyd3V2djFDVEVNSUNWUUV1OUtObDRic1M5dE04bGs3NEdyRDJKVTlsLVY1ZE92Qg?oc=5",
           "source": "WCIV",
           "date": "2026-12-18T20:19:07.000Z"
-        },
-        {
-          "title": "These 2 Dividend Stocks Own 14 Million Acres of American Forests and Yield Over 4%",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTmF0akUybXdYWktKcVRnTk9IVTRSLWZrUFBSaWxDenhGVGNaWGRTRHhNQ1ZtMnZUWkYzVGFlUS1kN2dvNHRoYm9uT2k5Z2ZpOWJQMHFSSENLWUN2d3gwQlA5eDU4X3VrcjhfUWZTaUZGUWtGYi1SWXRwNUV6aDJNd3AyVzlDMk1QWFQtMlhwVzF6UkJXMW5WRDBHS2RCQWVSbFlLU182QmMtc1k1aHJiZFFJTUdic2hNRVVWcFIwdlctdVE?oc=5",
-          "source": "24/7 Wall St.",
-          "date": "2026-12-18T19:17:00.000Z"
         },
         {
           "title": "GreenFirst Forest Products Stock Slips as Lumber Market Weakness and Profitability Concerns Intensify",
@@ -2780,6 +2774,12 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0RTckFzSnZCaXN6R0gwWjMxcDlXZF93UUlXS0JtWGhLMy1zYVFTMlVqdUwzR2lvWWxJMExHb2FLbVhSSlR5aEY3Z0Z3WlNZV2ZfeU12aEZkejVVSzBCelgyeHNRbkgxOVRSbm82Mkp3cFZSRFNBWUpvMTRWUi1BSmN4Yk40MWRWdXBhZ082M3c4d2NsMl9Mc1dfZW16N2JYeTJ5alNLNlpZZw?oc=5",
           "source": "Yahoo Finance",
           "date": "2026-12-17T10:08:51.000Z"
+        },
+        {
+          "title": "How GreenFirst Forest Products (TSX:GFP) clawed back ground on the TSX after a slide to 95 cents amid duty-heavy lumber markets",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWNGTDZxZjFhdm9wSmFhWE9IaE96Y1VJNmxVbVhmM0JNY3ZzbmxIUEtoVi0tXzQtblZRQkdMS1F5XzN2aXMzVDRfamNPUVBEU3lqdU1lRm44bE1pcG84QkJkOW1INjBTNU90X3hUM3VUQXRlM1JBNXFpWFFIWlBrUkUwbDBhaHpZV29RclJiZ0xqMTdRUnpxQ09BSURXM3BZR2pkNm42Tm5URWdKN3BlUXUzLTlnT1lsaFBDTGowT0tzODEwbThYWXY5YWZBMUhFXzZ2MVlVZDRFYW1NWTFHRGhENU8zUGw5OVJvSkhJOUhHdw?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-17T07:59:00.000Z"
         }
       ]
     },
@@ -16209,11 +16209,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-23T04:31:19.411Z",
+    "asOf": "2026-12-23T13:00:10.055Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 60,
-    "count": 60,
+    "total": 82,
+    "count": 82,
     "capped": false,
     "fields": [
       "lat",
@@ -16307,6 +16307,30 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        56.112,
+        -119.091,
+        12,
+        0
+      ],
+      [
+        56.111,
+        -119.084,
+        12,
+        0
+      ],
+      [
+        56.115,
+        -119.089,
+        11,
+        0
+      ],
+      [
+        56.112,
+        -119.097,
+        11,
+        0
+      ],
+      [
         41.456,
         -121.711,
         11,
@@ -16385,8 +16409,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        53.961,
+        -117.934,
+        5,
+        0
+      ],
+      [
         48.404,
         -119.204,
+        5,
+        0
+      ],
+      [
+        48.543,
+        -119.008,
         5,
         0
       ],
@@ -16397,8 +16433,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        46.219,
+        -116.689,
+        5,
+        0
+      ],
+      [
         47.571,
         -122.371,
+        4,
+        0
+      ],
+      [
+        48.182,
+        -117.192,
         4,
         0
       ],
@@ -16427,8 +16475,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        55.624,
+        -120.174,
+        3,
+        0
+      ],
+      [
         48.019,
         -117.841,
+        3,
+        0
+      ],
+      [
+        56.782,
+        -120.964,
         3,
         0
       ],
@@ -16469,6 +16529,18 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        48.463,
+        -119.659,
+        3,
+        0
+      ],
+      [
+        41.57,
+        -84.05,
+        3,
+        0
+      ],
+      [
         54.123,
         -118.748,
         2,
@@ -16487,14 +16559,38 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.57,
+        -84.059,
+        2,
+        0
+      ],
+      [
+        42.638,
+        -75.298,
+        2,
+        0
+      ],
+      [
         43.959,
         -118.704,
         2,
         0
       ],
       [
+        48.539,
+        -119.004,
+        2,
+        0
+      ],
+      [
         44.297,
         -123.538,
+        2,
+        0
+      ],
+      [
+        56.399,
+        -118.764,
         2,
         0
       ],
@@ -16511,6 +16607,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        42.33,
+        -122.61,
+        2,
+        0
+      ],
+      [
         51.297,
         -119.848,
         2,
@@ -16519,6 +16621,12 @@ window.LUMBER_DATA = {
       [
         41.133,
         -80.694,
+        1,
+        0
+      ],
+      [
+        42.328,
+        -122.601,
         1,
         0
       ],
@@ -16553,6 +16661,24 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        48.188,
+        -64.921,
+        1,
+        0
+      ],
+      [
+        44.74,
+        -122.569,
+        1,
+        0
+      ],
+      [
+        44.739,
+        -122.564,
+        1,
+        0
+      ],
+      [
         44.669,
         -123.338,
         1,
@@ -16573,6 +16699,12 @@ window.LUMBER_DATA = {
       [
         47.381,
         -123.041,
+        1,
+        0
+      ],
+      [
+        42.384,
+        -122.776,
         1,
         0
       ],
