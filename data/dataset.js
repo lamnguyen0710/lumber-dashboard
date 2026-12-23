@@ -683,7 +683,7 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-12",
-          "framing_composite": 542
+          "framing_composite": 527
         }
       ]
     },
@@ -2409,9 +2409,9 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-11",
-          "total": 1191,
-          "single_family": 743,
-          "multi_family": 448
+          "total": 1214,
+          "single_family": 752,
+          "multi_family": 462
         }
       ]
     },
@@ -2589,8 +2589,98 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-23T13:00:08.826Z",
+      "fetchedAt": "2026-12-23T22:29:53.547Z",
       "items": [
+        {
+          "title": "Has Weyerhaeuser (WY) Fallen Far Enough to Justify Its Price?",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUFzbGRPNDZsOUc1U0E1MWN4MjFKcWE0SWUzZnJEaUxYY1gxUmY5a0pJWFhJdVdVbXoxYnRMNHp6VHN2ZGhlR2xoUkppQVRnaFh3S1JmRDNmU19haUNfTkY5VXBrSm9yQm5ETTZQMi16aWZUVVBSV3dXTzhxdmRjMkdFaGs3d25QMXlMeGM4MklmaFU5QkpMckdKMnh3cG5yWDlQdjVjV19PdkN2eFA1Ml9FYkx3ZzBPU0JaY3RNOEhKVnZHT1pj0gHMAUFVX3lxTE9SaGNfZXhzeS1fRl94WUd6RlVZSmliM0xHejA4T1VLVUlNbnRnTWJPQW9IN1A5VVdWd1NHdG9hU0V6djhCWVRKNUFFZEI5S3VOZ0h4Q1dQSmxnWTB2UlF1Vm5ZeC0tWVhfbDZOLWxiRFE1TFVQcVB3dWYwUVFJd2NKd2ZsZi1VM3JDRHd4cU4zX3NxOFlkWWxFVThPRzRvWkV3RW4yTGZzblVQQ1hxbS0wazhBeTFPTjlEeXBlR0pjSzFVdGh4WmtoN1lvTA?oc=5",
+          "source": "Simply Wall St",
+          "date": "2026-12-23T21:11:13.000Z"
+        },
+        {
+          "title": "CANFOR SELLS FOREST TENURE",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueU5kWHA0WWFmU0pVTG1JOWNQcVpVSlR3dVk3MWxMMlBpNVRHbjNMVDNPVmZSRVNYNWRodmJUVF9JRWpaam1JQW5yalJLQVRRRUNJMHI5TENyX3JFTmhKRDFmd2lpZ3RfVWJYeTFB?oc=5",
+          "source": "Building Products Digest",
+          "date": "2026-12-23T19:12:32.000Z"
+        },
+        {
+          "title": "Carrier Lumber purchasing forest tenure from Canfor",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLW9fYWFEQkcyTWhzZkI1cHVvTXJxYzJBR1lMWXpCQXdzd04zUFRoVzBXRGUzVERYdER1UTlxRWdQN2NwdGFIaUp1ZmhOR0d6eEVueGdESHl5UExQbWNFblMwWFNreGs3S3RFQXBzTU9SU0pfbGZLemE2RkRiWmdIYkNfRDEzSTU5NzFpTjlkWjBSalJVbE9XcFZIb0ZKcHlJQ1M2SFd1Vm45cDQ?oc=5",
+          "source": "Prince George Citizen",
+          "date": "2026-12-23T18:17:25.000Z"
+        },
+        {
+          "title": "Canfor to sell a portion of forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTdOM3U1QUltalFSVVJKOGxmdDBrOUlvVXdBZ3ZWNEdYOU5wd2dyMGx4SDRDUkIxVlBOZUYzZUk1bDBVTnVYZUhQZWpwcTBiTmhHOVQ3OXZiZVpJOWVJSlc5WEtPLVNmYlpTR0VkTzRjTVhHMEttUmZRZUJfWjRUNnRKNHpQeDBGVVdSVF9lTEtBdkltU3daVFlBMEFaMk1kQ3NOUlJiTjkzVC1YbEpYMlNienZQaWRDMmQyNGVyRlhBV3JtOW0xQ2xSVU0wMExzN1dhRUtuMFNvQQ?oc=5",
+          "source": "Toronto Star",
+          "date": "2026-12-23T18:16:38.000Z"
+        },
+        {
+          "title": "Poland softwood lumber production falls 7.4% in November",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYm9yVGtWdFV2aFc2QkxrWm5jb2VxVUhaUzZ0b3Q5Tkt6TEM2RnlIMnNXN21kdnN5Nm1Na2xsUS1ZcEFrRTRvMFZiR0JZUzRIek0wYXlPVW1QQ0ZIY2Nvd1pTMnJRcHpvQ01wX0NCS3ZvS2c3Y2N1NV8xSGNKbkYzUjZ6U3JadW9qTDBvTzNPUE00azJxVThBV3JTOA?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-23T17:21:03.000Z"
+        },
+        {
+          "title": "Canfor announces $20-million deal to sell forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTUyMkt5WUQ3U3MwRklFNzd3bDFIbUdXNkxRUlNIbEpiMXJ5YTI1QmgySUV6a25OZUNjZFlzTjB4Q2J5OUc0Z3NfU3ZaRzZqSWg2LVgxd0ZGQUJRTER1ckxDNGtKbS02NlEwTkFHSXl4TE4xcU13cTJ2REs2QzJNcHBBZjVvNmFxcVJDMUZyemJMN2NjaEhwN1gxUWdGeENxNHVRWHQ1RHQ?oc=5",
+          "source": "CKPG Today",
+          "date": "2026-12-23T16:57:39.000Z"
+        },
+        {
+          "title": "U.S. softwood lumber imports headed for lowest level since 2013",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
+          "source": "InteriorDaily",
+          "date": "2026-12-23T16:51:48.000Z"
+        },
+        {
+          "title": "BC-Lumber Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2pBX2ZmLTk5WEdhWUdScUdXS3FVaWxub0UyX050NWJaNTIza1pQVkVoWG1JTl9XQTZLZ1N1Q2xiYmVLS3pERWoyY3hqSVhkRXU4TDBBNzZhNHZHSFA0WTZGOW9VRGFEU0xzaFhfcG9SLU9mcHZlaHdTc3Q1a0t4eFpXeEcya3FzZWlwcGxrLV91MjZhcDlwb0l3UnZDUlFOY2lnUVlGUUVEUnM?oc=5",
+          "source": "WFMZ.com",
+          "date": "2026-12-23T16:43:26.000Z"
+        },
+        {
+          "title": "Texas Takes Back Lumber Import Crown as Washington State Slumps",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bTQySXhPVFFKVkJFM1FHUG1iS3VTVWt6Wnl3N1hlQ2ZuTlJqd29YXy05dFdQalZfNXB5dWljakFVc2U2ODlaMVdsUUdPWGhZdV9kQ2EyR0lFN0pUbmpSQnN4RFl3TkFzcFdxbw?oc=5",
+          "source": "Wood Central",
+          "date": "2026-12-23T15:34:36.000Z"
+        },
+        {
+          "title": "Canfor agrees to sell forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckt1X0J5NmxwVGpRUTJYeGVZQnRqMERkQkZaR0ViOVZ2T2tjUlEzcHRkSzh0Y25yQlpyQnRFMkRkeUJDelM2UmpkbENDQVYybVBHb2VCYzN2T01CODROUm8tcnc5bURtaWt6Y1R4WVc4cnRmaWFhV3B1QXJNbTFuNkNhdmlTeEZuUkFmVWFhaU5iYU1zbXJ2N1J1MUNUUlJNa0c0?oc=5",
+          "source": "Woodworking Network",
+          "date": "2026-12-23T15:18:04.000Z"
+        },
+        {
+          "title": "Swedish lumber producer prices slip for second month, 6.1% below June 2025 peak",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1hnbEZQZzFFbzVoc1hEY2JiSjJpbXVPT0xRWERycGhIbGxYc2dQUDVPWDE1V1VvSHBva2R0SXM5bGRNcHdiZEtPU0FOWlpzNE5UMUNWc2Rza3FFMTk1bmR2WjJSblV3YnBaZGw1anBGQzNYM2k2eVV0Zk9hc2NPaUd5b09ZOVdmcUxDc1BURHZtb1BGZjhnenZCcE5uclA0dlR2TzVHSTFFLUlFNnJuYTZjbzFCR3VC?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-23T15:01:16.000Z"
+        },
+        {
+          "title": "Carrier Lumber to buy part of Canfor's British Columbia forest tenure",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVXVkdDhMREFfaXY4eFQ0am5DeGVJdnhINVBXdC1mZFpXTjdVSkVsWU90bEJPUDJWSHl3a293ZTNRTDNGeTJSX25ZZE1MaXZtSlI5MWRkdFQ1WTlybm9tcjhsUnFSQVNRZnkyZmNvZkthczBmbklsU0xXV0EzbmthdU5zdDBsajRHZFVMTlB4RmN1am93bTZCbDEwLWR0UzJ1azFONVo0ZHhBdEtf?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-23T15:00:32.000Z"
+        },
+        {
+          "title": "Canfor gets rid of more forest tenure in PG, reaches deal with Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2NLbG5yV2RPRFU1VmpsX1VBY25EMjBxdmhZWllBSTVUNjJKQTdleVNQaFJTN09fNUlRZVlNN2dJUjFFT0p0MEpQR1dYT3lUTlZScGh1Tm1CYU9uSHhjejVkbmRuWUJtMmxVb3g0SGpKQ0FkR0lRVFgwSHp4Y19qVnRQUlE5dnRMdXIteFl4UV90NlIxY2paRWpuSnNIZEhnVUZrLTdkUXBxQk9oU296c2g4NmtVbjMydHdnOThnb01xa0t6UGJOZUdRT1I?oc=5",
+          "source": "My Prince George Now",
+          "date": "2026-12-23T14:25:30.000Z"
+        },
+        {
+          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEsxSGsxZXBPZ051UkJubF9qa2FxWmJqMU40WjY5SnotRmloTkZhbTNtUHB4T2FpVHc0aF9tSGxSVDFOMjc2NkpDU09NT1FUYzZUcnMzLURxY2dqSnpic0FSc2JRXzB5TTJTUnc5aHJBQU5iQ0pfTURwcld3TmJBeXRUQnMxOU42WVk4Ukk5RkctT0ZIb1NSTFRLaGUtaVBvcllvQXZ4UWxienNDdGRJeG1ET2ZybmM?oc=5",
+          "source": "Investing.com Canada",
+          "date": "2026-12-23T14:24:50.000Z"
+        },
+        {
+          "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUEJQZEc0UjlUY2RhZnU3UFdOdWxnWE9VTTRXRGh0NEdTUUxwTWg5SWlSaDBRLWNYZ2tEZno4b19IMk5XZHhlRFhGTFFtaENzT3dWNVdYZmliYV9FMU1JRTBIMk5qaU1xVzdLX29mUjVROVA4Y3d2RERheUhIY1hlOENic2tMamNjU1pDQjF1ZDFwUnd2VE0tSjQtNVRJUTZpUU1UREUxNUF3QmQzNmVnSFB4a183enY5MGNxaGFaLXJOU2lsa1J6XzM2MTcydHktTmlJNklJN1k0b0NMNFRWTXF3TC1nX01sS2c?oc=5",
+          "source": "The Spec",
+          "date": "2026-12-23T14:00:00.000Z"
+        },
         {
           "title": "Texas overtakes Washington as top state for softwood lumber imports",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnZLdWdTaVM5N2x1NXltUk43MTZ3SzJpRE9mY0xvNV92OE9IbHJObEJWYzBZaUZLSWtOTFcyaDB5ZndsX0JCSWdodUdGbDVTYlpzLVJYM2FlY3ZYTDhxNlktS3hNcDVZNEJYVlBDeENEekk2LVZocTVmYkt6S0M0OU41Qld0ZlpiLXpmbFFkWUcyUURaUWUxWXB4dC1sY1M3aGNnbFE2QTRPcnc?oc=5",
@@ -2647,24 +2737,6 @@ window.LUMBER_DATA = {
           "focus": true
         },
         {
-          "title": "BC-Lumber Futures",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFlEalZGd0txUEw1bk9lSHV3N0xZSFBiWDMwNXJScnZqZ0JUTV9kVnRLcUd4MldiNlRseXpjV0tkVU9EMW5GWThfME1TUXl5VmJyeS1pQlVyTWNlUFpDX3FjUjNpd2ItTTFjSGxCVDFKbWZMc3M3aF9MRXJDN3NseUw5WjNCZ0F0N1hsejNweTJyTjcwbTZYdzZsRTlhUHNHUnNBVmVQSlU2SFU?oc=5",
-          "source": "WFMZ.com",
-          "date": "2026-12-22T21:17:22.000Z"
-        },
-        {
-          "title": "Canfor Announces Agreement To Sell Georgia Sawmills",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDV2Q2pTMXJKbUFfc0VKXy1QS1haejVMdjV3NmtsbHV4NElFa3FPU0ZMTXN4cFI2a1ZqTEx0MnRRVDM0SzZnWkJPT1NMc3FtbUFUSWVNa3Q3NWZ1c3R5dGxrVjF2N0NrdlpINGRaN1NWQnVYYy1iQnRtS0U1SWNEenVselgxLVU?oc=5",
-          "source": "Wood Business",
-          "date": "2026-12-22T16:11:41.000Z"
-        },
-        {
-          "title": "Italian lumber producer prices fall 0.1% in November",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGdZTnQzSHl5bUF4YjRnbzc2NjNWS2JHWWJ4cmF2OXh3dXlieHU4cHVfQVp4VUwwRGVsZml6eW1vNkFjMkJzN1FMell3WkVoNVgyQ25Tbi14M2NKODJfdjNQdXRnS2ZacnNrMEpKZW8zTXI1WkgyeElSTHM4bG1YMnBVcjlLWlNnTzJRSXVoSG00WmJ1V3c?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-22T12:53:52.000Z"
-        },
-        {
           "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
           "source": "Kalkine",
@@ -2704,82 +2776,10 @@ window.LUMBER_DATA = {
           "date": "2026-12-21T13:04:12.000Z"
         },
         {
-          "title": "U.S. softwood lumber imports headed for lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
-          "source": "InteriorDaily",
-          "date": "2026-12-21T10:05:45.000Z"
-        },
-        {
           "title": "Lumber Tariff Hangs Over Carney\u2019s \u2018Almost There\u2019 Deal With Trump",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NGtNWDkyQ25HVDQ2VEM3Qm5NNGN3Y2o4X1dJdnV4eVExYVFHWXlnWnRYb290VnV4YzhpSzJ3bTM4c0pNTUFzWEloY3RkbEdCVTRta2hPZ0RuTzFlejFmcnlpVnlUaWZuN1VF?oc=5",
           "source": "Wood Central",
           "date": "2026-12-20T17:18:31.000Z"
-        },
-        {
-          "title": "Lumber futures fall 5.6% for the week",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pcEtRU1FWMXJjV2UzeHpibzBERTFyZDJKSUNpMUwzejNZYU82Qm1hS05LamRoel9yUVNpVFhkY0gtcFBZMWZmODdQWUxDVUJjM1lWVWhPU281SDJ3dmpWc2NGQkFOclZhYUxsXzFlNHBZZTZJai11Y0dHdlI?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-19T23:38:49.000Z"
-        },
-        {
-          "title": "CANFOR CORP (CFP.NE) Q2 FY2026 earnings call transcript",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWJ4M1ROYWdlUy1qT0w2a1ZqWldpeEFrdGpKdC0yNGo1ZnVNeUZxQXU2aUxKcmhDZ2dNcG5mcUplNHBiV2xxMUNLZURsRnNnSzFEYXg2R2VZYThncktYU1JmWEFkUEM3R1I2TlczNldMVDBLc3JtSVUyRlJmVnU5b19kRm5wWGU0WGRuYWJKNWxXQQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-19T23:00:26.000Z"
-        },
-        {
-          "title": "U.S. softwood lumber imports falling to lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPODlHNVBKSDAxVWxPZ3NzbTFLZUt0MFZQSGpXcUNacE13dEFxWVFvWlNrbkhqYnZSQ3JGMzVtdXc0MDY4aUpFUkJ4RGFtNDhlejFQQ1pXR1d5WDNaOXFCay1WSnh6ZUhCeXAxMzl1aUJUc3BaNUNqeTJZLWxUUGw3My04N2JZTjBYOV9Lb29teTVST0prSzk2STgxbV82cTVsaEp6QWRkNmdGRFdNd2hZ?oc=5",
-          "source": "NWONewsWatch.com",
-          "date": "2026-12-19T15:00:00.000Z"
-        },
-        {
-          "title": "Madison's Lumber Prices Index edges up 1%, up 3% from November",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGlBYXJQM3hjcEF1ejRWU0gtUjJaYzA1MnpEYmFEeDB5S2wzSEdZbjNKczI4dU9RVk12bDhzemlJRF9Zcl9wSVBKbGxycS1hQU1EM2pESFd6bXBiSkI4M2lYNkp3bEgzOHBobXltNkw0X3NvWTFuZG0zUXk1Y3NfLTVHdWxRMU5rdmhicTM4RklvQTBqdTlwSXRRRkdwRFk?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-19T01:42:02.000Z"
-        },
-        {
-          "title": "Summerville approves development deal, sports complex remains uncertain",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkY1U0JlWWtQTXFvb3o1aWtZM1E5cHZrUG1wQkRESEtfSGdvUnRuRDNOWmcwT1JuY09YMzJSZEhyay1FY2QxRFlPN1R6UE5BbjlvRGZtbWJzNmdWLUg3RFFVZUFRUGZBRzFuSVlBLUNqTy10Yzdyd3V2djFDVEVNSUNWUUV1OUtObDRic1M5dE04bGs3NEdyRDJKVTlsLVY1ZE92Qg?oc=5",
-          "source": "WCIV",
-          "date": "2026-12-18T20:19:07.000Z"
-        },
-        {
-          "title": "GreenFirst Forest Products Stock Slips as Lumber Market Weakness and Profitability Concerns Intensify",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUzlJTkg1ZTFLSHVmb1lEY1NaejdtMTF4UndFYW5xNWg5WXowR3lGVktkMVlPamFqaGlqXzJNYk1aaXVkVGJiWGVMajVGWXBRQ0xZWGtvcnd1T3FzdkRtR2FKZFlPVU04WGxUamJxZGlQQkFuZHNxRTlMM2pPTTlrUVN4WHVqVGlfcVZSRnVnU1VlNFdzbFJTUmlVaTRuWHdJX1F0aGZ2STFONmQ5ZlVxdER6eVFzU2hXNzFlZGlhSm5rbXhYNFM4REpwZG9nSGJlZkhZ?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-18T13:09:00.000Z"
-        },
-        {
-          "title": "WTO Panel Issues Mixed Decision In Softwood Lumber Dispute; Upholds US \"Zeroing\" Methodology",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQk1VQmt1TTVlTmVRRXJpX1ZLY1J5Zml3X3ZHcHdPTEUxczdQck5ZUjM2bU9KTjh1VXF1U2pJby05MmkycWMyTmh3MWVKbFQxUVhkbzJ0a24xb0tudVFaMjdDOF9xQndhTl9SdXNQZFloOGxxSUNVTWQzVkJDbG04Y2ZaYk9ra2VldDVoakZ2X1B2Z0lZZ1BfUWFKQmhMRE50ODdrYWk0am5kM3ZFcVRYM1FhZnh6SzJHQWJCeEs5dU9mcHAtWWoxbXgwT1B3S1J4MktuUWd1eFlGVWlMZnRKV0JvRnJGMVVYaE5kWElqSm41dw?oc=5",
-          "source": "Legal 500",
-          "date": "2026-12-18T04:03:01.000Z"
-        },
-        {
-          "title": "US trade court denies government bid to dismiss softwood lumber challenge",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0MyUGtOSnFxcXNGOWhZWnV1eVUwRWhiY1ZfTHdRMHViYm9yeDNZSkVpYXduNWowdS1LeFZCN3FVYmRPVnFPU3lIdWVieG9MVzRJV0s3TEp3TEdZa2RRT213aUk5WGFjOVNQZmF6OGtBOWp3LWVwZlA0TVFfV3dHQUVJZFpXbFdDT2c3dVFfNnpZMFVQSXBfRmVRdTFMXzQzRk9MaldBUWtnWnVIa3B0WTlDRnRzaDTSAVpBVV95cUxNbzRTNTJLeUZJYWVYbGFINUFsN29uT1NtLTdqX0ZwSGN3NUJDbHQwRldobDVjYXhLVHE2dVVYUjMybFJ0dnVUaUt3cURQcnlRVmFUVWNNMl91enc?oc=5",
-          "source": "MLex",
-          "date": "2026-12-17T21:51:25.000Z"
-        },
-        {
-          "title": "GreenFirst Forest Products Gains Ground with Lumber Market Momentum in View",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXhqZGNSckRneEVKbklJbUFvUjFqZ0pualpTTXJtd1JaSjhyTHVIcFJoVEtubFp3YllCX1dUZHBzVlhnMm9YVVVyeXZaMVI3cU9IVVRENGRBTlZnYlFzMm5pZVJjdEN2SWJXTGlKQ0ZhTHE4d21WN3NZSF8zbHF4ZC1CWXM2dHlNV1hRb2tLSkxSYWROTHRzUHRxSzBZY3BhX21GZklHMUlUN3ZGYUtUWQ?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-17T12:44:00.000Z"
-        },
-        {
-          "title": "Is Weyerhaeuser Stock Underperforming the Nasdaq?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0RTckFzSnZCaXN6R0gwWjMxcDlXZF93UUlXS0JtWGhLMy1zYVFTMlVqdUwzR2lvWWxJMExHb2FLbVhSSlR5aEY3Z0Z3WlNZV2ZfeU12aEZkejVVSzBCelgyeHNRbkgxOVRSbm82Mkp3cFZSRFNBWUpvMTRWUi1BSmN4Yk40MWRWdXBhZ082M3c4d2NsMl9Mc1dfZW16N2JYeTJ5alNLNlpZZw?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-17T10:08:51.000Z"
-        },
-        {
-          "title": "How GreenFirst Forest Products (TSX:GFP) clawed back ground on the TSX after a slide to 95 cents amid duty-heavy lumber markets",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWNGTDZxZjFhdm9wSmFhWE9IaE96Y1VJNmxVbVhmM0JNY3ZzbmxIUEtoVi0tXzQtblZRQkdMS1F5XzN2aXMzVDRfamNPUVBEU3lqdU1lRm44bE1pcG84QkJkOW1INjBTNU90X3hUM3VUQXRlM1JBNXFpWFFIWlBrUkUwbDBhaHpZV29RclJiZ0xqMTdRUnpxQ09BSURXM3BZR2pkNm42Tm5URWdKN3BlUXUzLTlnT1lsaFBDTGowT0tzODEwbThYWXY5YWZBMUhFXzZ2MVlVZDRFYW1NWTFHRGhENU8zUGw5OVJvSkhJOUhHdw?oc=5",
-          "source": "kalkine.ca",
-          "date": "2026-12-17T07:59:00.000Z"
         }
       ]
     },
@@ -3345,7 +3345,7 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-08",
-          "value": 8.5
+          "value": 8.6
         },
         {
           "period": "2026-09",
@@ -3353,7 +3353,11 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-10",
-          "value": 8
+          "value": 8.9
+        },
+        {
+          "period": "2026-11",
+          "value": 10.1
         }
       ]
     },
@@ -3919,15 +3923,19 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-08",
-          "value": 680
+          "value": 665
         },
         {
           "period": "2026-09",
-          "value": 614
+          "value": 615
         },
         {
           "period": "2026-10",
-          "value": 701
+          "value": 632
+        },
+        {
+          "period": "2026-11",
+          "value": 562
         }
       ]
     },
@@ -5155,7 +5163,7 @@ window.LUMBER_DATA = {
           {
             "period": "2026-11",
             "starts": 389,
-            "permits": 396
+            "permits": 411
           }
         ]
       },
@@ -7177,21 +7185,21 @@ window.LUMBER_DATA = {
         "series": [
           {
             "period": "2026-12",
-            "mean": 644428,
-            "lo": 575050,
-            "hi": 722176
+            "mean": 644426,
+            "lo": 575046,
+            "hi": 722177
           },
           {
             "period": "2027-01",
             "mean": 746850,
-            "lo": 660902,
-            "hi": 843975
+            "lo": 660903,
+            "hi": 843972
           },
           {
             "period": "2027-02",
-            "mean": 685981,
-            "lo": 602332,
-            "hi": 781248
+            "mean": 687583,
+            "lo": 603743,
+            "hi": 783066
           }
         ]
       }
@@ -16209,11 +16217,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-23T13:00:10.055Z",
+    "asOf": "2026-12-23T22:29:54.854Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 82,
-    "count": 82,
+    "total": 85,
+    "count": 85,
     "capped": false,
     "fields": [
       "lat",
@@ -16261,6 +16269,12 @@ window.LUMBER_DATA = {
       [
         54.64,
         -119.664,
+        17,
+        0
+      ],
+      [
+        41.209,
+        -121.914,
         17,
         0
       ],
@@ -16334,6 +16348,12 @@ window.LUMBER_DATA = {
         41.456,
         -121.711,
         11,
+        0
+      ],
+      [
+        42.518,
+        -122.68,
+        9,
         0
       ],
       [
@@ -16441,6 +16461,12 @@ window.LUMBER_DATA = {
       [
         47.571,
         -122.371,
+        4,
+        0
+      ],
+      [
+        44.75,
+        -108.512,
         4,
         0
       ],
