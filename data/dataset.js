@@ -683,7 +683,7 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-12",
-          "framing_composite": 527
+          "framing_composite": 533
         }
       ]
     },
@@ -2589,8 +2589,26 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-24T04:38:38.566Z",
+      "fetchedAt": "2026-12-24T13:07:50.248Z",
       "items": [
+        {
+          "title": "Canfor forest tenure deal secures fibre for Carrier",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LRVFoOGxIMU5WRjVZcm9feUdabkQ5VThrSGthWFl5TGdPbXVxOF9aR25hUUNNWnVxaXNIRWl5Uy1tNVZQMXduVTljYmU1aHRVWnVJb3ZEdzhfTGh5TkYwVm5JN2o3Nlh5c0cxbmNSMUdiRXZqYUN2dVFneHo1ZWc?oc=5",
+          "source": "Papnews",
+          "date": "2026-12-24T12:39:06.000Z"
+        },
+        {
+          "title": "Poland's softwood lumber production drops 7.4% in November",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODlmVkdETkpMNjFveGpfUEd6RXNBUTJtWDFxWlE1YXZHWkNlLVBlR3d5czk1Mkw1NWQyY2Y2SDBTaEtmZkxlbmFuM2o1em0xa2hsZ1dLS1h1UFlMa2NHVXNzYjN1M3lobFJ0Q2dXMmhsQTVwWUJZWW9tYUR4LVNtVVhHWVdKekdNbUJ3Tmo4djRueldUM1VrbndTcjBzUDlFdnpSWHFIQQ?oc=5",
+          "source": "InteriorDaily",
+          "date": "2026-12-24T10:05:15.000Z"
+        },
+        {
+          "title": "How lumber duty strain and thin holiday volume dragged TSX:GFP lower on the TSX",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGZSRWVFaDA2Rm9QQkJMZkJaNVlaVTNYQW1QSlFFOXZhT0dPTDl3cWd3NzRndl9jLVpYNGE5UXlJZHN3Zk9mRE5sbjU3Z19iMm54Wm5yanFVMHNHblRtYlV1QUJSVVlfQkREbjhXOUFkOE9HWnJLNWVZSC1QeW5Ha1BySW15cE93V1pNcWY5ME9Gc3hxQzdSOXM0cDVHd2dmVjZqRkNTaFdJUkxsd3AtbDJGTUk?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-24T08:10:00.000Z"
+        },
         {
           "title": "Canfor selling logging rights in Prince George to family- and First Nation-owned operations",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjliNXdDMndhLW1nVEM3R0U0YTAxQndaRmdhbE82VE9rVDF2emNIYmY0LVZxdFJxaVlWVDRQeGxGZnJtMk9Ccl9yOVFrdmFpYjNkaW9qbVZwV2RnYW1wUTRIQThMOHZTUXFlS29EOHBieUxNQVl2VG5RLVlDRXNfdEtaLWZ0ekJhQmYtcGY2TVlKQWh0RHA3OFVzWmpfTVk1?oc=5",
@@ -2694,12 +2712,6 @@ window.LUMBER_DATA = {
           "date": "2026-12-23T06:10:00.000Z"
         },
         {
-          "title": "Texas overtakes Washington as top state for softwood lumber imports",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnZLdWdTaVM5N2x1NXltUk43MTZ3SzJpRE9mY0xvNV92OE9IbHJObEJWYzBZaUZLSWtOTFcyaDB5ZndsX0JCSWdodUdGbDVTYlpzLVJYM2FlY3ZYTDhxNlktS3hNcDVZNEJYVlBDeENEekk2LVZocTVmYkt6S0M0OU41Qld0ZlpiLXpmbFFkWUcyUURaUWUxWXB4dC1sY1M3aGNnbFE2QTRPcnc?oc=5",
-          "source": "Lesprom Network",
-          "date": "2026-12-23T04:34:01.000Z"
-        },
-        {
           "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
           "url": "https://getfea.com/lumber/interfor-to-sell-two-idled-ontario-sawmills-to-bmi-group",
           "source": "Forest Economic Advisors",
@@ -2747,18 +2759,6 @@ window.LUMBER_DATA = {
           "source": "Forest Economic Advisors",
           "date": "2026-12-22T22:15:35.000Z",
           "focus": true
-        },
-        {
-          "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
-          "source": "Kalkine",
-          "date": "2026-12-22T05:29:00.000Z"
-        },
-        {
-          "title": "Ian Dunn: Softwood Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IX09NZ05oWjRIOHFtQ0pHZVpVa2F0NXpYeWdkUWZXWHRGNjhIVktxN1NKOXhLUExHMmVydGR3NHFJcEVDZmJ6OG90UkJsYXU0NF9OY2tOYV9yZw?oc=5",
-          "source": "CBC",
-          "date": "2026-12-22T05:05:13.000Z"
         },
         {
           "title": "US New-Home Purchase Mortgage Applications Drop in November",
@@ -7185,21 +7185,21 @@ window.LUMBER_DATA = {
         "series": [
           {
             "period": "2026-12",
-            "mean": 644426,
-            "lo": 575046,
-            "hi": 722177
+            "mean": 644428,
+            "lo": 575050,
+            "hi": 722176
           },
           {
             "period": "2027-01",
             "mean": 746850,
-            "lo": 660903,
-            "hi": 843972
+            "lo": 660902,
+            "hi": 843975
           },
           {
             "period": "2027-02",
-            "mean": 687583,
-            "lo": 603743,
-            "hi": 783066
+            "mean": 687582,
+            "lo": 603737,
+            "hi": 783070
           }
         ]
       }
@@ -16217,11 +16217,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-24T04:38:39.660Z",
+    "asOf": "2026-12-24T13:07:52.276Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 26,
-    "count": 26,
+    "total": 35,
+    "count": 35,
     "capped": false,
     "fields": [
       "lat",
@@ -16234,6 +16234,24 @@ window.LUMBER_DATA = {
         41.209,
         -121.914,
         17,
+        0
+      ],
+      [
+        53.549,
+        -105.161,
+        17,
+        1
+      ],
+      [
+        53.549,
+        -105.153,
+        17,
+        0
+      ],
+      [
+        53.549,
+        -105.169,
+        14,
         0
       ],
       [
@@ -16273,6 +16291,18 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        49.689,
+        -114.486,
+        5,
+        0
+      ],
+      [
+        49.689,
+        -114.481,
+        5,
+        0
+      ],
+      [
         48.543,
         -119.008,
         5,
@@ -16297,6 +16327,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        54.159,
+        -108.281,
+        3,
+        0
+      ],
+      [
         55.624,
         -120.174,
         3,
@@ -16305,6 +16341,12 @@ window.LUMBER_DATA = {
       [
         56.782,
         -120.964,
+        3,
+        0
+      ],
+      [
+        49.683,
+        -114.489,
         3,
         0
       ],
@@ -16318,6 +16360,18 @@ window.LUMBER_DATA = {
         41.57,
         -84.05,
         3,
+        0
+      ],
+      [
+        53.804,
+        -113.102,
+        2,
+        0
+      ],
+      [
+        41.852,
+        -94.087,
+        2,
         0
       ],
       [
