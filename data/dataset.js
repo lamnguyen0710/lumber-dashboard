@@ -683,7 +683,7 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-12",
-          "framing_composite": 533
+          "framing_composite": 526
         }
       ]
     },
@@ -2589,8 +2589,14 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-24T13:07:50.248Z",
+      "fetchedAt": "2026-12-24T22:26:01.223Z",
       "items": [
+        {
+          "title": "BC-Lumber Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHByQUliU2VueTd5cGR5SzZnNkRtcEF4VmwzNnB6WXpTRU5hX1NFYVFSUjZlX21CZzJXYUstZ0t3T0pzcEZvdHpQQXQ0WFRfUkpHRl9qTWxRNG9VUWV0Yzh5cmZzU09EUUlfRGpmbjVfS1ktT1RYaG16cWNyaEVNcU52ZmlKYzZnd1B1UnotWEw1NjVWaUx0eG14OV9hQTR4cDlabE5EamJxbWc?oc=5",
+          "source": "WFMZ.com",
+          "date": "2026-12-24T15:47:41.000Z"
+        },
         {
           "title": "Canfor forest tenure deal secures fibre for Carrier",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LRVFoOGxIMU5WRjVZcm9feUdabkQ5VThrSGthWFl5TGdPbXVxOF9aR25hUUNNWnVxaXNIRWl5Uy1tNVZQMXduVTljYmU1aHRVWnVJb3ZEdzhfTGh5TkYwVm5JN2o3Nlh5c0cxbmNSMUdiRXZqYUN2dVFneHo1ZWc?oc=5",
@@ -2664,10 +2670,10 @@ window.LUMBER_DATA = {
           "date": "2026-12-23T16:51:48.000Z"
         },
         {
-          "title": "BC-Lumber Futures",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2pBX2ZmLTk5WEdhWUdScUdXS3FVaWxub0UyX050NWJaNTIza1pQVkVoWG1JTl9XQTZLZ1N1Q2xiYmVLS3pERWoyY3hqSVhkRXU4TDBBNzZhNHZHSFA0WTZGOW9VRGFEU0xzaFhfcG9SLU9mcHZlaHdTc3Q1a0t4eFpXeEcya3FzZWlwcGxrLV91MjZhcDlwb0l3UnZDUlFOY2lnUVlGUUVEUnM?oc=5",
-          "source": "WFMZ.com",
-          "date": "2026-12-23T16:43:26.000Z"
+          "title": "BMI Group to acquire two idled Interfor sawmills in Ontario",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3BMX3p3ZDR5aFlZeS04NDBjeklRdmUwWFZObXlHYmxnMWk1MmFqQzMyYkQ2Yno3d2hEVThqYndGTDljTzRpWnpOMHZsYUZUQVVETkltaS02cnY5cE50ams0MWRwb2ZaT0ZVMWU5VEtWay1iWGJDQVlrUC05c0pfQ1pXdzEtcl9Uem96bGtpZUt4Zw?oc=5",
+          "source": "Tree Frog creative",
+          "date": "2026-12-23T15:51:52.000Z"
         },
         {
           "title": "Texas Takes Back Lumber Import Crown as Washington State Slumps",
@@ -2704,12 +2710,6 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2NLbG5yV2RPRFU1VmpsX1VBY25EMjBxdmhZWllBSTVUNjJKQTdleVNQaFJTN09fNUlRZVlNN2dJUjFFT0p0MEpQR1dYT3lUTlZScGh1Tm1CYU9uSHhjejVkbmRuWUJtMmxVb3g0SGpKQ0FkR0lRVFgwSHp4Y19qVnRQUlE5dnRMdXIteFl4UV90NlIxY2paRWpuSnNIZEhnVUZrLTdkUXBxQk9oU296c2g4NmtVbjMydHdnOThnb01xa0t6UGJOZUdRT1I?oc=5",
           "source": "My Prince George Now",
           "date": "2026-12-23T14:25:30.000Z"
-        },
-        {
-          "title": "Louisiana Pacific (LPX) Stock Looks About Right Following Its 17% Slide",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjdtOEtuXzc2X2dIZ00tVzdqcW5TVWgwSHZWVXpRbC1oNm5iS2czN3Naa3hLTEVUX0hjLS1BRDNBZ2lMb2tXYkwtWE1HRVlCV3FpSFlKRVIwdmRyak5kay1aYjZPY1VJR0RxLWYzdWsyY09kRFdXZDZZdUZtb3N5eUhBNW8wNWVMdkZjeHBTcVZIREFVeGh4dzkzVHYyM1E?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-23T06:10:00.000Z"
         },
         {
           "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
@@ -16217,11 +16217,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-24T13:07:52.276Z",
+    "asOf": "2026-12-24T22:26:02.699Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 35,
-    "count": 35,
+    "total": 47,
+    "count": 47,
     "capped": false,
     "fields": [
       "lat",
@@ -16230,6 +16230,24 @@ window.LUMBER_DATA = {
       "high"
     ],
     "points": [
+      [
+        53.254,
+        -115.414,
+        36,
+        0
+      ],
+      [
+        51.589,
+        -114.867,
+        28,
+        0
+      ],
+      [
+        55.206,
+        -116.567,
+        27,
+        0
+      ],
       [
         41.209,
         -121.914,
@@ -16246,6 +16264,12 @@ window.LUMBER_DATA = {
         53.549,
         -105.153,
         17,
+        0
+      ],
+      [
+        51.588,
+        -114.875,
+        15,
         0
       ],
       [
@@ -16273,8 +16297,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        54.091,
+        -118.76,
+        11,
+        0
+      ],
+      [
         56.112,
         -119.097,
+        11,
+        0
+      ],
+      [
+        55.202,
+        -116.571,
         11,
         0
       ],
@@ -16282,6 +16318,30 @@ window.LUMBER_DATA = {
         42.519,
         -122.68,
         9,
+        0
+      ],
+      [
+        54.091,
+        -118.753,
+        7,
+        0
+      ],
+      [
+        54.095,
+        -118.754,
+        7,
+        0
+      ],
+      [
+        55.38,
+        -116.622,
+        6,
+        0
+      ],
+      [
+        53.271,
+        -115.451,
+        6,
         0
       ],
       [
@@ -16402,6 +16462,18 @@ window.LUMBER_DATA = {
         42.33,
         -122.61,
         2,
+        0
+      ],
+      [
+        53.553,
+        -117.22,
+        2,
+        0
+      ],
+      [
+        56.074,
+        -121.389,
+        1,
         0
       ],
       [
