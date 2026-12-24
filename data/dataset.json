@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23",
+    "lastUpdated": "2026-12-24",
     "dataThrough": "2025Q2",
     "isPlaceholder": true,
     "live": {
@@ -2588,8 +2588,20 @@
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-23T22:29:53.547Z",
+      "fetchedAt": "2026-12-24T04:38:38.566Z",
       "items": [
+        {
+          "title": "Canfor selling logging rights in Prince George to family- and First Nation-owned operations",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjliNXdDMndhLW1nVEM3R0U0YTAxQndaRmdhbE82VE9rVDF2emNIYmY0LVZxdFJxaVlWVDRQeGxGZnJtMk9Ccl9yOVFrdmFpYjNkaW9qbVZwV2RnYW1wUTRIQThMOHZTUXFlS29EOHBieUxNQVl2VG5RLVlDRXNfdEtaLWZ0ekJhQmYtcGY2TVlKQWh0RHA3OFVzWmpfTVk1?oc=5",
+          "source": "CBC",
+          "date": "2026-12-24T00:10:35.000Z"
+        },
+        {
+          "title": "Canfor Announces Agreement to Sell Forest Tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHJsZ2Y2TlMyN0hoUGNQX3pEN0JWZDJzNjZ1UGkyTkwzNGg1TWprT0JnUklLUzFjbTI1bHE3bF9uWEkyb2RveHRicFF1RkE3V2VBREZwNnFxQ0tYM3JYcGpLMTdjbXA3ajJOcnJnZldjRFVlZWxyVUVsYnp5RC1VWVVmNkNuSFJrM0xwQVRwNlNGZGd4OEhFTGh4TXNvTjhJSnNtQm9oQUhGS2dSdV8wTzd3?oc=5",
+          "source": "Red Book Lumber Data",
+          "date": "2026-12-23T22:05:06.000Z"
+        },
         {
           "title": "Has Weyerhaeuser (WY) Fallen Far Enough to Justify Its Price?",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUFzbGRPNDZsOUc1U0E1MWN4MjFKcWE0SWUzZnJEaUxYY1gxUmY5a0pJWFhJdVdVbXoxYnRMNHp6VHN2ZGhlR2xoUkppQVRnaFh3S1JmRDNmU19haUNfTkY5VXBrSm9yQm5ETTZQMi16aWZUVVBSV3dXTzhxdmRjMkdFaGs3d25QMXlMeGM4MklmaFU5QkpMckdKMnh3cG5yWDlQdjVjV19PdkN2eFA1Ml9FYkx3ZzBPU0JaY3RNOEhKVnZHT1pj0gHMAUFVX3lxTE9SaGNfZXhzeS1fRl94WUd6RlVZSmliM0xHejA4T1VLVUlNbnRnTWJPQW9IN1A5VVdWd1NHdG9hU0V6djhCWVRKNUFFZEI5S3VOZ0h4Q1dQSmxnWTB2UlF1Vm5ZeC0tWVhfbDZOLWxiRFE1TFVQcVB3dWYwUVFJd2NKd2ZsZi1VM3JDRHd4cU4zX3NxOFlkWWxFVThPRzRvWkV3RW4yTGZzblVQQ1hxbS0wazhBeTFPTjlEeXBlR0pjSzFVdGh4WmtoN1lvTA?oc=5",
@@ -2615,16 +2627,16 @@
           "date": "2026-12-23T18:16:38.000Z"
         },
         {
+          "title": "Canfor announces $20-million deal to sell forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTUyMkt5WUQ3U3MwRklFNzd3bDFIbUdXNkxRUlNIbEpiMXJ5YTI1QmgySUV6a25OZUNjZFlzTjB4Q2J5OUc0Z3NfU3ZaRzZqSWg2LVgxd0ZGQUJRTER1ckxDNGtKbS02NlEwTkFHSXl4TE4xcU13cTJ2REs2QzJNcHBBZjVvNmFxcVJDMUZyemJMN2NjaEhwN1gxUWdGeENxNHVRWHQ1RHQ?oc=5",
+          "source": "CKPG Today",
+          "date": "2026-12-23T17:52:00.000Z"
+        },
+        {
           "title": "Poland softwood lumber production falls 7.4% in November",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYm9yVGtWdFV2aFc2QkxrWm5jb2VxVUhaUzZ0b3Q5Tkt6TEM2RnlIMnNXN21kdnN5Nm1Na2xsUS1ZcEFrRTRvMFZiR0JZUzRIek0wYXlPVW1QQ0ZIY2Nvd1pTMnJRcHpvQ01wX0NCS3ZvS2c3Y2N1NV8xSGNKbkYzUjZ6U3JadW9qTDBvTzNPUE00azJxVThBV3JTOA?oc=5",
           "source": "Lesprom Network",
           "date": "2026-12-23T17:21:03.000Z"
-        },
-        {
-          "title": "Canfor announces $20-million deal to sell forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTUyMkt5WUQ3U3MwRklFNzd3bDFIbUdXNkxRUlNIbEpiMXJ5YTI1QmgySUV6a25OZUNjZFlzTjB4Q2J5OUc0Z3NfU3ZaRzZqSWg2LVgxd0ZGQUJRTER1ckxDNGtKbS02NlEwTkFHSXl4TE4xcU13cTJ2REs2QzJNcHBBZjVvNmFxcVJDMUZyemJMN2NjaEhwN1gxUWdGeENxNHVRWHQ1RHQ?oc=5",
-          "source": "CKPG Today",
-          "date": "2026-12-23T16:57:39.000Z"
         },
         {
           "title": "U.S. softwood lumber imports headed for lowest level since 2013",
@@ -2663,22 +2675,22 @@
           "date": "2026-12-23T15:00:32.000Z"
         },
         {
+          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEsxSGsxZXBPZ051UkJubF9qa2FxWmJqMU40WjY5SnotRmloTkZhbTNtUHB4T2FpVHc0aF9tSGxSVDFOMjc2NkpDU09NT1FUYzZUcnMzLURxY2dqSnpic0FSc2JRXzB5TTJTUnc5aHJBQU5iQ0pfTURwcld3TmJBeXRUQnMxOU42WVk4Ukk5RkctT0ZIb1NSTFRLaGUtaVBvcllvQXZ4UWxienNDdGRJeG1ET2ZybmM?oc=5",
+          "source": "Investing.com Canada",
+          "date": "2026-12-23T14:54:55.000Z"
+        },
+        {
           "title": "Canfor gets rid of more forest tenure in PG, reaches deal with Carrier Lumber",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2NLbG5yV2RPRFU1VmpsX1VBY25EMjBxdmhZWllBSTVUNjJKQTdleVNQaFJTN09fNUlRZVlNN2dJUjFFT0p0MEpQR1dYT3lUTlZScGh1Tm1CYU9uSHhjejVkbmRuWUJtMmxVb3g0SGpKQ0FkR0lRVFgwSHp4Y19qVnRQUlE5dnRMdXIteFl4UV90NlIxY2paRWpuSnNIZEhnVUZrLTdkUXBxQk9oU296c2g4NmtVbjMydHdnOThnb01xa0t6UGJOZUdRT1I?oc=5",
           "source": "My Prince George Now",
           "date": "2026-12-23T14:25:30.000Z"
         },
         {
-          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEsxSGsxZXBPZ051UkJubF9qa2FxWmJqMU40WjY5SnotRmloTkZhbTNtUHB4T2FpVHc0aF9tSGxSVDFOMjc2NkpDU09NT1FUYzZUcnMzLURxY2dqSnpic0FSc2JRXzB5TTJTUnc5aHJBQU5iQ0pfTURwcld3TmJBeXRUQnMxOU42WVk4Ukk5RkctT0ZIb1NSTFRLaGUtaVBvcllvQXZ4UWxienNDdGRJeG1ET2ZybmM?oc=5",
-          "source": "Investing.com Canada",
-          "date": "2026-12-23T14:24:50.000Z"
-        },
-        {
-          "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUEJQZEc0UjlUY2RhZnU3UFdOdWxnWE9VTTRXRGh0NEdTUUxwTWg5SWlSaDBRLWNYZ2tEZno4b19IMk5XZHhlRFhGTFFtaENzT3dWNVdYZmliYV9FMU1JRTBIMk5qaU1xVzdLX29mUjVROVA4Y3d2RERheUhIY1hlOENic2tMamNjU1pDQjF1ZDFwUnd2VE0tSjQtNVRJUTZpUU1UREUxNUF3QmQzNmVnSFB4a183enY5MGNxaGFaLXJOU2lsa1J6XzM2MTcydHktTmlJNklJN1k0b0NMNFRWTXF3TC1nX01sS2c?oc=5",
-          "source": "The Spec",
-          "date": "2026-12-23T14:00:00.000Z"
+          "title": "Louisiana Pacific (LPX) Stock Looks About Right Following Its 17% Slide",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjdtOEtuXzc2X2dIZ00tVzdqcW5TVWgwSHZWVXpRbC1oNm5iS2czN3Naa3hLTEVUX0hjLS1BRDNBZ2lMb2tXYkwtWE1HRVlCV3FpSFlKRVIwdmRyak5kay1aYjZPY1VJR0RxLWYzdWsyY09kRFdXZDZZdUZtb3N5eUhBNW8wNWVMdkZjeHBTcVZIREFVeGh4dzkzVHYyM1E?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-23T06:10:00.000Z"
         },
         {
           "title": "Texas overtakes Washington as top state for softwood lumber imports",
@@ -2767,18 +2779,6 @@
           "source": "Forest Economic Advisors",
           "date": "2026-12-21T23:06:12.000Z",
           "focus": true
-        },
-        {
-          "title": "Northwood Pulp Mill was 'like home' for hundreds of workers. Now they're saying goodbye",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmkwNWJQazZNQUM0anlKUHNfYTZfU0JCdzNPOURjSDJPb3l5VkhpM2lsd3BwcE91eHB1djZUNXFPdllseDl6cTJtODF4N2ZDQWFjNTc3a3ZhdGFQbW0wRFdKOUtKWUlxQkJHRlVZU25BTWVvOHp6TnBkSXFxaVdlSndpdU5UZUxBaEp1T2hkV2kyYzJOcm1Bc1NFQkhZZ1pMdXphd2dUa2pDejRsdk5Ib0t4cjJ3ZWxvbGkxU29TR3lCN1BqTl9zMkkyTG01TDduRVFkOHhIN0htQQ?oc=5",
-          "source": "CBC",
-          "date": "2026-12-21T13:04:12.000Z"
-        },
-        {
-          "title": "Lumber Tariff Hangs Over Carney\u2019s \u2018Almost There\u2019 Deal With Trump",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NGtNWDkyQ25HVDQ2VEM3Qm5NNGN3Y2o4X1dJdnV4eVExYVFHWXlnWnRYb290VnV4YzhpSzJ3bTM4c0pNTUFzWEloY3RkbEdCVTRta2hPZ0RuTzFlejFmcnlpVnlUaWZuN1VF?oc=5",
-          "source": "Wood Central",
-          "date": "2026-12-20T17:18:31.000Z"
         }
       ]
     },
@@ -11404,7 +11404,7 @@
     ]
   },
   "mills": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-24",
     "count": 368,
     "live": {
       "BC": 115,
@@ -16216,11 +16216,11 @@
     ]
   },
   "fires": {
-    "asOf": "2026-12-23T22:29:54.854Z",
+    "asOf": "2026-12-24T04:38:39.660Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 85,
-    "count": 85,
+    "total": 26,
+    "count": 26,
     "capped": false,
     "fields": [
       "lat",
@@ -16230,93 +16230,9 @@
     ],
     "points": [
       [
-        46.344,
-        -98.584,
-        37,
-        0
-      ],
-      [
-        46.349,
-        -98.584,
-        37,
-        0
-      ],
-      [
-        54.638,
-        -119.667,
-        23,
-        0
-      ],
-      [
-        54.644,
-        -119.65,
-        20,
-        0
-      ],
-      [
-        54.64,
-        -119.64,
-        19,
-        0
-      ],
-      [
-        54.634,
-        -119.673,
-        17,
-        0
-      ],
-      [
-        54.64,
-        -119.664,
-        17,
-        0
-      ],
-      [
         41.209,
         -121.914,
         17,
-        0
-      ],
-      [
-        49.75,
-        -119.826,
-        15,
-        0
-      ],
-      [
-        49.751,
-        -119.821,
-        15,
-        0
-      ],
-      [
-        54.638,
-        -119.629,
-        14,
-        0
-      ],
-      [
-        44.729,
-        -122.568,
-        14,
-        0
-      ],
-      [
-        54.646,
-        -119.633,
-        14,
-        0
-      ],
-      [
-        48.314,
-        -98.453,
-        13,
-        0
-      ],
-      [
-        49.744,
-        -119.819,
-        12,
         0
       ],
       [
@@ -16344,98 +16260,14 @@
         0
       ],
       [
-        41.456,
-        -121.711,
-        11,
-        0
-      ],
-      [
-        42.518,
+        42.519,
         -122.68,
         9,
         0
       ],
       [
-        47.827,
-        -117.504,
-        8,
-        0
-      ],
-      [
-        47.831,
-        -117.506,
-        8,
-        0
-      ],
-      [
-        51.294,
-        -119.85,
-        8,
-        0
-      ],
-      [
-        50.11,
-        -120.221,
-        8,
-        0
-      ],
-      [
-        44.086,
-        -118.95,
-        7,
-        0
-      ],
-      [
-        48.395,
-        -119.213,
-        7,
-        0
-      ],
-      [
-        54.646,
-        -119.647,
-        7,
-        0
-      ],
-      [
-        51.296,
-        -119.843,
-        6,
-        0
-      ],
-      [
-        43.725,
-        -118.671,
-        6,
-        0
-      ],
-      [
-        42.756,
-        -77.796,
-        6,
-        0
-      ],
-      [
-        48.27,
-        -118.904,
-        6,
-        0
-      ],
-      [
-        53.395,
-        -123.572,
-        6,
-        0
-      ],
-      [
         53.961,
         -117.934,
-        5,
-        0
-      ],
-      [
-        48.404,
-        -119.204,
         5,
         0
       ],
@@ -16446,21 +16278,9 @@
         0
       ],
       [
-        50.558,
-        -119.261,
-        5,
-        0
-      ],
-      [
         46.219,
         -116.689,
         5,
-        0
-      ],
-      [
-        47.571,
-        -122.371,
-        4,
         0
       ],
       [
@@ -16476,80 +16296,14 @@
         0
       ],
       [
-        54.789,
-        -118.437,
-        4,
-        0
-      ],
-      [
-        42.635,
-        -75.298,
-        3,
-        0
-      ],
-      [
-        53.222,
-        -121.604,
-        3,
-        0
-      ],
-      [
-        43.223,
-        -78.538,
-        3,
-        0
-      ],
-      [
         55.624,
         -120.174,
         3,
         0
       ],
       [
-        48.019,
-        -117.841,
-        3,
-        0
-      ],
-      [
         56.782,
         -120.964,
-        3,
-        0
-      ],
-      [
-        50.12,
-        -120.217,
-        3,
-        0
-      ],
-      [
-        42.52,
-        -74.394,
-        3,
-        0
-      ],
-      [
-        50.953,
-        -119.432,
-        3,
-        0
-      ],
-      [
-        41.452,
-        -81.678,
-        3,
-        0
-      ],
-      [
-        41.46,
-        -81.677,
-        3,
-        0
-      ],
-      [
-        51.326,
-        -119.829,
         3,
         0
       ],
@@ -16566,24 +16320,6 @@
         0
       ],
       [
-        54.123,
-        -118.748,
-        2,
-        0
-      ],
-      [
-        54.125,
-        -118.741,
-        2,
-        0
-      ],
-      [
-        54.126,
-        -118.747,
-        2,
-        0
-      ],
-      [
         41.57,
         -84.059,
         2,
@@ -16596,20 +16332,8 @@
         0
       ],
       [
-        43.959,
-        -118.704,
-        2,
-        0
-      ],
-      [
         48.539,
         -119.004,
-        2,
-        0
-      ],
-      [
-        44.297,
-        -123.538,
         2,
         0
       ],
@@ -16620,68 +16344,14 @@
         0
       ],
       [
-        42.079,
-        -97.359,
-        2,
-        0
-      ],
-      [
-        42.755,
-        -77.794,
-        2,
-        0
-      ],
-      [
         42.33,
         -122.61,
         2,
         0
       ],
       [
-        51.297,
-        -119.848,
-        2,
-        0
-      ],
-      [
-        41.133,
-        -80.694,
-        1,
-        0
-      ],
-      [
         42.328,
         -122.601,
-        1,
-        0
-      ],
-      [
-        48.862,
-        -122.762,
-        1,
-        0
-      ],
-      [
-        45.112,
-        -73.012,
-        1,
-        0
-      ],
-      [
-        48.114,
-        -104.383,
-        1,
-        0
-      ],
-      [
-        48.495,
-        -122.937,
-        1,
-        0
-      ],
-      [
-        47.472,
-        -122.052,
         1,
         0
       ],
@@ -16704,26 +16374,8 @@
         0
       ],
       [
-        44.669,
-        -123.338,
-        1,
-        0
-      ],
-      [
-        48.187,
-        -103.797,
-        1,
-        0
-      ],
-      [
-        41.216,
-        -80.51,
-        1,
-        0
-      ],
-      [
-        47.381,
-        -123.041,
+        44.732,
+        -122.566,
         1,
         0
       ],
@@ -16731,12 +16383,6 @@
         42.384,
         -122.776,
         1,
-        0
-      ],
-      [
-        46.975,
-        -122.289,
-        0,
         0
       ]
     ]
