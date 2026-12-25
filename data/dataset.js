@@ -2589,14 +2589,8 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-25T12:58:01.388Z",
+      "fetchedAt": "2026-12-25T22:23:46.529Z",
       "items": [
-        {
-          "title": "U.S. softwood lumber imports falling to lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmhoblRzSS1hQkVldmFaSTRZTkhxNDdSWTFFSkR1dkRoVzRaQ256c2JxN19CWGxDczBTbjYwemdBXzNOdjBXNHZ5LXFfanBvMlI4aEUyWDhVcXA4dVdMU2lvZWpVQ3ZDZHBBVU5tZzNZcy1MdnJDZ1Jqd2NKaW5tUC1LNkNIcHg3Tkp4bF9xSWx0UEZUMDdCWHA1UXA0ZzgyVlJ1bHd0ZjNKZDdEUUtrV1Zibw?oc=5",
-          "source": "ElliotLakeToday.com",
-          "date": "2026-12-24T23:05:31.000Z"
-        },
         {
           "title": "BC-Lumber Futures",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHByQUliU2VueTd5cGR5SzZnNkRtcEF4VmwzNnB6WXpTRU5hX1NFYVFSUjZlX21CZzJXYUstZ0t3T0pzcEZvdHpQQXQ0WFRfUkpHRl9qTWxRNG9VUWV0Yzh5cmZzU09EUUlfRGpmbjVfS1ktT1RYaG16cWNyaEVNcU52ZmlKYzZnd1B1UnotWEw1NjVWaUx0eG14OV9hQTR4cDlabE5EamJxbWc?oc=5",
@@ -2640,12 +2634,6 @@ window.LUMBER_DATA = {
           "date": "2026-12-23T21:11:13.000Z"
         },
         {
-          "title": "Canfor to sell a portion of forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmVINDNCbWtzd19WUXUya1diTlc2LW5fMnJHWG1PUmVHX1BVdFh2UGFrbVZBVHNBMVZlSGFjdGo2bTFZRlRBOEZtNXRLTGN0djVoYXVuR3Utb0h6TjlnRE1UckZadFEzUVAwZzh3TEJDZVBnc3g2MFR2bTBvZHBnZnJqNC0yNGFGVFhpbTBGYThhUjF3U0dZUmw0WlBLSGp2b3BR?oc=5",
-          "source": "CityNews Vancouver",
-          "date": "2026-12-23T20:33:34.000Z"
-        },
-        {
           "title": "CANFOR SELLS FOREST TENURE",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueU5kWHA0WWFmU0pVTG1JOWNQcVpVSlR3dVk3MWxMMlBpNVRHbjNMVDNPVmZSRVNYNWRodmJUVF9JRWpaam1JQW5yalJLQVRRRUNJMHI5TENyX3JFTmhKRDFmd2lpZ3RfVWJYeTFB?oc=5",
           "source": "Building Products Digest",
@@ -2656,6 +2644,12 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLW9fYWFEQkcyTWhzZkI1cHVvTXJxYzJBR1lMWXpCQXdzd04zUFRoVzBXRGUzVERYdER1UTlxRWdQN2NwdGFIaUp1ZmhOR0d6eEVueGdESHl5UExQbWNFblMwWFNreGs3S3RFQXBzTU9SU0pfbGZLemE2RkRiWmdIYkNfRDEzSTU5NzFpTjlkWjBSalJVbE9XcFZIb0ZKcHlJQ1M2SFd1Vm45cDQ?oc=5",
           "source": "Prince George Citizen",
           "date": "2026-12-23T18:17:25.000Z"
+        },
+        {
+          "title": "Canfor to sell a portion of forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTFE2d0xIUXZTdnlFaVdvRmRYWE5DR1htRmJJV2FVTHZPaURTU0wwSnVWWE1tWDV6RGxlZ3ZRa29RcDUxQTM1V3JHU0lZbWlSUHhyNFVTbjZCTHU3VmN0djFvNmljRGprdVlHLWtiU3hOS25VRnJZSm5kMEl6UnhzdzU0aHBWZHU0a3c?oc=5",
+          "source": "Yahoo! Finance Canada",
+          "date": "2026-12-23T18:16:38.000Z"
         },
         {
           "title": "Canfor announces $20-million deal to sell forest tenure to Carrier Lumber",
@@ -2694,16 +2688,22 @@ window.LUMBER_DATA = {
           "date": "2026-12-23T15:00:32.000Z"
         },
         {
-          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZEsxSGsxZXBPZ051UkJubF9qa2FxWmJqMU40WjY5SnotRmloTkZhbTNtUHB4T2FpVHc0aF9tSGxSVDFOMjc2NkpDU09NT1FUYzZUcnMzLURxY2dqSnpic0FSc2JRXzB5TTJTUnc5aHJBQU5iQ0pfTURwcld3TmJBeXRUQnMxOU42WVk4Ukk5RkctT0ZIb1NSTFRLaGUtaVBvcllvQXZ4UWxienNDdGRJeG1ET2ZybmM?oc=5",
-          "source": "Investing.com Canada",
-          "date": "2026-12-23T14:54:55.000Z"
-        },
-        {
           "title": "Canfor gets rid of more forest tenure in PG, reaches deal with Carrier Lumber",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2NLbG5yV2RPRFU1VmpsX1VBY25EMjBxdmhZWllBSTVUNjJKQTdleVNQaFJTN09fNUlRZVlNN2dJUjFFT0p0MEpQR1dYT3lUTlZScGh1Tm1CYU9uSHhjejVkbmRuWUJtMmxVb3g0SGpKQ0FkR0lRVFgwSHp4Y19qVnRQUlE5dnRMdXIteFl4UV90NlIxY2paRWpuSnNIZEhnVUZrLTdkUXBxQk9oU296c2g4NmtVbjMydHdnOThnb01xa0t6UGJOZUdRT1I?oc=5",
           "source": "My Prince George Now",
           "date": "2026-12-23T14:25:30.000Z"
+        },
+        {
+          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSFFjanhKd1pINGRvTnV3Rm5ieHVaek9oMlFLeFZHbXJ1eHJHU3hGMVFPUExqQm5sdXliLTl2RkthN3lxZXhJRGFMQklvR2ZPWV9HVWoxM1hmbmJwQmxDZ3p2MDliRks3dmQtVDFnNDVyNC1VWWhDQ1Z0RWlyOVloS3VscmhYOTZSeWVtSWhJT29RVVlvYlFIRjBWRWRqQmw5YTI1aGxSaDBGaG95MTFhTUdNYVhPams?oc=5",
+          "source": "Investing.com India",
+          "date": "2026-12-23T14:10:27.000Z"
+        },
+        {
+          "title": "Louisiana Pacific (LPX) Stock Looks About Right Following Its 17% Slide",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjdtOEtuXzc2X2dIZ00tVzdqcW5TVWgwSHZWVXpRbC1oNm5iS2czN3Naa3hLTEVUX0hjLS1BRDNBZ2lMb2tXYkwtWE1HRVlCV3FpSFlKRVIwdmRyak5kay1aYjZPY1VJR0RxLWYzdWsyY09kRFdXZDZZdUZtb3N5eUhBNW8wNWVMdkZjeHBTcVZIREFVeGh4dzkzVHYyM1E?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-23T06:10:00.000Z"
         },
         {
           "title": "Texas overtakes Washington as top state for softwood lumber imports",
@@ -7185,21 +7185,21 @@ window.LUMBER_DATA = {
         "series": [
           {
             "period": "2026-12",
-            "mean": 644426,
-            "lo": 575046,
-            "hi": 722177
+            "mean": 644428,
+            "lo": 575050,
+            "hi": 722176
           },
           {
             "period": "2027-01",
             "mean": 746850,
-            "lo": 660903,
-            "hi": 843972
+            "lo": 660902,
+            "hi": 843975
           },
           {
             "period": "2027-02",
-            "mean": 687583,
-            "lo": 603743,
-            "hi": 783066
+            "mean": 687582,
+            "lo": 603737,
+            "hi": 783070
           }
         ]
       }
@@ -16217,11 +16217,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-25T12:58:02.846Z",
+    "asOf": "2026-12-25T22:23:55.810Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 58,
-    "count": 58,
+    "total": 72,
+    "count": 72,
     "capped": false,
     "fields": [
       "lat",
@@ -16230,6 +16230,18 @@ window.LUMBER_DATA = {
       "high"
     ],
     "points": [
+      [
+        55.024,
+        -116.634,
+        40,
+        0
+      ],
+      [
+        55.028,
+        -116.635,
+        40,
+        0
+      ],
       [
         53.254,
         -115.413,
@@ -16252,6 +16264,24 @@ window.LUMBER_DATA = {
         55.206,
         -116.567,
         27,
+        0
+      ],
+      [
+        55.02,
+        -116.641,
+        23,
+        0
+      ],
+      [
+        55.019,
+        -116.646,
+        22,
+        0
+      ],
+      [
+        55.026,
+        -116.651,
+        22,
         0
       ],
       [
@@ -16297,6 +16327,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        46.625,
+        -94.407,
+        11,
+        0
+      ],
+      [
         54.091,
         -118.759,
         11,
@@ -16311,6 +16347,12 @@ window.LUMBER_DATA = {
       [
         55.203,
         -116.57,
+        11,
+        0
+      ],
+      [
+        41.617,
+        -87.331,
         11,
         0
       ],
@@ -16333,8 +16375,14 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        55.033,
+        -116.62,
+        7,
+        0
+      ],
+      [
         53.802,
-        -113.098,
+        -113.1,
         6,
         0
       ],
@@ -16357,9 +16405,27 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        56.369,
-        -118.736,
+        41.567,
+        -84.045,
         6,
+        0
+      ],
+      [
+        56.369,
+        -118.738,
+        6,
+        0
+      ],
+      [
+        41.636,
+        -87.142,
+        5,
+        0
+      ],
+      [
+        55.022,
+        -116.659,
+        5,
         0
       ],
       [
@@ -16375,6 +16441,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.565,
+        -84.044,
+        5,
+        0
+      ],
+      [
         55.264,
         -115.313,
         5,
@@ -16382,19 +16454,25 @@ window.LUMBER_DATA = {
       ],
       [
         55.408,
-        -117.699,
+        -117.701,
         5,
+        0
+      ],
+      [
+        41.568,
+        -84.043,
+        4,
+        0
+      ],
+      [
+        54.021,
+        -119.164,
+        4,
         0
       ],
       [
         41.641,
         -87.41,
-        4,
-        0
-      ],
-      [
-        41.619,
-        -87.329,
         4,
         0
       ],
@@ -16405,14 +16483,32 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.227,
+        -97.451,
+        3,
+        0
+      ],
+      [
+        41.449,
+        -81.676,
+        3,
+        0
+      ],
+      [
         49.683,
         -114.489,
         3,
         0
       ],
       [
+        41.862,
+        -94.957,
+        3,
+        0
+      ],
+      [
         51.717,
-        -120.987,
+        -120.989,
         3,
         0
       ],
@@ -16423,14 +16519,14 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        41.638,
-        -87.14,
+        53.318,
+        -109.123,
         2,
         0
       ],
       [
-        53.318,
-        -109.123,
+        56.377,
+        -118.731,
         2,
         0
       ],
@@ -16441,14 +16537,8 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        56.377,
-        -118.73,
-        2,
-        0
-      ],
-      [
         51.708,
-        -120.993,
+        -120.995,
         2,
         0
       ],
@@ -16478,7 +16568,7 @@ window.LUMBER_DATA = {
       ],
       [
         51.731,
-        -121.003,
+        -121.004,
         2,
         0
       ],
@@ -16508,13 +16598,7 @@ window.LUMBER_DATA = {
       ],
       [
         52.092,
-        -122.165,
-        1,
-        0
-      ],
-      [
-        52.093,
-        -122.164,
+        -122.166,
         1,
         0
       ],
@@ -16526,7 +16610,7 @@ window.LUMBER_DATA = {
       ],
       [
         51.704,
-        -120.996,
+        -120.997,
         1,
         0
       ],
@@ -16562,7 +16646,7 @@ window.LUMBER_DATA = {
       ],
       [
         55.266,
-        -115.313,
+        -115.315,
         1,
         0
       ],
