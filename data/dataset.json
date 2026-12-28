@@ -682,7 +682,7 @@
         },
         {
           "period": "2026-12",
-          "framing_composite": 526
+          "framing_composite": 525
         }
       ]
     },
@@ -2588,8 +2588,56 @@
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-28T04:35:34.953Z",
+      "fetchedAt": "2026-12-28T15:25:05.011Z",
       "items": [
+        {
+          "title": "Egypt's softwood lumber imports set to reach five-year high",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeTJ6R3ViaFdoNm02NnZYdVBoUTRXUzFYU3k0R2JPTVctYXBkbHpuODBPUnVUd1JHWnFmVFFWNTFDZllidjFpc1JUcHZRYmUwT2EtUlI0RWc4OFFFZ204MGt5enZ1N3BmMThVU0NMaFFOWXRQMEtjczlmQThON2dTeUFSb3VtYmx4SHhxLVFMWXZNV0JNRExldTJ1aGpBVVk?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-28T10:00:02.000Z"
+        },
+        {
+          "title": "Lumber futures edge up 0.6% in quiet week",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmNPN1JzS3BXRFhjd0F4aWVkemdPUWM4OGQ5Y0d6MEQtS0ZyUWwtQWY5NXdwN2ViMEZUeTVncTgxWVFoVmJ0SV9TclJBS0puWmFKZnBTUUZmcjVNdTFORVY1SGRUU0FMUXhDUkRrdjdpbXZaS0l2ZmdTZ3RPazN0MTRweUVheDA?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-26T23:41:38.000Z"
+        },
+        {
+          "title": "U.S. softwood lumber imports falling to lowest level since 2013",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmhoblRzSS1hQkVldmFaSTRZTkhxNDdSWTFFSkR1dkRoVzRaQ256c2JxN19CWGxDczBTbjYwemdBXzNOdjBXNHZ5LXFfanBvMlI4aEUyWDhVcXA4dVdMU2lvZWpVQ3ZDZHBBVU5tZzNZcy1MdnJDZ1Jqd2NKaW5tUC1LNkNIcHg3Tkp4bF9xSWx0UEZUMDdCWHA1UXA0ZzgyVlJ1bHd0ZjNKZDdEUUtrV1Zibw?oc=5",
+          "source": "ElliotLakeToday.com",
+          "date": "2026-12-24T23:05:31.000Z"
+        },
+        {
+          "title": "BC-Lumber Futures",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHByQUliU2VueTd5cGR5SzZnNkRtcEF4VmwzNnB6WXpTRU5hX1NFYVFSUjZlX21CZzJXYUstZ0t3T0pzcEZvdHpQQXQ0WFRfUkpHRl9qTWxRNG9VUWV0Yzh5cmZzU09EUUlfRGpmbjVfS1ktT1RYaG16cWNyaEVNcU52ZmlKYzZnd1B1UnotWEw1NjVWaUx0eG14OV9hQTR4cDlabE5EamJxbWc?oc=5",
+          "source": "WFMZ.com",
+          "date": "2026-12-24T15:47:41.000Z"
+        },
+        {
+          "title": "Poland's softwood lumber production drops 7.4% in November",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOODlmVkdETkpMNjFveGpfUEd6RXNBUTJtWDFxWlE1YXZHWkNlLVBlR3d5czk1Mkw1NWQyY2Y2SDBTaEtmZkxlbmFuM2o1em0xa2hsZ1dLS1h1UFlMa2NHVXNzYjN1M3lobFJ0Q2dXMmhsQTVwWUJZWW9tYUR4LVNtVVhHWVdKekdNbUJ3Tmo4djRueldUM1VrbndTcjBzUDlFdnpSWHFIQQ?oc=5",
+          "source": "InteriorDaily",
+          "date": "2026-12-24T10:05:15.000Z"
+        },
+        {
+          "title": "How lumber duty strain and thin holiday volume dragged TSX:GFP lower on the TSX",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGZSRWVFaDA2Rm9QQkJMZkJaNVlaVTNYQW1QSlFFOXZhT0dPTDl3cWd3NzRndl9jLVpYNGE5UXlJZHN3Zk9mRE5sbjU3Z19iMm54Wm5yanFVMHNHblRtYlV1QUJSVVlfQkREbjhXOUFkOE9HWnJLNWVZSC1QeW5Ha1BySW15cE93V1pNcWY5ME9Gc3hxQzdSOXM0cDVHd2dmVjZqRkNTaFdJUkxsd3AtbDJGTUk?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-24T08:10:00.000Z"
+        },
+        {
+          "title": "U.S. softwood lumber imports headed for lowest level since 2013",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
+          "source": "InteriorDaily",
+          "date": "2026-12-23T16:51:48.000Z"
+        },
+        {
+          "title": "Texas Takes Back Lumber Import Crown as Washington State Slumps",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bTQySXhPVFFKVkJFM1FHUG1iS3VTVWt6Wnl3N1hlQ2ZuTlJqd29YXy05dFdQalZfNXB5dWljakFVc2U2ODlaMVdsUUdPWGhZdV9kQ2EyR0lFN0pUbmpSQnN4RFl3TkFzcFdxbw?oc=5",
+          "source": "Wood Central",
+          "date": "2026-12-23T15:34:36.000Z"
+        },
         {
           "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
           "url": "https://getfea.com/lumber/interfor-to-sell-two-idled-ontario-sawmills-to-bmi-group",
@@ -2640,6 +2688,12 @@
           "focus": true
         },
         {
+          "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
+          "source": "Kalkine",
+          "date": "2026-12-22T05:29:00.000Z"
+        },
+        {
           "title": "US New-Home Purchase Mortgage Applications Drop in November",
           "url": "https://getfea.com/end-use/us-new-home-purchase-mortgage-applications-drop-in-november",
           "source": "Forest Economic Advisors",
@@ -2659,6 +2713,72 @@
           "source": "Forest Economic Advisors",
           "date": "2026-12-21T23:06:12.000Z",
           "focus": true
+        },
+        {
+          "title": "Ian Dunn: Softwood Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IX09NZ05oWjRIOHFtQ0pHZVpVa2F0NXpYeWdkUWZXWHRGNjhIVktxN1NKOXhLUExHMmVydGR3NHFJcEVDZmJ6OG90UkJsYXU0NF9OY2tOYV9yZw?oc=5",
+          "source": "CBC",
+          "date": "2026-12-21T08:00:00.000Z"
+        },
+        {
+          "title": "Lumber Tariff Hangs Over Carney\u2019s \u2018Almost There\u2019 Deal With Trump",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NGtNWDkyQ25HVDQ2VEM3Qm5NNGN3Y2o4X1dJdnV4eVExYVFHWXlnWnRYb290VnV4YzhpSzJ3bTM4c0pNTUFzWEloY3RkbEdCVTRta2hPZ0RuTzFlejFmcnlpVnlUaWZuN1VF?oc=5",
+          "source": "Wood Central",
+          "date": "2026-12-20T17:18:31.000Z"
+        },
+        {
+          "title": "GreenFirst Forest Products Stock Slips as Lumber Market Weakness and Profitability Concerns Intensify",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUzlJTkg1ZTFLSHVmb1lEY1NaejdtMTF4UndFYW5xNWg5WXowR3lGVktkMVlPamFqaGlqXzJNYk1aaXVkVGJiWGVMajVGWXBRQ0xZWGtvcnd1T3FzdkRtR2FKZFlPVU04WGxUamJxZGlQQkFuZHNxRTlMM2pPTTlrUVN4WHVqVGlfcVZSRnVnU1VlNFdzbFJTUmlVaTRuWHdJX1F0aGZ2STFONmQ5ZlVxdER6eVFzU2hXNzFlZGlhSm5rbXhYNFM4REpwZG9nSGJlZkhZ?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-18T13:09:00.000Z"
+        },
+        {
+          "title": "WTO Panel Issues Mixed Decision In Softwood Lumber Dispute; Upholds US \"Zeroing\" Methodology",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQk1VQmt1TTVlTmVRRXJpX1ZLY1J5Zml3X3ZHcHdPTEUxczdQck5ZUjM2bU9KTjh1VXF1U2pJby05MmkycWMyTmh3MWVKbFQxUVhkbzJ0a24xb0tudVFaMjdDOF9xQndhTl9SdXNQZFloOGxxSUNVTWQzVkJDbG04Y2ZaYk9ra2VldDVoakZ2X1B2Z0lZZ1BfUWFKQmhMRE50ODdrYWk0am5kM3ZFcVRYM1FhZnh6SzJHQWJCeEs5dU9mcHAtWWoxbXgwT1B3S1J4MktuUWd1eFlGVWlMZnRKV0JvRnJGMVVYaE5kWElqSm41dw?oc=5",
+          "source": "Legal 500",
+          "date": "2026-12-18T04:03:01.000Z"
+        },
+        {
+          "title": "US trade court denies government bid to dismiss softwood lumber challenge",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0MyUGtOSnFxcXNGOWhZWnV1eVUwRWhiY1ZfTHdRMHViYm9yeDNZSkVpYXduNWowdS1LeFZCN3FVYmRPVnFPU3lIdWVieG9MVzRJV0s3TEp3TEdZa2RRT213aUk5WGFjOVNQZmF6OGtBOWp3LWVwZlA0TVFfV3dHQUVJZFpXbFdDT2c3dVFfNnpZMFVQSXBfRmVRdTFMXzQzRk9MaldBUWtnWnVIa3B0WTlDRnRzaDTSAVpBVV95cUxNbzRTNTJLeUZJYWVYbGFINUFsN29uT1NtLTdqX0ZwSGN3NUJDbHQwRldobDVjYXhLVHE2dVVYUjMybFJ0dnVUaUt3cURQcnlRVmFUVWNNMl91enc?oc=5",
+          "source": "MLex",
+          "date": "2026-12-17T21:51:25.000Z"
+        },
+        {
+          "title": "Why TSX:GFP sank on the TSX as lumber prices stalled and softwood duties kept biting",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc0p3bHA1dWp2TEJGdGFaX19jbEhTTUVNWGtGRXYxV3k5alVJRzEzOXJtM2JtMVM5b015b21nRVFZNkdBTHdWbUZURUZVNEI2YUxBSzkyNG9temhZQXNzTC00dVF0YXFNLU56bnhLNGlIdV9QSGczWHRURWRsWDZiUUFjLW9ZTVJfeFB0N0d3Q29jTmdPY29nR08yeWVVaW5Sb0VwcTVSRzdNVG84UnlhX3pvck5sVTZXNXNr?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-16T08:39:00.000Z"
+        },
+        {
+          "title": "The biology, physics and politics behind the fraught label on some of NH\u2019s softwood lumber",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWVqWURDblZza29lelppRmt4cHFLMnhPSHlYQ0U5Y09WSWIwNmljLU9JWnBKTHFhdVFLWDdCUTRxUDI5bVdKXzItRkNGOXlVd2RpUU5HOUVBUFQ5SXZxT1hPaU1ZY2pkLWZmcjhIRURfY25kUVNMQlZrZVNkOWVYN09KekVZUVppUHBoXzhOdjZtaWcxNDZOU3RtYjhtM3NTZlFfUVNwZXJrZ0djMHl6WXdpZ2pkTlRqWlJDMGZaYVIwTkdKenI0cVBaZG5WZw?oc=5",
+          "source": "New Hampshire Bulletin",
+          "date": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "title": "Sawmill Output Steady in the Second Quarter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd1pqMjJKYXhjcGdsOEVZUUliNG8yMDlzS1ktUVFDc0lqcko2UGN0MXh2UGFXSDZMcUtEMHBUdnNWRzE4UHAxcHNNOHRXYTJzT0o0OUhlTU9UWlpDN3V2UEZWcEtWVWkwbmZfTXhwbnFWQUhPcVZtUi1HdFkzbWY5V0o1UQ?oc=5",
+          "source": "Eye On Housing",
+          "date": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "title": "Sweden's softwood lumber exports edge up 0.8% in third quarter as prices fall 2.6%",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTG9zaW10MDNqOHF6Nm9yODN6dE9ZY1lQdGRocFotTl9tbU5OSU1SNGJNYlR0VjJXZFRELWdTNDByQTQ3VGNQaGd5cnZxWDd1VE1na1hUeU1jYk9IMExfQ2VlY3VfT1FZdWtTSmIwaTNhUlNEeERRcWVMNFhMT1BlNVJJVm1xVlUzWVVrWDl2V0VwQTN5Q3k4QTVZTVR3MW43RHVHNVZnUzJPQl9HSV9sMTFhemZ4QlNmZTRZ?oc=5",
+          "source": "Lesprom Network",
+          "date": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "title": "Madison's Lumber Prices now informs analysis on Vosik",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXJ6d0VUSkJTbVV6U1k3anUwbS1iMW1uSHJDa2dJTWc0cW85Z3gyT2g4dlVmSUMtMi03c3pleXhrWERQMUdmbWMtVjM5bEZZSHFfT2VmUU9PVmV6NUZlOWlZNHJHSTJPWm9aSGV5b0pxb3FxcWFyUGFvbkRTN3ZMZWRmalBpMWM?oc=5",
+          "source": "Yahoo Finance",
+          "date": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "title": "US softwood lumber producer prices fall 5.6% in November, a fourth monthly decline",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSWdlbEM1S3pZdENrZ0l5cmNNdDhZTF81NXp0TmRKNDFQTHRHdGxubnp4Nm1lWFJmb0pCTzI3ZjZyZnhrSlRfSmN5Mll1eUFyVlFla0JSUi01M2s4eGVuREZZanB0T3BlMVlnM3RjSlJlQ29QVVNzc3BkYVlPMDA?oc=5",
+          "source": "Fordaq",
+          "date": "2026-12-15T19:23:04.000Z"
         }
       ]
     },
@@ -16096,11 +16216,11 @@
     ]
   },
   "fires": {
-    "asOf": "2026-12-28T04:35:36.406Z",
+    "asOf": "2026-12-28T15:25:06.199Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 58,
-    "count": 58,
+    "total": 105,
+    "count": 105,
     "capped": false,
     "fields": [
       "lat",
@@ -16158,6 +16278,12 @@
         0
       ],
       [
+        57.011,
+        -111.49,
+        18,
+        0
+      ],
+      [
         54.675,
         -118.652,
         17,
@@ -16194,6 +16320,12 @@
         0
       ],
       [
+        57.005,
+        -111.481,
+        10,
+        0
+      ],
+      [
         51.603,
         -119.825,
         10,
@@ -16212,9 +16344,39 @@
         0
       ],
       [
+        42.685,
+        -111.594,
+        9,
+        0
+      ],
+      [
+        42.689,
+        -111.592,
+        9,
+        0
+      ],
+      [
         55.397,
         -117.722,
         8,
+        0
+      ],
+      [
+        41.642,
+        -87.14,
+        8,
+        0
+      ],
+      [
+        56.399,
+        -110.941,
+        7,
+        0
+      ],
+      [
+        54.774,
+        -112.11,
+        7,
         0
       ],
       [
@@ -16224,9 +16386,27 @@
         0
       ],
       [
+        54.78,
+        -112.121,
+        6,
+        0
+      ],
+      [
+        54.781,
+        -112.126,
+        6,
+        0
+      ],
+      [
         46.491,
         -81.033,
         6,
+        0
+      ],
+      [
+        54.773,
+        -112.125,
+        5,
         0
       ],
       [
@@ -16242,9 +16422,27 @@
         0
       ],
       [
+        41.637,
+        -87.132,
+        5,
+        0
+      ],
+      [
         45.113,
         -95.914,
         5,
+        0
+      ],
+      [
+        57.041,
+        -111.644,
+        4,
+        0
+      ],
+      [
+        41.642,
+        -87.147,
+        4,
         0
       ],
       [
@@ -16256,6 +16454,12 @@
       [
         56.146,
         -120.669,
+        4,
+        0
+      ],
+      [
+        41.367,
+        -84.921,
         4,
         0
       ],
@@ -16284,6 +16488,18 @@
         0
       ],
       [
+        41.618,
+        -87.337,
+        3,
+        0
+      ],
+      [
+        41.686,
+        -87.426,
+        3,
+        0
+      ],
+      [
         41.682,
         -87.425,
         3,
@@ -16292,6 +16508,24 @@
       [
         50.29,
         -120.805,
+        3,
+        0
+      ],
+      [
+        55.398,
+        -117.75,
+        3,
+        0
+      ],
+      [
+        41.684,
+        -87.42,
+        3,
+        0
+      ],
+      [
+        42.686,
+        -111.596,
         3,
         0
       ],
@@ -16314,6 +16548,12 @@
         0
       ],
       [
+        54.158,
+        -108.284,
+        3,
+        0
+      ],
+      [
         44.154,
         -88.09,
         3,
@@ -16326,14 +16566,74 @@
         0
       ],
       [
+        41.181,
+        -87.86,
+        3,
+        0
+      ],
+      [
+        41.646,
+        -87.141,
+        2,
+        0
+      ],
+      [
+        41.624,
+        -87.35,
+        2,
+        0
+      ],
+      [
+        42.284,
+        -83.112,
+        2,
+        0
+      ],
+      [
+        45.074,
+        -83.408,
+        2,
+        0
+      ],
+      [
+        41.641,
+        -87.411,
+        2,
+        0
+      ],
+      [
         42.223,
         -96.7,
         2,
         0
       ],
       [
-        41.179,
-        -87.855,
+        41.567,
+        -84.055,
+        2,
+        0
+      ],
+      [
+        41.571,
+        -84.048,
+        2,
+        0
+      ],
+      [
+        41.57,
+        -84.044,
+        2,
+        0
+      ],
+      [
+        42.559,
+        -84.6,
+        2,
+        0
+      ],
+      [
+        42.559,
+        -84.605,
         2,
         0
       ],
@@ -16350,8 +16650,38 @@
         0
       ],
       [
+        41.685,
+        -87.422,
+        2,
+        0
+      ],
+      [
+        41.123,
+        -85.356,
+        2,
+        0
+      ],
+      [
+        48.377,
+        -99.953,
+        2,
+        0
+      ],
+      [
         55.074,
         -116.553,
+        2,
+        0
+      ],
+      [
+        45.071,
+        -83.403,
+        2,
+        0
+      ],
+      [
+        41.469,
+        -83.364,
         2,
         0
       ],
@@ -16362,20 +16692,32 @@
         0
       ],
       [
+        42.01,
+        -84.688,
+        2,
+        0
+      ],
+      [
         45.839,
         -73.251,
         2,
         0
       ],
       [
-        45.072,
-        -83.404,
-        2,
+        41.478,
+        -90.832,
+        1,
         0
       ],
       [
-        41.478,
-        -90.832,
+        41.122,
+        -85.352,
+        1,
+        0
+      ],
+      [
+        41.368,
+        -84.925,
         1,
         0
       ],
@@ -16422,6 +16764,18 @@
         0
       ],
       [
+        42.284,
+        -83.118,
+        1,
+        0
+      ],
+      [
+        41.343,
+        -88.099,
+        1,
+        0
+      ],
+      [
         48.887,
         -122.736,
         1,
@@ -16434,8 +16788,32 @@
         0
       ],
       [
+        47.473,
+        -103.214,
+        1,
+        0
+      ],
+      [
         41.461,
         -83.369,
+        1,
+        0
+      ],
+      [
+        47.299,
+        -103.049,
+        1,
+        0
+      ],
+      [
+        48.834,
+        -103.005,
+        1,
+        0
+      ],
+      [
+        56.682,
+        -113.945,
         1,
         0
       ],
@@ -16452,8 +16830,32 @@
         0
       ],
       [
+        47.444,
+        -103.075,
+        0,
+        0
+      ],
+      [
+        42.307,
+        -83.156,
+        0,
+        0
+      ],
+      [
+        47.461,
+        -103.172,
+        0,
+        0
+      ],
+      [
         46.44,
         -87.65,
+        0,
+        0
+      ],
+      [
+        54.825,
+        -115.119,
         0,
         0
       ]
