@@ -2589,8 +2589,32 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2026-12-29T01:37:15.867Z",
+      "fetchedAt": "2026-12-29T14:26:33.040Z",
       "items": [
+        {
+          "title": "North America Softwood Lumber Market Projection: 2027",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWs2N2RQTFp0cnVidUZnQThnNDVmRktDbW1EWG04NzV5ZlJsUDJ4bEFnd3FCTWtfYzV5MmFoWkhzelBwUHZYN1N1eHp4SjZtX0VZZEU4NVJpbzZ2VDZzRTlzT2h4MkkwOUxUOXpWUnRuZ1J6a1VGVGl1QUI3MVI4eGUyRW40enNReVVBR1loUEl3RTQwZDJjdUtoRU9xOWNqVFVWUGNnYTI?oc=5",
+          "source": "PR Newswire Canada",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "title": "North America Softwood Lumber Market Review: 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMEZjam9aTGpKVERTdFpsbFAyaEdsbkEzcVNTM3l4bEF5QU52R1UzNjYwc1doTVZaLWdDWjFwbElNb0pXdzZGMXNwM2ZobjdTRjNfOWQtRkczYmVvOXZsNC1RS2phWGFOU3ZkLTloZGpBSkx0U0tYQ29INXJITU1RbTFMVW04X3JfZTVHRW83cjAtRHdiYWVqUFRydXU2VFVjZUNj?oc=5",
+          "source": "PR Newswire Canada",
+          "date": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "title": "GreenFirst Forest Products Posts a Notable Gain with Lumber Market Outlook in View",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmk1Yk83SVVvUGRFLXZNMWJvcTdlSzBiMFdPYXB4U2JBY2dMZk5BNzlRSFU1aDRWdmNicWhub2d5TmtPZ1FuSnNCWmxiZWI3ME1yRVVuYXJDb2tSNmtZempXSDRwT2lNT2JkbFkzN2hoRmNzODJRTS1MOUs1NEp0WGFKemI0QWJybzdVTEVmTXJ1bkE1LWhrUzFSRXQwZWFxcHNCTzVUOHNTRWtqMXhTU0lrX1JlNXRxM0E?oc=5",
+          "source": "kalkine.ca",
+          "date": "2026-12-29T10:25:00.000Z"
+        },
+        {
+          "title": "Canfor Announces Agreement To Sell Georgia Sawmills",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaEc4a1hJWWRxQjhkR0xZZVdaTTNWbGQ1TFF3T1RvcHZSLWNkV01hM2VOalZRN1ljTEI0Q1J3T2MwNnlqQ3JEOVYxdTI5V2dEdzlLazVhMFdVT0hfZDBiZkViRF9CMmVyQVJ1SjJlTjA5T3hIazNRSzdmTEl5MDJEaWpnTGdHUEVBb0VfUVYzUk5LOWp0Y3c?oc=5",
+          "source": "Canadian Biomass Magazine",
+          "date": "2026-12-28T16:30:21.000Z"
+        },
         {
           "title": "Canfor Closes Northwood Pulp Mill, Cuts NBSK Capacity",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWDk3bDhEaW9tSjhSSzdmSWhiWGg0TG1fS0hPd1BCdEdmOFdKTEo5Q245YzFjNGxUQnRrNTdQbTNtSVIwWl90NDhWbDNaSXFYdi1WMmFYVFVRdF9aaEhJeXlPVkNlajU4bTM1c092TUM0ZXBRaFJfWXRIWU05SS1IbTF3Z2Q?oc=5",
@@ -2620,6 +2644,12 @@ window.LUMBER_DATA = {
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PcHZlZVNfSUtlVktRMWxpcHhoekdCS2xSOXV1UlMzVHVLZ3FYQmE0bDhXVV8tRENPVi1ZelJCUllscGhyU0RQWWhicUV5SHF6Z0FBc3BlUVdiemQyUUZxQmFuUF8?oc=5",
           "source": "Yahoo Finance UK",
           "date": "2026-12-28T02:39:37.000Z"
+        },
+        {
+          "title": "Lumber Prices are TANKING will Homes FINALLY be Affordable Again?",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdEVMS2duN205VmZjRndzUExfX3JZSmVMSGJURjhkQnB2QW0zUXZ6Nk9PdER0R2pUWmx2dlZfYTdRa0RQcFJJTW5rdjF4dmFlZVZsVUdXb1U1bFVEQlNxQk1mZ0Fnam5tR253aWlaNW9hbkJ1RWxJU3ZpdG44MUhqWEZCOEFSYzFOZ3loRjlrXy1ERmxfbmh4MFlOcDNzRWlIcVNrZDFrT29ET0sxcGV1cEhjT1ptQkJYYjlNREROZHV0a2IyNUE?oc=5",
+          "source": "NewsBreak: Local News & Alerts",
+          "date": "2026-12-27T22:35:03.000Z"
         },
         {
           "title": "Lumber futures edge up 0.6% in quiet week",
@@ -2664,112 +2694,92 @@ window.LUMBER_DATA = {
           "date": "2026-12-24T08:00:00.000Z"
         },
         {
-          "title": "Canfor agrees to sell 250,000 m\u00b3 of Prince George tenure to Carrier Lumber for $20 million",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BVEJwTGZ5MU5CNWIzLUcwQWlNREFGdTZYVGhDRTZrdGRtOGZSSTVNT3NNa1hZWXRxMUxmQ1JOZmpjNmZzOGkydE1zeU83SDNDWVJsZWxud3Q2ZjlnaWRybnBnRGNzcG9tUnZoMXpGamtBZG5MdjhN?oc=5",
-          "source": "Fordaq",
-          "date": "2026-12-24T03:08:19.000Z"
-        },
-        {
           "title": "Canfor selling logging rights in Prince George to family- and First Nation-owned operations",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNjliNXdDMndhLW1nVEM3R0U0YTAxQndaRmdhbE82VE9rVDF2emNIYmY0LVZxdFJxaVlWVDRQeGxGZnJtMk9Ccl9yOVFrdmFpYjNkaW9qbVZwV2RnYW1wUTRIQThMOHZTUXFlS29EOHBieUxNQVl2VG5RLVlDRXNfdEtaLWZ0ekJhQmYtcGY2TVlKQWh0RHA3OFVzWmpfTVk1?oc=5",
           "source": "CBC",
           "date": "2026-12-24T00:10:35.000Z"
         },
         {
-          "title": "Has Weyerhaeuser (WY) Fallen Far Enough to Justify Its Price?",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMUFzbGRPNDZsOUc1U0E1MWN4MjFKcWE0SWUzZnJEaUxYY1gxUmY5a0pJWFhJdVdVbXoxYnRMNHp6VHN2ZGhlR2xoUkppQVRnaFh3S1JmRDNmU19haUNfTkY5VXBrSm9yQm5ETTZQMi16aWZUVVBSV3dXTzhxdmRjMkdFaGs3d25QMXlMeGM4MklmaFU5QkpMckdKMnh3cG5yWDlQdjVjV19PdkN2eFA1Ml9FYkx3ZzBPU0JaY3RNOEhKVnZHT1pj0gHMAUFVX3lxTE9SaGNfZXhzeS1fRl94WUd6RlVZSmliM0xHejA4T1VLVUlNbnRnTWJPQW9IN1A5VVdWd1NHdG9hU0V6djhCWVRKNUFFZEI5S3VOZ0h4Q1dQSmxnWTB2UlF1Vm5ZeC0tWVhfbDZOLWxiRFE1TFVQcVB3dWYwUVFJd2NKd2ZsZi1VM3JDRHd4cU4zX3NxOFlkWWxFVThPRzRvWkV3RW4yTGZzblVQQ1hxbS0wazhBeTFPTjlEeXBlR0pjSzFVdGh4WmtoN1lvTA?oc=5",
-          "source": "Simply Wall St",
-          "date": "2026-12-23T21:11:13.000Z"
+          "title": "Group purchases idled sawmills in Nairn Centre, Gogama",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzEycVEtalZiVTRxT2gzc2FsWkNyQVNsNHVKRVNYdjJRWnhhckdFbkREaFlPQldZSE1MejRaUlMwVmN6eVY2RmMzTmpzSUxzbE45dTVHV0FTbjBqZUd2WjFBSTIwbTZ2SFh0UF9XazBMUXlUR2txU2RJcFFWZEM1R1NWeU5kSGRhYTZyaWhLaEl5Q2ZkNTlJRVphY3lzai10TS1IcA?oc=5",
+          "source": "CTV News",
+          "date": "2026-12-23T23:05:00.000Z"
         },
         {
-          "title": "Canfor to sell a portion of forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVNXcktaSENmaW9BU0FmZTBscmpaQTBURWtWcXhlMGdweE53Mm5NMXlfX2RWWWZXZWlxYTNVcTNxM2hsUGpWLWxNTnV6Wjd3VmVNeDNCZ0tOM2ZGeFhiREhZblVHLVdQcUxJR0dWaTd3Ul9wVkluaE9FX3hCUWpjU2ZGQWFTN0VxUjRYbm85T05fendfeEpzd3BhOTAxT25EQXlEUi1Zb3g?oc=5",
-          "source": "Castanet",
-          "date": "2026-12-23T19:25:00.000Z"
+          "title": "Canfor Announces Agreement to Sell Forest Tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUHJsZ2Y2TlMyN0hoUGNQX3pEN0JWZDJzNjZ1UGkyTkwzNGg1TWprT0JnUklLUzFjbTI1bHE3bF9uWEkyb2RveHRicFF1RkE3V2VBREZwNnFxQ0tYM3JYcGpLMTdjbXA3ajJOcnJnZldjRFVlZWxyVUVsYnp5RC1VWVVmNkNuSFJrM0xwQVRwNlNGZGd4OEhFTGh4TXNvTjhJSnNtQm9oQUhGS2dSdV8wTzd3?oc=5",
+          "source": "Red Book Lumber Data",
+          "date": "2026-12-23T22:05:07.000Z"
         },
         {
-          "title": "CANFOR SELLS FOREST TENURE",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueU5kWHA0WWFmU0pVTG1JOWNQcVpVSlR3dVk3MWxMMlBpNVRHbjNMVDNPVmZSRVNYNWRodmJUVF9JRWpaam1JQW5yalJLQVRRRUNJMHI5TENyX3JFTmhKRDFmd2lpZ3RfVWJYeTFB?oc=5",
-          "source": "Building Products Digest",
-          "date": "2026-12-23T19:12:32.000Z"
+          "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
+          "url": "https://getfea.com/lumber/interfor-to-sell-two-idled-ontario-sawmills-to-bmi-group",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T23:12:55.000Z",
+          "focus": true
         },
         {
-          "title": "Carrier Lumber purchasing forest tenure from Canfor",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLW9fYWFEQkcyTWhzZkI1cHVvTXJxYzJBR1lMWXpCQXdzd04zUFRoVzBXRGUzVERYdER1UTlxRWdQN2NwdGFIaUp1ZmhOR0d6eEVueGdESHl5UExQbWNFblMwWFNreGs3S3RFQXBzTU9SU0pfbGZLemE2RkRiWmdIYkNfRDEzSTU5NzFpTjlkWjBSalJVbE9XcFZIb0ZKcHlJQ1M2SFd1Vm45cDQ?oc=5",
-          "source": "Prince George Citizen",
-          "date": "2026-12-23T18:17:25.000Z"
+          "title": "US Existing-Home Prices Fall for First Time Since July 2025",
+          "url": "https://getfea.com/end-use/us-existing-home-prices-fall-for-first-time-since-july-2025",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:55:29.000Z",
+          "focus": true
         },
         {
-          "title": "Canfor announces $20-million deal to sell forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTUyMkt5WUQ3U3MwRklFNzd3bDFIbUdXNkxRUlNIbEpiMXJ5YTI1QmgySUV6a25OZUNjZFlzTjB4Q2J5OUc0Z3NfU3ZaRzZqSWg2LVgxd0ZGQUJRTER1ckxDNGtKbS02NlEwTkFHSXl4TE4xcU13cTJ2REs2QzJNcHBBZjVvNmFxcVJDMUZyemJMN2NjaEhwN1gxUWdGeENxNHVRWHQ1RHQ?oc=5",
-          "source": "CKPG Today",
-          "date": "2026-12-23T17:52:00.000Z"
+          "title": "US Forest Service to Begin Post-Fire Salvage and Recovery Work in Montana",
+          "url": "https://getfea.com/timber/us-forest-service-to-begin-post-fire-salvage-and-recovery-work-in-montana",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:38:40.000Z",
+          "focus": true
         },
         {
-          "title": "U.S. softwood lumber imports headed for lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbDdid0tkMTBuN1JoZFBlVGlJZ0c4cjdtalNnU09FOXBVaENuWHZ4M0FYeG4tRWxoYkJldk1JSlJyS2Z2VXNfeDNTOU5MZjJmM0c2WEZpRmJCNkNPS0RJVkNTVXVsbkJMRFd0VlVwdS1URmc3T0RUb3NGZi1pSnN0MHFUTHBweURtdFZCTEhpREU4RHVMckRlVHZGNGxKVi1WTEdXRjVNRFNfU0FSRGc?oc=5",
-          "source": "InteriorDaily",
-          "date": "2026-12-23T16:51:48.000Z"
+          "title": "US Mortgage Application Payment Index Falls in November",
+          "url": "https://getfea.com/end-use/us-mortgage-application-payment-index-falls-in-november",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:36:21.000Z",
+          "focus": true
         },
         {
-          "title": "Texas Takes Back Lumber Import Crown as Washington State Slumps",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bTQySXhPVFFKVkJFM1FHUG1iS3VTVWt6Wnl3N1hlQ2ZuTlJqd29YXy05dFdQalZfNXB5dWljakFVc2U2ODlaMVdsUUdPWGhZdV9kQ2EyR0lFN0pUbmpSQnN4RFl3TkFzcFdxbw?oc=5",
-          "source": "Wood Central",
-          "date": "2026-12-23T15:34:36.000Z"
+          "title": "Canadian Rail Freight Volume Rises in October",
+          "url": "https://getfea.com/transportation/canadian-rail-freight-volume-rises-in-october",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:32:45.000Z",
+          "focus": true
         },
         {
-          "title": "Canfor agrees to sell forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckt1X0J5NmxwVGpRUTJYeGVZQnRqMERkQkZaR0ViOVZ2T2tjUlEzcHRkSzh0Y25yQlpyQnRFMkRkeUJDelM2UmpkbENDQVYybVBHb2VCYzN2T01CODROUm8tcnc5bURtaWt6Y1R4WVc4cnRmaWFhV3B1QXJNbTFuNkNhdmlTeEZuUkFmVWFhaU5iYU1zbXJ2N1J1MUNUUlJNa0c0?oc=5",
-          "source": "Woodworking Network",
-          "date": "2026-12-23T15:18:04.000Z"
+          "title": "The Conference Board US Consumer Confidence Index Falls in December",
+          "url": "https://getfea.com/end-use/the-conference-board-us-consumer-confidence-index-falls-in-december-2",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:29:32.000Z",
+          "focus": true
         },
         {
-          "title": "Canfor gets rid of more forest tenure in PG, reaches deal with Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU2NLbG5yV2RPRFU1VmpsX1VBY25EMjBxdmhZWllBSTVUNjJKQTdleVNQaFJTN09fNUlRZVlNN2dJUjFFT0p0MEpQR1dYT3lUTlZScGh1Tm1CYU9uSHhjejVkbmRuWUJtMmxVb3g0SGpKQ0FkR0lRVFgwSHp4Y19qVnRQUlE5dnRMdXIteFl4UV90NlIxY2paRWpuSnNIZEhnVUZrLTdkUXBxQk9oU296c2g4NmtVbjMydHdnOThnb01xa0t6UGJOZUdRT1I?oc=5",
-          "source": "My Prince George Now",
-          "date": "2026-12-23T14:23:46.000Z"
+          "title": "Heinzel Group to Indefinitely Halt Production at Pulp Mill in Estonia",
+          "url": "https://getfea.com/international-markets/heinzel-group-to-indefinitely-halt-production-at-pulp-mill-in-estonia",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-22T22:15:35.000Z",
+          "focus": true
         },
         {
-          "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOG5UN1JWck92VDBQWUVUSUtMVm1oT2F0Yk9YZzVLTklqclVxcVBqVF9EWXdPNmhUYy1uWkQ2MlA5aU83SnNta0pEMUh0TjZISDVVY1NOcmJZVHFKa0xhNFF6WUg1cFpwUlpJWmV3cDFvaVRsQjdPNnFyWWNtR0FHWVlWS1pVaE5NYmpUeWhWVGg4ZXFwVERNcHdBMk14a2NZQmlSTEd2YzBFeW1XZ0VXVGFsZThmdXBkOXdDbmxUOHZERHdFc1dxaDZmRzdHeC15cnotR1R4UdIB3AFBVV95cUxQbGdSNjRWZzZpdkdiWElYQ1l5Smc2amM2TEIxd1lKbGhUNjBPMVJQQjdBUGM3LUwxMFduODJCaHFIQmc0UzNGdndUR1M3LVRiV3JTNk1UdU1tTk1yTnlkaDF0OENfQ1ZZOThiVjR0bUNOZHJtMURFZlJqX05UcVN3MWx5Ui12TGl0ZkZEQ3gydUZmLXRMUVA4TDRpVjI4bEFZclVGWEFoN0RjWFZIcU1VODVDQlR0RzlELThSWjdfS0xSU0V2WEZvbWRBZmpuckxNck5PTXhwUTNpVE53?oc=5",
-          "source": "The Manila Times",
-          "date": "2026-12-23T14:06:50.000Z"
+          "title": "US New-Home Purchase Mortgage Applications Drop in November",
+          "url": "https://getfea.com/end-use/us-new-home-purchase-mortgage-applications-drop-in-november",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-21T23:11:29.000Z",
+          "focus": true
         },
         {
-          "title": "Canfor sells BC forest tenure to Carrier Lumber for $20M",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHN1Ym50R1hmaEI3TFdWaWoyeE10QVZvZlkyU0hURFNhRzBrRmp5N1ZKRUZJX0hEVUlkVUdRZFJRdXA3Ql9TLWhjX2Zpc0Z4WnIzU3d2d2pOdF9vNnE0ZjEzMjc4bWZSTEdvOFpRRFhzWHo4Qll2ck9NX3M3OUxubHE3RWhjeDhjWjl3ZFFST25ZODh3SFczVTh5OG9Nd0RRVFlFQlYxbV82ZU5WMTZmRVBKcFRDOWc?oc=5",
-          "source": "Investing.com UK",
-          "date": "2026-12-23T14:06:00.000Z"
+          "title": "BC Explores Forestry Regulatory Changes to Improve Fiber Supply",
+          "url": "https://getfea.com/timber/bc-explores-forestry-regulatory-changes-to-improve-fiber-supply",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-21T23:08:41.000Z",
+          "focus": true
         },
         {
-          "title": "Louisiana Pacific (LPX) Stock Looks About Right Following Its 17% Slide",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjdtOEtuXzc2X2dIZ00tVzdqcW5TVWgwSHZWVXpRbC1oNm5iS2czN3Naa3hLTEVUX0hjLS1BRDNBZ2lMb2tXYkwtWE1HRVlCV3FpSFlKRVIwdmRyak5kay1aYjZPY1VJR0RxLWYzdWsyY09kRFdXZDZZdUZtb3N5eUhBNW8wNWVMdkZjeHBTcVZIREFVeGh4dzkzVHYyM1E?oc=5",
-          "source": "Yahoo Finance",
-          "date": "2026-12-23T06:10:00.000Z"
-        },
-        {
-          "title": "Canfor Announces Agreement To Sell Georgia Sawmills",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDV2Q2pTMXJKbUFfc0VKXy1QS1haejVMdjV3NmtsbHV4NElFa3FPU0ZMTXN4cFI2a1ZqTEx0MnRRVDM0SzZnWkJPT1NMc3FtbUFUSWVNa3Q3NWZ1c3R5dGxrVjF2N0NrdlpINGRaN1NWQnVYYy1iQnRtS0U1SWNEenVselgxLVU?oc=5",
-          "source": "Wood Business",
-          "date": "2026-12-22T16:11:41.000Z"
-        },
-        {
-          "title": "Lumber Prices Face Housing Headwinds as West Fraser Timber (NYSE:WFG) Curtails Capacity",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZC1ZZDZaSjdOV0VpOGJIZ0hDQ1ZIM041MEVUZm9aZm84UHRHTW5rT25qZ1ZMdzVNaXp1dEl2TVRUcUhUcWY0di04ZGxtWVRUZWdaZ0gyN2xIQWd5Y0UwZTVsMjZTZGdkUkxOUGZoY0RGbkNRRVZxRXdoNzNMTUwxNGZVVmRxXzlnanRhbm1OV2xPQjFJRDVXU21RcHZVakdaZkZtU3ZvbFVxdzZCVXNZdjlIQTlrQjM3STBqVnFrUUN3Zw?oc=5",
-          "source": "Kalkine",
-          "date": "2026-12-22T05:29:00.000Z"
-        },
-        {
-          "title": "Northwood Pulp Mill was 'like home' for hundreds of workers. Now they're saying goodbye",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUmkwNWJQazZNQUM0anlKUHNfYTZfU0JCdzNPOURjSDJPb3l5VkhpM2lsd3BwcE91eHB1djZUNXFPdllseDl6cTJtODF4N2ZDQWFjNTc3a3ZhdGFQbW0wRFdKOUtKWUlxQkJHRlVZU25BTWVvOHp6TnBkSXFxaVdlSndpdU5UZUxBaEp1T2hkV2kyYzJOcm1Bc1NFQkhZZ1pMdXphd2dUa2pDejRsdk5Ib0t4cjJ3ZWxvbGkxU29TR3lCN1BqTl9zMkkyTG01TDduRVFkOHhIN0htQQ?oc=5",
-          "source": "CBC",
-          "date": "2026-12-21T13:04:12.000Z"
-        },
-        {
-          "title": "U.S. softwood lumber imports falling to lowest level since 2013",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPODlHNVBKSDAxVWxPZ3NzbTFLZUt0MFZQSGpXcUNacE13dEFxWVFvWlNrbkhqYnZSQ3JGMzVtdXc0MDY4aUpFUkJ4RGFtNDhlejFQQ1pXR1d5WDNaOXFCay1WSnh6ZUhCeXAxMzl1aUJUc3BaNUNqeTJZLWxUUGw3My04N2JZTjBYOV9Lb29teTVST0prSzk2STgxbV82cTVsaEp6QWRkNmdGRFdNd2hZ?oc=5",
-          "source": "NWONewsWatch.com",
-          "date": "2026-12-20T21:00:00.000Z"
+          "title": "Fire Destroys Junction Lumber Products Sawmill in Bathurst, NB",
+          "url": "https://getfea.com/mill-capacity-changes/fire-destroys-junction-lumber-products-sawmill-in-bathurst-nb",
+          "source": "Forest Economic Advisors",
+          "date": "2026-12-21T23:06:12.000Z",
+          "focus": true
         }
       ]
     },
@@ -16207,11 +16217,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2026-12-29T01:37:17.536Z",
+    "asOf": "2026-12-29T14:26:40.026Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 122,
-    "count": 122,
+    "total": 165,
+    "count": 165,
     "capped": false,
     "fields": [
       "lat",
@@ -16239,14 +16249,8 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        54.977,
-        -118.636,
-        55,
-        0
-      ],
-      [
-        54.938,
-        -118.658,
+        54.939,
+        -118.657,
         33,
         0
       ],
@@ -16258,7 +16262,7 @@ window.LUMBER_DATA = {
       ],
       [
         55.398,
-        -117.757,
+        -117.755,
         32,
         0
       ],
@@ -16461,6 +16465,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        55.465,
+        -117.685,
+        7,
+        0
+      ],
+      [
         46.915,
         -98.361,
         7,
@@ -16479,6 +16489,18 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        55.413,
+        -117.748,
+        7,
+        0
+      ],
+      [
+        55.416,
+        -117.747,
+        7,
+        0
+      ],
+      [
         41.67,
         -87.462,
         6,
@@ -16493,6 +16515,18 @@ window.LUMBER_DATA = {
       [
         53.27,
         -115.442,
+        6,
+        0
+      ],
+      [
+        55.465,
+        -117.677,
+        6,
+        0
+      ],
+      [
+        41.462,
+        -81.676,
         6,
         0
       ],
@@ -16527,8 +16561,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.567,
+        -84.046,
+        5,
+        0
+      ],
+      [
         46.735,
         -94.881,
+        5,
+        0
+      ],
+      [
+        58.577,
+        -116.879,
         5,
         0
       ],
@@ -16563,8 +16609,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        55.412,
+        -117.74,
+        5,
+        0
+      ],
+      [
         41.12,
         -85.351,
+        5,
+        0
+      ],
+      [
+        58.577,
+        -116.887,
         5,
         0
       ],
@@ -16583,6 +16641,12 @@ window.LUMBER_DATA = {
       [
         57.041,
         -111.644,
+        4,
+        0
+      ],
+      [
+        47.959,
+        -115.341,
         4,
         0
       ],
@@ -16641,6 +16705,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.926,
+        -83.471,
+        4,
+        0
+      ],
+      [
         41.618,
         -87.337,
         3,
@@ -16671,14 +16741,32 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.466,
+        -81.674,
+        3,
+        0
+      ],
+      [
         55.398,
         -117.75,
         3,
         0
       ],
       [
+        41.57,
+        -84.057,
+        3,
+        0
+      ],
+      [
         47.107,
         -91.762,
+        3,
+        0
+      ],
+      [
+        41.451,
+        -81.68,
         3,
         0
       ],
@@ -16701,20 +16789,20 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        45.076,
+        -83.413,
+        3,
+        0
+      ],
+      [
         44.102,
         -107.531,
         3,
         0
       ],
       [
-        55.267,
-        -118.403,
-        3,
-        0
-      ],
-      [
-        54.067,
-        -107.734,
+        48.077,
+        -102.618,
         3,
         0
       ],
@@ -16727,6 +16815,12 @@ window.LUMBER_DATA = {
       [
         49.382,
         -105.943,
+        3,
+        0
+      ],
+      [
+        53.97,
+        -126.293,
         3,
         0
       ],
@@ -16773,20 +16867,44 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.475,
+        -81.669,
+        2,
+        0
+      ],
+      [
+        42.802,
+        -80.106,
+        2,
+        0
+      ],
+      [
+        56.262,
+        -119.86,
+        2,
+        0
+      ],
+      [
         41.641,
         -87.411,
         2,
         0
       ],
       [
-        55.199,
-        -119.774,
+        55.2,
+        -119.773,
         2,
         0
       ],
       [
-        41.567,
-        -84.055,
+        41.467,
+        -81.68,
+        2,
+        0
+      ],
+      [
+        42.815,
+        -80.095,
         2,
         0
       ],
@@ -16797,20 +16915,32 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        43.069,
+        -80.858,
+        2,
+        0
+      ],
+      [
+        43.034,
+        -121.854,
+        2,
+        0
+      ],
+      [
         44.377,
         -96.432,
         2,
         0
       ],
       [
-        45.556,
-        -105.305,
+        41.37,
+        -84.929,
         2,
         0
       ],
       [
-        41.571,
-        -84.048,
+        45.556,
+        -105.305,
         2,
         0
       ],
@@ -16833,6 +16963,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        45.232,
+        -123.169,
+        2,
+        0
+      ],
+      [
         41.685,
         -87.422,
         2,
@@ -16851,8 +16987,44 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        43.026,
+        -121.844,
+        2,
+        0
+      ],
+      [
+        45.07,
+        -83.404,
+        2,
+        0
+      ],
+      [
+        41.226,
+        -83.212,
+        2,
+        0
+      ],
+      [
+        41.224,
+        -83.21,
+        2,
+        0
+      ],
+      [
+        42.282,
+        -83.118,
+        2,
+        0
+      ],
+      [
         48.377,
         -99.953,
+        2,
+        0
+      ],
+      [
+        43.029,
+        -121.867,
         2,
         0
       ],
@@ -16869,8 +17041,32 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        45.071,
-        -83.403,
+        56.074,
+        -121.252,
+        2,
+        0
+      ],
+      [
+        57.173,
+        -111.564,
+        2,
+        0
+      ],
+      [
+        42.804,
+        -80.096,
+        2,
+        0
+      ],
+      [
+        42.805,
+        -80.1,
+        2,
+        0
+      ],
+      [
+        42.809,
+        -80.094,
         2,
         0
       ],
@@ -16881,32 +17077,86 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        56.078,
+        -121.251,
+        2,
+        0
+      ],
+      [
+        48.887,
+        -122.738,
+        2,
+        0
+      ],
+      [
+        48.837,
+        -103.008,
+        2,
+        0
+      ],
+      [
         42.055,
         -82.63,
         1,
         0
       ],
       [
-        41.368,
-        -84.925,
+        53.976,
+        -118.892,
         1,
         0
       ],
       [
-        42.284,
-        -83.118,
+        56.074,
+        -121.257,
+        1,
+        0
+      ],
+      [
+        56.617,
+        -120.343,
+        1,
+        0
+      ],
+      [
+        43.027,
+        -121.856,
+        1,
+        0
+      ],
+      [
+        47.474,
+        -103.212,
+        1,
+        0
+      ],
+      [
+        45.463,
+        -94.464,
+        1,
+        0
+      ],
+      [
+        44.518,
+        -92.886,
+        1,
+        0
+      ],
+      [
+        41.221,
+        -80.515,
+        1,
+        0
+      ],
+      [
+        46.516,
+        -84.396,
         1,
         0
       ],
       [
         41.343,
         -88.099,
-        1,
-        0
-      ],
-      [
-        47.473,
-        -103.214,
         1,
         0
       ],
@@ -16929,6 +17179,18 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.752,
+        -81.284,
+        1,
+        0
+      ],
+      [
+        51.071,
+        -115.138,
+        1,
+        0
+      ],
+      [
         47.444,
         -103.075,
         0,
@@ -16943,6 +17205,12 @@ window.LUMBER_DATA = {
       [
         47.461,
         -103.172,
+        0,
+        0
+      ],
+      [
+        56.698,
+        -120.682,
         0,
         0
       ],
