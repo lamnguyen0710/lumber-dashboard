@@ -2589,7 +2589,7 @@ window.LUMBER_DATA = {
       }
     ],
     "news": {
-      "fetchedAt": "2027-01-02T04:47:28.626Z",
+      "fetchedAt": "2027-01-02T12:55:23.567Z",
       "items": [
         {
           "title": "The hard line on softwood lumber: How NH and Canada arrived at a timber divide",
@@ -2700,16 +2700,16 @@ window.LUMBER_DATA = {
           "date": "2026-12-23T20:33:34.000Z"
         },
         {
-          "title": "CANFOR SELLS FOREST TENURE",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ueU5kWHA0WWFmU0pVTG1JOWNQcVpVSlR3dVk3MWxMMlBpNVRHbjNMVDNPVmZSRVNYNWRodmJUVF9JRWpaam1JQW5yalJLQVRRRUNJMHI5TENyX3JFTmhKRDFmd2lpZ3RfVWJYeTFB?oc=5",
-          "source": "Building Products Digest",
-          "date": "2026-12-23T19:12:32.000Z"
-        },
-        {
           "title": "Texas Takes Back Lumber Import Crown as Washington State Slumps",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bTQySXhPVFFKVkJFM1FHUG1iS3VTVWt6Wnl3N1hlQ2ZuTlJqd29YXy05dFdQalZfNXB5dWljakFVc2U2ODlaMVdsUUdPWGhZdV9kQ2EyR0lFN0pUbmpSQnN4RFl3TkFzcFdxbw?oc=5",
           "source": "Wood Central",
           "date": "2026-12-23T15:34:36.000Z"
+        },
+        {
+          "title": "Canfor agrees to sell forest tenure to Carrier Lumber",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckt1X0J5NmxwVGpRUTJYeGVZQnRqMERkQkZaR0ViOVZ2T2tjUlEzcHRkSzh0Y25yQlpyQnRFMkRkeUJDelM2UmpkbENDQVYybVBHb2VCYzN2T01CODROUm8tcnc5bURtaWt6Y1R4WVc4cnRmaWFhV3B1QXJNbTFuNkNhdmlTeEZuUkFmVWFhaU5iYU1zbXJ2N1J1MUNUUlJNa0c0?oc=5",
+          "source": "Woodworking Network",
+          "date": "2026-12-23T15:18:04.000Z"
         },
         {
           "title": "Interfor to Sell Two Idled Ontario Sawmills to BMI Group",
@@ -7166,13 +7166,13 @@ window.LUMBER_DATA = {
         },
         {
           "period": "2026-12",
-          "BC Interior": 206069,
-          "BC Coast": 24116,
-          "Alberta": 120089,
-          "Ontario": 72045,
-          "Quebec": 120299,
-          "Maritimes": 91926,
-          "Other": 41670
+          "BC Interior": 212522,
+          "BC Coast": 24350,
+          "Alberta": 122586,
+          "Ontario": 74320,
+          "Quebec": 122827,
+          "Maritimes": 93946,
+          "Other": 42095
         }
       ],
       "forecast": {
@@ -7190,26 +7190,26 @@ window.LUMBER_DATA = {
         },
         "lastActual": {
           "period": "2026-12",
-          "value": 676214
+          "value": 692646
         },
         "series": [
           {
             "period": "2027-01",
-            "mean": 761115,
-            "lo": 679698,
-            "hi": 852285
+            "mean": 768355,
+            "lo": 685915,
+            "hi": 860703
           },
           {
             "period": "2027-02",
-            "mean": 700687,
-            "lo": 620578,
-            "hi": 791138
+            "mean": 707394,
+            "lo": 626278,
+            "hi": 799017
           },
           {
             "period": "2027-03",
-            "mean": 831562,
-            "lo": 730791,
-            "hi": 946229
+            "mean": 839528,
+            "lo": 737494,
+            "hi": 955679
           }
         ]
       }
@@ -16227,11 +16227,11 @@ window.LUMBER_DATA = {
     ]
   },
   "fires": {
-    "asOf": "2027-01-02T04:47:29.632Z",
+    "asOf": "2027-01-02T12:55:24.596Z",
     "source": "NASA FIRMS \u2014 VIIRS 375m (NOAA-20 + S-NPP), last 48h",
     "dayRange": 2,
-    "total": 59,
-    "count": 59,
+    "total": 99,
+    "count": 99,
     "capped": false,
     "fields": [
       "lat",
@@ -16245,6 +16245,42 @@ window.LUMBER_DATA = {
         -118.696,
         89,
         0
+      ],
+      [
+        54.326,
+        -117.049,
+        55,
+        0
+      ],
+      [
+        54.327,
+        -117.036,
+        55,
+        0
+      ],
+      [
+        54.327,
+        -117.033,
+        55,
+        0
+      ],
+      [
+        54.325,
+        -117.057,
+        44,
+        1
+      ],
+      [
+        54.325,
+        -117.043,
+        44,
+        0
+      ],
+      [
+        54.332,
+        -117.058,
+        44,
+        1
       ],
       [
         53.123,
@@ -16289,6 +16325,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.568,
+        -84.051,
+        7,
+        0
+      ],
+      [
         54.817,
         -118.751,
         7,
@@ -16325,6 +16367,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.358,
+        -101.837,
+        6,
+        0
+      ],
+      [
         41.212,
         -106.242,
         5,
@@ -16349,6 +16397,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.571,
+        -122.371,
+        4,
+        0
+      ],
+      [
         52.705,
         -125.498,
         4,
@@ -16363,12 +16417,6 @@ window.LUMBER_DATA = {
       [
         50.251,
         -121.097,
-        4,
-        0
-      ],
-      [
-        41.567,
-        -84.048,
         4,
         0
       ],
@@ -16393,6 +16441,12 @@ window.LUMBER_DATA = {
       [
         41.681,
         -87.424,
+        4,
+        0
+      ],
+      [
+        54.841,
+        -118.71,
         4,
         0
       ],
@@ -16433,14 +16487,56 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        42.281,
+        -83.11,
+        3,
+        0
+      ],
+      [
+        41.568,
+        -84.044,
+        3,
+        0
+      ],
+      [
+        41.642,
+        -87.145,
+        3,
+        0
+      ],
+      [
+        41.572,
+        -84.057,
+        2,
+        0
+      ],
+      [
+        42.286,
+        -83.116,
+        2,
+        0
+      ],
+      [
+        41.469,
+        -83.369,
+        2,
+        0
+      ],
+      [
+        55.716,
+        -119.025,
+        2,
+        0
+      ],
+      [
         44.674,
         -118.796,
         2,
         0
       ],
       [
-        42.282,
-        -83.112,
+        41.369,
+        -84.927,
         2,
         0
       ],
@@ -16463,12 +16559,6 @@ window.LUMBER_DATA = {
         0
       ],
       [
-        41.639,
-        -87.136,
-        2,
-        0
-      ],
-      [
         53.021,
         -113.899,
         2,
@@ -16477,6 +16567,12 @@ window.LUMBER_DATA = {
       [
         41.678,
         -87.426,
+        2,
+        0
+      ],
+      [
+        46.73,
+        -92.078,
         2,
         0
       ],
@@ -16493,8 +16589,26 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        43.304,
+        -105.7,
+        2,
+        0
+      ],
+      [
+        41.635,
+        -87.14,
+        2,
+        0
+      ],
+      [
         52.225,
         -122.707,
+        2,
+        0
+      ],
+      [
+        41.224,
+        -83.211,
         2,
         0
       ],
@@ -16505,20 +16619,32 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        41.271,
+        -105.606,
+        2,
+        0
+      ],
+      [
+        41.369,
+        -84.919,
+        2,
+        0
+      ],
+      [
         47.721,
         -120.288,
         2,
         0
       ],
       [
-        44.474,
-        -109.039,
+        42.285,
+        -83.109,
         2,
         0
       ],
       [
-        41.224,
-        -83.212,
+        44.474,
+        -109.039,
         2,
         0
       ],
@@ -16535,8 +16661,56 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.781,
+        -94.501,
+        2,
+        0
+      ],
+      [
+        41.228,
+        -83.209,
+        2,
+        0
+      ],
+      [
+        41.637,
+        -87.129,
+        2,
+        0
+      ],
+      [
         41.524,
         -90.636,
+        1,
+        0
+      ],
+      [
+        46.577,
+        -80.795,
+        1,
+        0
+      ],
+      [
+        46.438,
+        -94.323,
+        1,
+        0
+      ],
+      [
+        41.119,
+        -85.354,
+        1,
+        0
+      ],
+      [
+        45.847,
+        -121.282,
+        1,
+        0
+      ],
+      [
+        41.12,
+        -85.356,
         1,
         0
       ],
@@ -16547,8 +16721,38 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        47.57,
+        -122.342,
+        1,
+        0
+      ],
+      [
+        41.645,
+        -87.139,
+        1,
+        0
+      ],
+      [
         42.049,
         -73.978,
+        1,
+        0
+      ],
+      [
+        47.354,
+        -101.837,
+        1,
+        0
+      ],
+      [
+        43.504,
+        -105.735,
+        1,
+        0
+      ],
+      [
+        44.054,
+        -77.123,
         1,
         0
       ],
@@ -16571,6 +16775,12 @@ window.LUMBER_DATA = {
         0
       ],
       [
+        43.269,
+        -76.354,
+        1,
+        0
+      ],
+      [
         54.018,
         -128.678,
         1,
@@ -16585,6 +16795,36 @@ window.LUMBER_DATA = {
       [
         42.434,
         -76.908,
+        1,
+        0
+      ],
+      [
+        42.821,
+        -85.999,
+        1,
+        0
+      ],
+      [
+        46.975,
+        -122.291,
+        1,
+        0
+      ],
+      [
+        46.488,
+        -81.031,
+        1,
+        0
+      ],
+      [
+        48.253,
+        -102.356,
+        1,
+        0
+      ],
+      [
+        49.097,
+        -123.018,
         1,
         0
       ],
